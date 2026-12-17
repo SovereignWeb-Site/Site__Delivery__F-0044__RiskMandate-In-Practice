@@ -45,3 +45,6 @@ b.maestro gen 14's state line now names where and when it was read (the ledger a
 - reader.js credits higgsfield.b's reader (Site__Platform__Higgsfield ea47227 / b703a49) and states the designer's two changes. data/vault.json publishes a public-read key on purpose, with its basis (R12, Dinis 28 Nov; b.maestro 13:12 UTC); a read key is not a private key or token (R8). The slides' Content-Security-Policy allows dev.send.sgraph.ai; the cell and home pages set no CSP.
 - "Checked live with every .jpg request blocked" is the designer's own test; I did not repeat it (it needs the vault host, which this session does not call).
 - Slide 14's speaker note now carries v0.11/v0.12's on-the-day block, in words that match (minor rephrasing: "each licence ending with its session", "no revocations").
+
+## Re-check: a80d2c8, from 13:20Z by date -u: passed
+site/img/home.jpg has left Git; under site/ only card.png remains, and media.md says so ("site/img/home.jpg followed once the dev switched the home page to the vault (c750ffb)"). Slide 12 gains the link "open the certificate page" to ../licences/b.maestro-gen14/ (journey v0.12, L4); no other on-screen words changed.
