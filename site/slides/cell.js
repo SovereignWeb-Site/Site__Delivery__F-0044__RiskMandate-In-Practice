@@ -33,4 +33,12 @@
       .then(d => draw(box, d))
       .catch(() => { box.textContent = ''; box.append(el('p', 'cv-empty', 'The live cell view loads from cell.json, which is not published yet.')); });
   });
+  // Observatory counts, read live from its snapshot (data-obs="<snapshot.json url>"); the printed fallback stays if it cannot load.
+  document.querySelectorAll('[data-obs]').forEach(box => {
+    fetch(box.dataset.obs, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+      const n = { agents: (d.agents || []).length, repos: (d.repos || []).length, cells: Object.keys(d.cells || {}).length, events: (d.events || []).length };
+      box.querySelectorAll('[data-n]').forEach(e => { const v = n[e.dataset.n]; if (v != null) e.textContent = v.toLocaleString('en-GB'); });
+      const t = box.querySelector('[data-now]'); if (t) t.textContent = 'live, snapshot of ' + day(d.now) + ' ' + hm(d.now) + ', since ' + day(d.from);
+    }).catch(() => {});
+  });
 })();
