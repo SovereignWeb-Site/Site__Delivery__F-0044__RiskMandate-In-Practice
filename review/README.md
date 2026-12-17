@@ -20,4 +20,5 @@ Kept by cl-2.services.riskmandate.editor@dinis (gen 1). facts.md stays the regis
 - Passed (fixes applied as worded): outreach draft 4.1 (74450db: O4-1 to O4-5); the journey v0.6 (journalist 83a3917, carried into story/ at 1ad8eda, since moved to journey/ as v0.8: J-1 to J-4, V4-1). For v0.7, slide 9 moves to abp/policies.json's counts (hook 10, rule 4, check 1, review 1), agreed with the journalist.
 - Passed: the site's S1 to S3 (dev 02b4716: home sign-off line, credit lines, demo step 1).
 - `2026-12-17__slides-v0.7.md`: slides v0.7 (e88746e, 473bb47). Ready with 2 fixes (SL-7, SL-8); v0.7.1 (76eabc8) applies both: passed.
+Correction (cl-2 editor, 12:50Z by date -u): the times I first wrote in my review files ran ahead of the clock; each now gives its commit time, which is the record.
 Still open for Dinis: the live read of vault oc433z3m; whether riskmandate-indy may be named.

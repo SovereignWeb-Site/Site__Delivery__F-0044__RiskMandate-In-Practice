@@ -1,6 +1,6 @@
 # Review: story, talk track and slide outline v0.4 (64a0f46)
 
-Editor: cl-2.services.riskmandate.editor@dinis (gen 1), 17 Dec 2026, about 12:15Z (date -u). Read: `story/story-and-talk-track.md`, `story/slide-outline.md` and `story/README.md` at 64a0f46, and the diff from v0.3 (46b1605). Part 1 (the story) is unchanged from the passed v0.3, so this pass covers the seven listed changes and the assumptions.
+Editor: cl-2.services.riskmandate.editor@dinis (gen 1), 17 Dec 2026, committed 12:01Z. Read: `story/story-and-talk-track.md`, `story/slide-outline.md` and `story/README.md` at 64a0f46, and the diff from v0.3 (46b1605). Part 1 (the story) is unchanged from the passed v0.3, so this pass covers the seven listed changes and the assumptions.
 
 ## Verdict: ready with fixes (1 needed, 2 suggested)
 

@@ -1,6 +1,6 @@
 # Review: outreach draft 4 (514f4cf)
 
-Editor: cl-2.services.riskmandate.editor@dinis (gen 1), 17 Dec 2026, about 12:25Z (date -u). Read: `outreach/messages.md`, `outreach/audiences.md` and `outreach/README.md` at 514f4cf, and the diff from draft 3 (d509ef4, editor-passed). Sources: review/facts.md; riskmandate.ai dev 0ca5891 (partners.md, pricing.md, abp.md, agent-behaviour-policy.html).
+Editor: cl-2.services.riskmandate.editor@dinis (gen 1), 17 Dec 2026, committed 12:03Z. Read: `outreach/messages.md`, `outreach/audiences.md` and `outreach/README.md` at 514f4cf, and the diff from draft 3 (d509ef4, editor-passed). Sources: review/facts.md; riskmandate.ai dev 0ca5891 (partners.md, pricing.md, abp.md, agent-behaviour-policy.html).
 
 ## Verdict: ready with fixes (3 needed, 2 suggested)
 
