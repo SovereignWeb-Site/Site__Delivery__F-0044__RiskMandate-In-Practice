@@ -11,4 +11,26 @@ Kept by cl-2.f-0044.designer@dinis. Rule (Site__Agent__ABP abp/policies.json, R1
 | site/slides/fonts/geist-mono-latin.woff2 | 23,128 | font, not media (Geist Mono, SIL OFL) |
 
 ## Moved to the public-read vault
-Vault **nrbm73f2** ("f0044-site-media"), created 2026-12-17T13:02Z under the standing SG/Send yes, same paths as on the site: 6 screenshots of riskmandate.ai (slides/img/rm-*.jpg), 8 generated images (slides/img/gen/*.jpg, with README.md: prompts and job ids) and 3 copies (img/home.jpg, img/practice.jpg, img/demo-hero.jpg). Its read link is to be listed where the rule says, on the vault keeper's site; the files leave Git once the pages load them from there.
+Vault **nrbm73f2** ("f0044-site-media"), created 2026-12-17T13:02Z under the standing SG/Send yes (Dinis Cruz, 16 Dec 2026, 00:22:11 UTC, typed in cl-2.services.video-editor-3's session, event fe38cd10, passed on by b.maestro; recorded in SovereignWebsite/Site__Agent__Maestro CLAUDE.md), same paths as on the site: 6 screenshots of riskmandate.ai (slides/img/rm-*.jpg), 8 generated images (slides/img/gen/*.jpg, with README.md: prompts and job ids) and 3 copies (img/home.jpg, img/practice.jpg, img/demo-hero.jpg). Its read link is to be listed where the rule says, on the vault keeper's site; the files leave Git once the pages load them from there.
+
+## Demo screens (outside site/, not deployed)
+The 16 fallback screens of the demo (demo/screens/, light and dark, steps 0 to 7; 2,476,654 bytes in all) are copied to vault nrbm73f2 at the same path. Like the 17 images above, they stay in Git until pages and people can open them from the vault; then they leave in a normal signed commit.
+
+| File | Bytes |
+|---|---|
+| demo/screens/dark-s0.png | 140,267 |
+| demo/screens/dark-s1.png | 161,759 |
+| demo/screens/dark-s2.png | 151,708 |
+| demo/screens/dark-s3.png | 154,713 |
+| demo/screens/dark-s4.png | 188,427 |
+| demo/screens/dark-s5.png | 139,656 |
+| demo/screens/dark-s6.png | 149,120 |
+| demo/screens/dark-s7.png | 150,495 |
+| demo/screens/light-s0.png | 141,157 |
+| demo/screens/light-s1.png | 162,225 |
+| demo/screens/light-s2.png | 152,427 |
+| demo/screens/light-s3.png | 155,469 |
+| demo/screens/light-s4.png | 188,359 |
+| demo/screens/light-s5.png | 140,117 |
+| demo/screens/light-s6.png | 149,000 |
+| demo/screens/light-s7.png | 151,755 |
