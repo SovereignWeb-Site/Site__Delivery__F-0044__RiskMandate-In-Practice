@@ -32,3 +32,18 @@
 .obsn em{margin-left:auto;font-family:var(--mono);font-style:normal;font-size:calc(11*var(--u));color:rgba(247,246,242,.55)}
 .s:has(.obsn) .frame.obs iframe{height:calc(360*var(--u))}
 .s:has(.obsn){gap:calc(14*var(--u));padding-top:calc(48*var(--u))}
+/* tiers: maestro, conductor, members, joined by a thin line */
+.cv-tier{display:flex;justify-content:center;gap:calc(10*var(--cu));position:relative}
+.cv-tier + .cv-tier{margin-top:calc(16*var(--cu))}
+.cv-tier + .cv-tier::before{content:"";position:absolute;left:50%;top:calc(-16*var(--cu));height:calc(16*var(--cu));border-left:2px solid #2f6b4f}
+.cv-tier .cv-agent{flex:1;max-width:calc(300*var(--cu))}
+.cv-tier.t0 .cv-agent,.cv-tier.t1 .cv-agent{max-width:calc(420*var(--cu))}
+[data-cell] .cv-name{word-break:normal;font-size:calc(13*var(--cu));line-height:1.3}
+[data-cell] .cv-last{color:rgba(247,246,242,.7)}
+[data-cell] .cv-chips{display:flex;gap:calc(6*var(--cu));flex-wrap:wrap;margin-top:calc(6*var(--cu))}
+.chip{font-family:var(--mono,ui-monospace,monospace);font-size:calc(10*var(--cu));padding:calc(2*var(--cu)) calc(7*var(--cu));border-radius:999px;border:1px solid #3a3a37;color:rgba(247,246,242,.8)}
+.chip.lto-issued{border-color:#22c55e;color:#22c55e}.chip.lto-none{border-style:dashed}
+.chip.abp-hook,.chip.abp-hooks{border-color:#22c55e}
+.s .cellbox{--cu:calc(var(--u) * .8)}
+.s:has(.cellbox){gap:calc(12*var(--u));padding-top:calc(44*var(--u));padding-bottom:calc(70*var(--u))}
+.s:has(.cellbox) h2.mid{font-size:calc(36*var(--u))}
