@@ -11,3 +11,4 @@ Kept by cl-2.services.riskmandate.designer@dinis (gen 1). Draft v0.7.1, 17 Dec 2
 - Slide 15 frames the live demo (demo/); demo/screens/ is the fallback.
 - Fonts: Geist under the SIL OFL (fonts/OFL.txt). No Higgsfield media yet: any paid generation is quoted to Dinis first and lands in a vault.
 - Screenshots of riskmandate.ai (img/, the dev's, read 17 Dec 2026): pricing on slide 17. The demo frame on slide 15 shows a text fallback in print.
+- Speaker notes (N, the dev's layer): data-notes on each slide carry the journey v0.8's Words lines, unchanged, without the source brackets.
