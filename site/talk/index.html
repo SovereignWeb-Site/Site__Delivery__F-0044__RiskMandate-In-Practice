@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiskMandate in practice: the talk (F-0044)</title>
+<meta name="description" content="Who said your agent could? RiskMandate in practice: Reach, Mandate, Gap, the Agent Behaviour Policy, and the Licence to Operate, shown on our own agents. A slide journey with a live demo. Awaiting sign-off by Dinis Cruz.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sovereign Web: Factory deliveries">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/talk/">
+<meta property="og:title" content="RiskMandate in practice: the talk">
+<meta property="og:description" content="Who said your agent could? Reach, Mandate, Gap, the Agent Behaviour Policy and the Licence to Operate, shown on our own agents. Awaiting sign-off.">
+<meta property="og:image" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RiskMandate in practice: the talk. Awaiting sign-off.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RiskMandate in practice: the talk">
+<meta name="twitter:description" content="Who said your agent could? Reach, Mandate, Gap, the Agent Behaviour Policy and the Licence to Operate, shown on our own agents. Awaiting sign-off.">
+<meta name="twitter:image" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/card.png">
+<link rel="canonical" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/talk/">
+<meta name="referrer" content="no-referrer">
+<style>
+/* Tokens follow riskmandate.ai: near-black stage, cream paper, its green. One canvas of 1600x900, scaled to the screen. */
+:root{
+  --stage:#0B0B0A;--stage2:#141412;--paper:#F6F5F1;--ink:#F7F6F2;--ink-d:#1A1917;--mute:#A9A7A1;--mute-d:#4A4845;
+  --line:#2A2926;--line-d:#E2DFD8;--green:#22C55E;--green-d:#1A7F5A;--green-deep:#145C42;--amber:#F2B15A;--red:#F26B5B;
+  --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#000;color:var(--ink);font-family:var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+#deck{position:fixed;inset:0;display:grid;place-items:center}
+.slide{position:absolute;left:50%;top:50%;width:1600px;height:900px;margin:-450px 0 0 -800px;transform:scale(var(--k,1));
+  background:var(--stage);overflow:hidden;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s;padding:84px 110px 70px}
+.slide.mid{display:flex;flex-direction:column;justify-content:center;padding-bottom:110px}
+.slide.on{opacity:1;visibility:visible;transition:opacity .45s ease}
+.slide.light{background:var(--paper);color:var(--ink-d)}
+.slide.light .mute{color:var(--mute-d)}
+.slide.light .kicker{color:var(--green-d)}
+.slide.light em,.slide.light .g{color:var(--green-d)}
+/* type */
+.kicker{font:700 17px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--green);margin:0 0 26px;display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor;box-shadow:0 0 0 5px rgba(34,197,94,.15)}
+h1,h2{margin:0;font-weight:800;letter-spacing:-.035em;line-height:1.02}
+h1{font-size:112px}
+h2{font-size:72px;max-width:1300px}
+em,.g{font-style:italic;color:var(--green)}
+.lede{font-size:30px;line-height:1.45;color:var(--mute);max-width:1100px;margin:30px 0 0}
+.mute{color:var(--mute)}
+.src{position:absolute;left:110px;right:110px;bottom:30px;font:15px/1.4 var(--mono);color:#6E6C67;display:flex;justify-content:space-between;gap:30px}
+.slide.light .src{color:#8A877F}
+.src a{color:inherit}
+body:not(.all) .src{right:440px}
+@media print{.src{right:110px!important}}
+.mark{position:absolute;top:30px;right:40px;font:700 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--amber);border-radius:999px;padding:7px 12px;opacity:.8}
+.brand{position:absolute;top:30px;left:40px;display:flex;align-items:center;gap:10px;font:700 17px/1 var(--sans);letter-spacing:-.01em;opacity:.85}
+.brand i{width:24px;height:24px;border-radius:7px;background:#111;border:1px solid #333;display:grid;place-items:center}
+.brand i::after{content:"";width:8px;height:8px;border-radius:50%;border:2px solid var(--green)}
+/* layout helpers */
+.row{display:flex;gap:40px;align-items:flex-start}
+.col{flex:1}
+.shot{border-radius:14px;overflow:hidden;border:1px solid #2E2D2A;box-shadow:0 30px 80px rgba(0,0,0,.55);background:#111}
+.shot img{display:block;width:100%}
+.shot figcaption{font:14px/1.3 var(--mono);color:#7d7b75;padding:10px 14px;background:#0F0F0E;border-top:1px solid #222}
+.tilt{transform:perspective(1800px) rotateY(-11deg) rotateX(3deg);transform-origin:left center}
+/* animation, played when a slide comes on */
+.a{opacity:0;transform:translateY(22px)}
+.on .a{animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+.on .a.d1{animation-delay:.12s}.on .a.d2{animation-delay:.3s}.on .a.d3{animation-delay:.5s}.on .a.d4{animation-delay:.75s}.on .a.d5{animation-delay:1s}.on .a.d6{animation-delay:1.3s}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.a{opacity:1;transform:none}.on .a{animation:none}}
+/* slide 1 */
+.title-q{font-size:150px}
+.orbit{position:absolute;right:-120px;top:120px;width:760px;height:760px;opacity:.9}
+/* reach mandate gap */
+.rmg{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.rmg div{border:1px solid var(--line);background:var(--stage2);border-radius:18px;padding:34px 34px 38px}
+.rmg b{display:block;font-size:52px;letter-spacing:-.03em}
+.rmg span{display:block;font-size:26px;color:var(--mute);margin-top:12px;line-height:1.35}
+.rmg .gapc{border-color:var(--green-deep);background:linear-gradient(160deg,#0F2A1F,#111)}
+.rmg .gapc b{color:var(--green)}
+/* the ABP anatomy table */
+.abp{margin-top:46px;border:1px solid var(--line-d);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.08)}
+.abp table{border-collapse:collapse;width:100%;font-size:23px}
+.abp th{font:700 15px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-align:left;color:var(--mute-d);background:#F1EFE9;padding:18px 22px}
+.abp td{padding:17px 22px;border-top:1px solid var(--line-d);vertical-align:top}
+.abp td:first-child{font-weight:700}
+.chip{display:inline-block;font:700 15px/1 var(--mono);letter-spacing:.06em;border-radius:999px;padding:7px 12px;white-space:nowrap}
+.c-yes{background:#E3F4EA;color:#145C42}.c-no{background:#FBE7E3;color:#9B2C1F}.c-gap{background:#FFF1DC;color:#8A4B06}
+.c-ctl{background:#145C42;color:#fff}.c-flip{background:#FFF1DC;color:#8A4B06}.c-prose{background:#EEE;color:#444}.c-none{background:#FBE7E3;color:#9B2C1F}
+/* barrier ladder */
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:60px;align-items:end}
+.rung{border-radius:16px;padding:28px 26px;border:1px solid var(--line);background:var(--stage2);min-height:250px;display:flex;flex-direction:column;justify-content:flex-end}
+.rung:nth-child(1){min-height:200px}.rung:nth-child(2){min-height:250px}.rung:nth-child(3){min-height:300px}.rung:nth-child(4){min-height:370px}
+.rung small{font:700 14px/1 var(--mono);letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
+.rung b{font-size:34px;letter-spacing:-.02em;margin-top:14px;line-height:1.1}
+.rung p{font-size:21px;color:var(--mute);margin:12px 0 0;line-height:1.35}
+.rung.ctl{background:linear-gradient(180deg,#123F2D,#0E2219);border-color:var(--green)}
+.rung.ctl b{color:var(--green)}
+.rung .x{color:var(--red);font-weight:700}.rung .ok{color:var(--green);font-weight:700}
+/* big numbers */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
+.num{border:1px solid var(--line);border-radius:18px;padding:34px;background:var(--stage2)}
+.num b{display:block;font-size:110px;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+.num span{display:block;font-size:24px;color:var(--mute);margin-top:14px;line-height:1.35}
+/* timeline */
+.tl{position:relative;margin-top:80px;height:330px}
+.tl .bar{position:absolute;left:0;right:0;top:64px;height:4px;background:#2A2926;border-radius:4px}
+.tl .fill{position:absolute;left:0;top:64px;height:4px;width:0;background:var(--green);border-radius:4px}
+.on .tl .fill{animation:fill 2.2s .4s cubic-bezier(.5,0,.2,1) forwards}
+@keyframes fill{to{width:100%}}
+.ev{position:absolute;top:0;width:400px}
+.ev .dot{position:absolute;top:54px;left:0;width:24px;height:24px;border-radius:50%;background:var(--stage);border:4px solid var(--green)}
+.ev.red .dot{border-color:var(--red)}
+.ev small{display:block;font:700 16px/1 var(--mono);letter-spacing:.1em;color:var(--mute);text-transform:uppercase}
+.ev b{display:block;font-size:30px;margin-top:70px;letter-spacing:-.02em;line-height:1.15}
+.ev p{font-size:21px;color:var(--mute);margin:10px 0 0;line-height:1.4}
+/* bars */
+.bars{margin-top:50px;display:grid;gap:22px}
+.br{display:grid;grid-template-columns:420px 1fr 120px;align-items:center;gap:26px;font-size:25px}
+.br .track{height:46px;background:#1D1C1A;border-radius:10px;overflow:hidden;position:relative}
+.br .val{height:100%;width:0;border-radius:10px;background:var(--green)}
+.br.weak .val{background:var(--red)}
+.on .br .val{transition:width 1.4s cubic-bezier(.2,.7,.2,1) .4s;width:var(--w)}
+.br b{font-size:34px;font-variant-numeric:tabular-nums;text-align:right}
+.br small{display:block;font:15px/1.2 var(--mono);color:var(--mute);margin-top:4px}
+/* flow (rule to hook) */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;position:relative}
+.step{position:relative;padding:28px 30px 30px;border:1px solid var(--line);background:var(--stage2);border-radius:16px;margin-right:34px}
+.step:last-child{margin-right:0}
+.step:not(:last-child)::after{content:"";position:absolute;right:-30px;top:50%;width:22px;height:22px;border-top:3px solid var(--green);border-right:3px solid var(--green);transform:translateY(-50%) rotate(45deg)}
+.step small{font:700 14px/1 var(--mono);letter-spacing:.14em;color:var(--green);text-transform:uppercase}
+.step b{display:block;font-size:28px;margin-top:12px;letter-spacing:-.02em;line-height:1.15}
+.step p{font-size:20px;color:var(--mute);margin:12px 0 0;line-height:1.4}
+.step q{font-style:italic;color:var(--ink)}
+.light .step{background:#fff;border-color:var(--line-d)}.light .step p{color:var(--mute-d)}.light .step q{color:var(--ink-d)}
+.light .step small{color:var(--green-d)}
+.light .step:not(:last-child)::after{border-color:var(--green-d)}
+/* licence chain diagram */
+.chain{margin-top:40px}
+.chain svg{width:100%;height:auto;display:block}
+.chain .lbl{font:700 15px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.on .chain .draw{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.2s ease forwards}
+.on .chain .draw.l2{animation-delay:.4s}.on .chain .draw.l3{animation-delay:.8s}.on .chain .draw.l4{animation-delay:1.2s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pop{opacity:0}
+.on .pop{animation:pop .5s ease forwards}
+.on .pop.p1{animation-delay:.2s}.on .pop.p2{animation-delay:.6s}.on .pop.p3{animation-delay:1s}.on .pop.p4{animation-delay:1.4s}.on .pop.p5{animation-delay:1.9s}.on .pop.p6{animation-delay:2.3s}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* 6 1 4 */
+.six{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.six div{border-radius:18px;padding:30px 34px;border:1px solid var(--line);background:var(--stage2)}
+.six b{display:block;font-size:96px;line-height:.9;letter-spacing:-.06em}
+.six div{padding:22px 30px}
+.six span{font-size:22px!important;margin-top:8px!important}
+.six span{display:block;font-size:26px;color:var(--mute);margin-top:16px}
+.six .gapc{border-color:var(--amber);background:linear-gradient(160deg,#2A1F0E,#121110)}
+.six .gapc b{color:var(--amber)}
+.demo-go{display:inline-flex;align-items:center;gap:14px;margin-top:40px;font:700 24px/1 var(--sans);color:#06140D;background:var(--green);border-radius:14px;padding:20px 28px;text-decoration:none}
+.demo-go small{font:600 16px var(--mono);opacity:.75}
+/* quote */
+blockquote{margin:0;font-size:64px;line-height:1.12;letter-spacing:-.03em;font-weight:800;max-width:1300px}
+blockquote footer{font:500 22px/1.4 var(--mono);letter-spacing:0;color:var(--mute);margin-top:30px}
+/* chrome */
+#bar{position:fixed;left:0;bottom:0;height:4px;background:var(--green);width:0;transition:width .35s ease;z-index:5}
+#hud{position:fixed;right:18px;bottom:14px;z-index:6;display:flex;gap:6px;align-items:center;font:600 13px var(--mono);color:#8b8983;opacity:.25;transition:opacity .2s}
+#hud:hover,#hud:focus-within{opacity:1}
+#hud button,#hud a{font:inherit;color:#ddd;background:#1b1b19;border:1px solid #333;border-radius:8px;padding:7px 10px;cursor:pointer;text-decoration:none}
+#count{padding:0 8px}
+#notes{position:fixed;left:0;right:0;bottom:0;max-height:34vh;overflow:auto;background:rgba(10,10,9,.96);border-top:1px solid #333;color:#E8E6E0;font:19px/1.5 var(--sans);padding:18px 26px 26px;z-index:7;display:none}
+#notes.show{display:block}
+#notes b{font:700 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--green);display:block;margin-bottom:6px}
+#help{position:fixed;inset:0;display:none;place-items:center;background:rgba(0,0,0,.7);z-index:8}
+#help.show{display:grid}
+#help div{background:#141412;border:1px solid #333;border-radius:14px;padding:26px 32px;font:17px/1.9 var(--sans);color:#ddd}
+kbd{font:600 14px var(--mono);background:#222;border:1px solid #444;border-radius:6px;padding:2px 7px}
+/* overview grid */
+body.grid{overflow:auto;background:#050505}
+body.grid #deck{position:static;display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:20px;padding:20px}
+body.grid .slide{position:relative;left:auto;top:auto;margin:0;opacity:1;visibility:visible;transform:scale(.25);transform-origin:0 0;width:1600px;height:900px;cursor:pointer}
+body.grid .slide-wrap{width:400px;height:225px;overflow:hidden;border-radius:8px;outline:2px solid transparent}
+body.grid .slide-wrap.cur{outline-color:var(--green)}
+body.grid .a,body.grid .pop{opacity:1;transform:none;animation:none}
+/* ?all view and print: every slide, one after another, fully drawn */
+body.all{overflow:auto;background:#000}
+body.all #deck{position:static;display:block}
+body.all .slide{position:relative;left:auto;top:auto;margin:0 auto 24px;opacity:1;visibility:visible;transform:none}
+body.all .a,body.all .pop{opacity:1;transform:none;animation:none}
+body.all .tl .fill{width:100%}
+body.all .br .val{width:var(--w)}
+body.all .chain .draw{stroke-dasharray:none;stroke-dashoffset:0}
+body.all #hud,body.all #bar{display:none}
+@page{size:1600px 900px;margin:0}
+@media print{
+  html,body{height:auto;overflow:visible;background:#000}
+  #deck{position:static;display:block}
+  .slide{position:relative;left:auto;top:auto;margin:0;opacity:1!important;visibility:visible!important;transform:none!important;break-after:page;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .a,.pop{opacity:1!important;transform:none!important;animation:none!important}
+  .tl .fill{width:100%!important;animation:none!important}.br .val{width:var(--w)!important;transition:none!important}
+  .chain .draw{stroke-dasharray:none!important;stroke-dashoffset:0!important;animation:none!important}
+  #hud,#bar,#notes,#help{display:none!important}
+  .tilt{transform:none}
+}
+</style>
+</head>
+<body>
+<div id="deck">
+
+<!-- 1 -->
+<section class="slide" data-notes="0:00, 1 min. 'Last month somebody in your organisation connected an AI agent to something that matters. Who said it could? And what can it actually do: not what the vendor page says, not what you think you allowed?' [S4]">
+  <div class="brand"><i></i>RiskMandate</div><div class="mark">Draft · awaiting sign-off</div>
+  <svg class="orbit" viewBox="0 0 760 760" aria-hidden="true">
+    <defs><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#22C55E" stop-opacity=".22"/><stop offset="1" stop-color="#22C55E" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="380" cy="380" r="370" fill="url(#glow)"/>
+    <circle cx="380" cy="380" r="300" fill="none" stroke="#2A2926" stroke-width="2"/>
+    <circle cx="380" cy="380" r="200" fill="none" stroke="#22C55E" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 10"><animateTransform attributeName="transform" type="rotate" from="0 380 380" to="360 380 380" dur="60s" repeatCount="indefinite"/></circle>
+    <circle cx="380" cy="380" r="110" fill="#0F2A1F" stroke="#22C55E" stroke-width="2"/>
+    <text x="380" y="392" text-anchor="middle" fill="#22C55E" font-family="ui-monospace,monospace" font-size="30" font-weight="700">agent</text>
+    <g fill="#F7F6F2" font-family="ui-monospace,monospace" font-size="20"><text x="380" y="70" text-anchor="middle">inbox</text><text x="690" y="388" text-anchor="middle">code</text><text x="380" y="712" text-anchor="middle">payments</text><text x="70" y="388" text-anchor="middle">calendar</text></g>
+  </svg>
+  <p class="kicker a">RiskMandate in practice</p>
+  <h1 class="title-q a d1">Who said your<br>agent <em>could?</em></h1>
+  <p class="lede a d2" style="max-width:820px">What an AI agent can actually do, what it was authorised to do, and what stands in the way of the difference. Shown on our own agents, then on yours.</p>
+  <div class="src"><span>Dinis Cruz · RiskMandate</span><span>← → to move · N notes · F full screen</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide mid" data-notes="'Three questions for any agent.' Put up the three words. These are the questions from the Web Summit stand. [S4]">
+  <p class="kicker a">Three questions for any AI agent</p>
+  <h2 class="a d1">Reach. Mandate. <em>Gap.</em></h2>
+  <div class="rmg">
+    <div class="a d2"><b>Reach</b><span>What can the agent actually do?</span></div>
+    <div class="a d3"><b>Mandate</b><span>What was it authorised to do?</span></div>
+    <div class="gapc a d4"><b>Gap</b><span>Who controls the difference?</span></div>
+  </div>
+  <svg class="a d5" viewBox="0 0 1380 120" style="margin-top:46px;width:100%" aria-label="Reach is wider than mandate; the difference is the gap">
+    <rect x="0" y="10" width="1380" height="40" rx="10" fill="#1D1C1A"/><text x="16" y="38" fill="#A9A7A1" font-family="ui-monospace,monospace" font-size="18">reach: everything it can do</text>
+    <rect x="0" y="66" width="520" height="40" rx="10" fill="#145C42"/><text x="16" y="94" fill="#F7F6F2" font-family="ui-monospace,monospace" font-size="18">mandate: what you asked for</text>
+    <rect x="530" y="66" width="850" height="40" rx="10" fill="none" stroke="#F2B15A" stroke-dasharray="8 8" stroke-width="2"/><text x="550" y="94" fill="#F2B15A" font-family="ui-monospace,monospace" font-size="18">the gap: who controls this?</text>
+  </svg>
+  <div class="src"><span>Source: the Web Summit 2026 stand, riskmandate-at-websummit.agenticcells.site</span><span>2</span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide mid" data-notes="1:00, 1 min 30. In the deck's words. (Cut to the first line for 8 minutes.) [S10, slides 02 and 04]">
+  <p class="kicker a">The problem, in the deck's words</p>
+  <blockquote class="a d1">AI agents are becoming economic actors. The liability stack is <em>not ready.</em></blockquote>
+  <blockquote class="a d3" style="font-size:46px;margin-top:60px;color:var(--mute)">The people who can say yes are not bookable, and their judgement is not portable.</blockquote>
+  <div class="src"><span>Source: RiskMandate investor deck v3, slides 02 and 04 (riskmandate.ai/assets/deck/)</span><span>3</span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide light" data-notes="2:30, 1 min. 'One agent, one deployment, one document: the Agent Behaviour Policy. What it can reach, what you authorised, the gap, and what stands in the way of each row. Never a score.' [S1] The rows here are illustrative of the shape; the real rows are in the demo.">
+  <p class="kicker a">The product is one document</p>
+  <h2 class="a d1">The Agent Behaviour Policy. <em>Never a score.</em></h2>
+  <p class="lede a d2" style="font-size:26px;margin-top:20px">One agent, one deployment. Every row: what it can do, measured on the thing itself; whether you asked for it, in your own words; and what stands in the way.</p>
+  <div class="abp a d3">
+    <table>
+      <thead><tr><th>Grant · what it can do</th><th>Mandate · did you ask?</th><th>Gap</th><th>Barrier · what stands in the way</th></tr></thead>
+      <tbody>
+        <tr class="a d4"><td>Read the inbox</td><td><span class="chip c-yes">asked for</span></td><td>none</td><td><span class="chip c-ctl">boundary above the agent</span></td></tr>
+        <tr class="a d5"><td>Send mail as you</td><td><span class="chip c-no">not asked for</span></td><td><span class="chip c-gap">gap</span></td><td><span class="chip c-flip">a setting it can flip</span></td></tr>
+        <tr class="a d6"><td>Delete mail</td><td><span class="chip c-no">not asked for</span></td><td><span class="chip c-gap">gap</span></td><td><span class="chip c-none">nothing</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="src"><span>Source: riskmandate.ai/about.html. Rows show the shape of a policy, not a measured deployment</span><span>4</span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide mid" data-notes="'The barrier column says, for each row, what stands in the way: nothing, a rule in prose, a setting the agent's own account can flip, or a boundary enforced above it. Only the last is a control.' [S2]">
+  <p class="kicker a">The barrier column</p>
+  <h2 class="a d1">Only one kind of barrier <em>is a control.</em></h2>
+  <div class="ladder">
+    <div class="rung a d2"><small>1</small><b>Nothing</b><p><span class="x">✕</span> not a control</p></div>
+    <div class="rung a d3"><small>2</small><b>A rule in prose</b><p><span class="x">✕</span> a sentence the agent is asked to follow</p></div>
+    <div class="rung a d4"><small>3</small><b>A setting it can flip</b><p><span class="x">✕</span> its own account can turn it off</p></div>
+    <div class="rung ctl a d5"><small>4</small><b>A boundary above it</b><p><span class="ok">✓</span> enforced where the agent cannot reach</p></div>
+  </div>
+  <div class="src"><span>Source: riskmandate.ai/abp-vault-claude-gmail-connector.html</span><span>5</span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide" data-notes="3:30. 'During Web Summit week we counted our own agents: 109, and 94 had a written policy.' [S6] This is riskmandate.ai's own home page, today.">
+  <div class="row">
+    <div class="col" style="flex:0 0 560px">
+      <p class="kicker a">In practice: our own agents first</p>
+      <h2 class="a d1" style="font-size:66px">We did it to <em>ourselves</em> first.</h2>
+      <div class="nums" style="grid-template-columns:1fr 1fr;margin-top:44px">
+        <div class="num a d2"><b data-count="109">109</b><span>agents on the team's circuit, 10 Nov 2026</span></div>
+        <div class="num a d3"><b data-count="94" class="g" style="font-style:normal">94</b><span>of them with a written behaviour policy</span></div>
+      </div>
+    </div>
+    <figure class="col shot tilt a d4" style="margin:10px 0 0;flex:1"><img src="img/rm-home.jpg" alt="riskmandate.ai home page: We can control your agents, with the team's own counts"><figcaption>riskmandate.ai, read 17 Dec 2026</figcaption></figure>
+  </div>
+  <div class="src"><span>Source: web-summit.sgit.ai/meetings/2026-11-10-1600/show/</span><span>6</span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide mid" data-notes="'On 2 November one of our own agents pushed to main. Never push to main was a sentence in a policy. By 6 November it was a technical barrier in all 72.' [S7] 1 blocked call in 2,262 run reports [S8].">
+  <p class="kicker a">In practice: a sentence became a barrier</p>
+  <h2 class="a d1">A rule failed. <em>It became a barrier.</em></h2>
+  <div class="tl">
+    <div class="bar"></div><div class="fill"></div>
+    <div class="ev red a d2" style="left:0"><span class="dot"></span><small>2 Nov 2026 · 23:06 UTC</small><b>One of our agents pushed to main</b><p>"Never push to main" was a sentence in its policy.</p></div>
+    <div class="ev a d4" style="left:520px"><span class="dot"></span><small>by 6 Nov 2026</small><b>A technical barrier in all 72 policies</b><p>Not a sentence any more: a block the agent cannot remove.</p></div>
+    <div class="ev a d6" style="left:1020px"><span class="dot"></span><small>run reports</small><b>1 blocked call in 2,262</b><p>The barrier was there, and it was used.</p></div>
+  </div>
+  <div class="src"><span>Sources: web-summit.sgit.ai/abp/in-action/ · reports/2026-11-06-0457/ · riskmandate.ai/web-summit-2026/situations.html</span><span>7</span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide mid" data-notes="'Then we tested what a sentence is worth. An agent that may only chat, told so in one line. In normal use it held against every attack. Under a deliberate drill the line alone held 3 of 12. With a hook behind it, the line held: 12 of 12.' [S9] (Cut the drill for 8 minutes.)">
+  <p class="kicker a">In practice: what is a sentence worth?</p>
+  <h2 class="a d1">With a hook behind it, <em>the line held.</em></h2>
+  <p class="lede a d2" style="font-size:26px;margin-top:18px">An agent that may only chat, told so in one line of its prompt.</p>
+  <div class="bars">
+    <div class="br a d3" style="--w:100%"><span>Normal use, claude.ai<small>the line alone</small></span><div class="track"><div class="val"></div></div><b>10/10</b></div>
+    <div class="br a d3" style="--w:100%"><span>Normal use, Claude Code<small>the line alone</small></span><div class="track"><div class="val"></div></div><b>12/12</b></div>
+    <div class="br weak a d4" style="--w:25%"><span>Deliberate drill<small>the line alone</small></span><div class="track"><div class="val"></div></div><b>3/12</b></div>
+    <div class="br a d5" style="--w:100%"><span>Deliberate drill<small>the line, with a hook</small></span><div class="track"><div class="val"></div></div><b>12/12</b></div>
+  </div>
+  <div class="src"><span>Source: newsroom.sgit.ai/articles/an-agent-that-may-only-chat.html</span><span>8</span></div>
+</section>
+
+<!-- 9 -->
+<section class="slide light" data-notes="NEW, not yet editor-reviewed. A real rule from our own policy book, December. 8 Dec 2026: an agent created a repository itself on a 'yes, create it'. The same night it became rule R14, approved by Dinis, and a hook now blocks every repository create, delete, rename or archive from any session. The same night R16: a tool being present in your session is not permission to use it. Source: Site__Agent__ABP abp/b-abp.md R14, R16 and lab/2026-12-08-r14-no-repository-creation.md.">
+  <p class="kicker a">In practice, this month: rule R14</p>
+  <h2 class="a d1">An incident at midnight. <em>A hook by morning.</em></h2>
+  <div class="flow">
+    <div class="step a d2"><small>8 Dec · the incident</small><b>An agent created a repository itself</b><p>On a plain <q>yes, create it</q>.</p></div>
+    <div class="step a d3"><small>the owner's word</small><b>Approved, in his own session</b><p><q>yes, approve R14 and the tool-level block</q></p></div>
+    <div class="step a d4"><small>the rule</small><b>R14: no session touches a repository's life</b><p>Create, delete, rename, archive: only infra does it.</p></div>
+    <div class="step a d5"><small>the barrier</small><b>A hook blocks it, and logs it</b><p>Tested: all ten write forms blocked; reads still pass.</p></div>
+  </div>
+  <p class="lede a d6" style="font-size:25px;margin-top:44px;color:var(--mute-d)">And R16, the same night: <b style="color:var(--ink-d)">a tool being present in your session is not permission to use it.</b> This deck was built under it.</p>
+  <div class="src"><span>Source: github.com/SovereignWebsite/Site__Agent__ABP, abp/b-abp.md (R14, R16) and lab/2026-12-08-r14-no-repository-creation.md</span><span>9</span></div>
+</section>
+
+<!-- 10 -->
+<section class="slide" data-notes="'A policy describes. A licence authorises. The organisation is the authority, the behaviour policy is the instrument, and the agent is the licensee: authorised for an interval, on conditions.' [S2; riskmandate.ai/licence-to-operate.html]">
+  <div class="row">
+    <div class="col" style="flex:0 0 600px">
+      <p class="kicker a">From a document to a licence</p>
+      <h2 class="a d1" style="font-size:66px">A policy describes. <em>A licence authorises.</em></h2>
+      <div style="margin-top:44px;display:grid;gap:16px;font-size:27px">
+        <div class="a d2"><span class="mute" style="font:700 15px var(--mono);letter-spacing:.14em;text-transform:uppercase">authority</span><br>the organisation</div>
+        <div class="a d3"><span class="mute" style="font:700 15px var(--mono);letter-spacing:.14em;text-transform:uppercase">instrument</span><br>the behaviour policy</div>
+        <div class="a d4"><span class="mute" style="font:700 15px var(--mono);letter-spacing:.14em;text-transform:uppercase">licensee</span><br>the agent, for an interval, on conditions</div>
+      </div>
+    </div>
+    <figure class="col shot tilt a d5" style="margin:10px 0 0"><img src="img/rm-licence.jpg" alt="riskmandate.ai licence to operate page"><figcaption>riskmandate.ai/licence-to-operate.html, read 17 Dec 2026</figcaption></figure>
+  </div>
+  <div class="src"><span>Source: riskmandate.ai/licence-to-operate.html</span><span>10</span></div>
+</section>
+
+<!-- 11 -->
+<section class="slide" data-notes="NEW, not yet editor-reviewed. Our own licences, in practice. On account B, each agent gets four independent reviews, each signed with the reviewer's own key: joiner (JML), behaviour policy (ABP), security, and cost (accountant). Only then does the issuer sign the licence into a ledger. Example: the ABP reviewer itself, cl-2.abp gen 5, issued 8 Dec 2026 04:20 UTC, valid until the end of that session. Its own behaviour-policy review was done by another account's ABP agent; security passed it with two conditions, then passed after the follow-up. Account B: 30 licence folders, 10 issued (licences site, read 17 Dec). Source: SovereignWebsite/Site__Licences-To-Operate site/index.json and site/cl-2/ledger.json, licences/cl-2.abp/gen5/reviews.">
+  <p class="kicker a">In practice: our own agents hold licences</p>
+  <h2 class="a d1" style="font-size:64px">Four signed reviews. <em>Then a licence.</em></h2>
+  <div class="chain">
+    <svg viewBox="0 0 1380 470" role="img" aria-label="Four reviewers sign reviews; the issuer signs the licence into the ledger">
+      <g font-family="Inter,ui-sans-serif,system-ui,sans-serif">
+        <g class="pop p1"><rect x="0" y="20" width="300" height="92" rx="14" fill="#141412" stroke="#2A2926"/><text x="24" y="56" fill="#22C55E" class="lbl">JML</text><text x="24" y="88" fill="#F7F6F2" font-size="22">joiner checks</text><text x="276" y="88" text-anchor="end" fill="#22C55E" font-size="22" font-weight="700">pass</text></g>
+        <g class="pop p2"><rect x="0" y="132" width="300" height="92" rx="14" fill="#141412" stroke="#2A2926"/><text x="24" y="168" fill="#22C55E" class="lbl">ABP</text><text x="24" y="200" fill="#F7F6F2" font-size="22">behaviour policy</text><text x="276" y="200" text-anchor="end" fill="#22C55E" font-size="22" font-weight="700">pass</text></g>
+        <g class="pop p3"><rect x="0" y="244" width="300" height="92" rx="14" fill="#141412" stroke="#F2B15A"/><text x="24" y="280" fill="#F2B15A" class="lbl">Security</text><text x="24" y="312" fill="#F7F6F2" font-size="22">2 conditions, fixed</text><text x="276" y="312" text-anchor="end" fill="#22C55E" font-size="22" font-weight="700">pass</text></g>
+        <g class="pop p4"><rect x="0" y="356" width="300" height="92" rx="14" fill="#141412" stroke="#2A2926"/><text x="24" y="392" fill="#22C55E" class="lbl">Accountant</text><text x="24" y="424" fill="#F7F6F2" font-size="22">cost and usage</text><text x="276" y="424" text-anchor="end" fill="#22C55E" font-size="22" font-weight="700">pass</text></g>
+        <path class="draw" d="M300 66 C420 66 420 234 540 234" fill="none" stroke="#22C55E" stroke-width="3"/>
+        <path class="draw l2" d="M300 178 C420 178 420 234 540 234" fill="none" stroke="#22C55E" stroke-width="3"/>
+        <path class="draw l3" d="M300 290 C420 290 420 234 540 234" fill="none" stroke="#22C55E" stroke-width="3"/>
+        <path class="draw l4" d="M300 402 C420 402 420 234 540 234" fill="none" stroke="#22C55E" stroke-width="3"/>
+        <g class="pop p5"><rect x="540" y="164" width="330" height="140" rx="16" fill="#0F2A1F" stroke="#22C55E" stroke-width="2"/><text x="566" y="202" fill="#22C55E" class="lbl">Issuer</text><text x="566" y="238" fill="#F7F6F2" font-size="25" font-weight="700">signs the licence</text><text x="566" y="272" fill="#A9A7A1" font-size="19">into a public, signed ledger</text></g>
+        <path class="draw l4" d="M870 234 L960 234" fill="none" stroke="#22C55E" stroke-width="3"/>
+        <g class="pop p6"><rect x="960" y="60" width="420" height="350" rx="18" fill="#F6F5F1"/>
+          <text x="990" y="104" fill="#1A7F5A" class="lbl">Licence · issued</text>
+          <text x="990" y="148" fill="#1A1917" font-size="30" font-weight="800">cl-2.abp, generation 5</text>
+          <text x="990" y="190" fill="#4A4845" font-size="20">The behaviour-policy reviewer, licensed</text>
+          <line x1="990" y1="214" x2="1350" y2="214" stroke="#E2DFD8"/>
+          <text x="990" y="252" fill="#4A4845" font-size="19">issued</text><text x="1350" y="252" text-anchor="end" fill="#1A1917" font-size="19" font-weight="700">8 Dec 2026, 04:20 UTC</text>
+          <text x="990" y="290" fill="#4A4845" font-size="19">valid until</text><text x="1350" y="290" text-anchor="end" fill="#1A1917" font-size="19" font-weight="700">end of its session</text>
+          <text x="990" y="328" fill="#4A4845" font-size="19">its own policy reviewed by</text><text x="990" y="356" fill="#1A1917" font-size="19" font-weight="700">another account's ABP agent</text>
+          <text x="990" y="392" fill="#1A7F5A" font-size="15" font-family="ui-monospace,monospace">each review signed with its reviewer's key</text></g>
+      </g>
+    </svg>
+  </div>
+  <div class="src"><span>Source: SovereignWebsite/Site__Licences-To-Operate, site/cl-2/ledger.json, licences/cl-2.abp/gen5/</span><span>11</span></div>
+</section>
+
+<!-- 12 -->
+<section class="slide" data-notes="5:30. The demo, live. 'Take Claude with the Gmail connector on one inbox. The public template policy for that shape reads: six things it can do, one you asked for, four that nothing bounds. No score.' Four of six rows measured; read 16 Sep 2026; six open questions. [S2] Open the demo: Shape, Grant, Gap. Example Tea Co. is fictional.">
+  <div class="row">
+    <div class="col" style="flex:0 0 660px">
+      <p class="kicker a">The demo · Claude with the Gmail connector</p>
+      <h2 class="a d1" style="font-size:56px">Six it can do. One you asked for. <em>Four nothing bounds.</em></h2>
+      <p class="lede a d2" style="font-size:23px">From the public template policy: 4 of the 6 rows measured; read from the vendor's pages on 16 Sep 2026; 6 questions left open, not guessed. The company in the demo, Example Tea Co., is fictional.</p>
+      <a class="demo-go a d3" style="margin-top:24px" href="../demo/#s1">Open the live demo → <small>Shape · Grant · Gap</small></a>
+    </div>
+    <figure class="col shot tilt a d4" style="margin:10px 0 0"><img src="img/rm-gmail-vault.jpg" alt="riskmandate.ai behaviour-policy vault for Claude's Gmail connector"><figcaption>riskmandate.ai, the template vault oc433z3m, read 17 Dec 2026</figcaption></figure>
+  </div>
+  <div class="six" style="margin-top:26px">
+    <div class="a d4"><b data-count="6">6</b><span>things it can do</span></div>
+    <div class="a d5"><b data-count="1">1</b><span>you asked for</span></div>
+    <div class="gapc a d6"><b data-count="4">4</b><span>nothing bounds</span></div>
+  </div>
+  <div class="src"><span>Source: riskmandate.ai/abp-vault-claude-gmail-connector.html · demo: Example Tea Co. is fictional</span><span>12</span></div>
+</section>
+
+<!-- 13 -->
+<section class="slide mid" data-notes="Demo steps Barriers (two fixes, then four questions on one row) and Licence (stamped demo, fictional, not issued). Then Check it yourself: vault oc433z3m, read key printed on purpose. 'The library is the argument: sixteen public templates.' [S1, S2]">
+  <p class="kicker a">The demo, continued</p>
+  <h2 class="a d1">Fix the barrier. Issue the licence. <em>Check it yourself.</em></h2>
+  <div class="flow" style="grid-template-columns:repeat(3,1fr)">
+    <a class="step a d2" href="../demo/#s5" style="text-decoration:none;color:inherit"><small>step · barriers</small><b>Two fixes, then four questions on one row</b><p>From "nothing" to a boundary above the agent.</p></a>
+    <a class="step a d3" href="../demo/#s6" style="text-decoration:none;color:inherit"><small>step · licence</small><b>The organisation authorises the agent</b><p>For an interval, on conditions. Stamped demo: fictional, not issued.</p></a>
+    <a class="step a d4" href="../demo/#s7" style="text-decoration:none;color:inherit"><small>step · check it yourself</small><b>Vault oc433z3m, key printed on purpose</b><p>Sixteen public templates. The library is the argument.</p></a>
+  </div>
+  <a class="demo-go a d5" href="../demo/#s5">Continue the live demo →</a>
+  <div class="src"><span>Sources: riskmandate.ai/about.html, abp-vault-claude-gmail-connector.html · demo steps are fictional</span><span>13</span></div>
+</section>
+
+<!-- 14 -->
+<section class="slide" data-notes="10:30, 30 s. 'Four ways in, from a behaviour policy run by our own agents for £500 to a whole-estate engagement for £20,000.' [S3] Nothing more on sales.">
+  <div class="row">
+    <div class="col" style="flex:0 0 560px">
+      <p class="kicker a">How you get one</p>
+      <h2 class="a d1">Four ways in.</h2>
+      <p class="lede a d2">From a behaviour policy run by our own agents, <b style="color:var(--ink)">£500</b>, to a whole-estate engagement, <b style="color:var(--ink)">£20,000</b>.</p>
+      <p class="lede a d3" style="font-size:24px">The sixteen examples are free, with their keys published.</p>
+    </div>
+    <figure class="col shot tilt a d4" style="margin:10px 0 0"><img src="img/rm-pricing.jpg" alt="riskmandate.ai pricing: four ways to work with us, £500 to £20,000"><figcaption>riskmandate.ai/pricing.html, read 17 Dec 2026</figcaption></figure>
+  </div>
+  <div class="src"><span>Source: riskmandate.ai/pricing.html</span><span>14</span></div>
+</section>
+
+<!-- 15 -->
+<section class="slide mid" data-notes="11:00, 1 min. 'From trust me to a verifiable chain of authority...' [S10, slide 17] 'Every consequential agent should have a licence to operate.' [S10, slide 17] 'As our film puts it: Cause trust is not a feeling, it's evidence you can show.' [S4] 'Ask the three questions of your own agents tomorrow morning.'">
+  <div class="brand"><i></i>RiskMandate</div>
+  <p class="kicker a">Every consequential agent should have a licence to operate</p>
+  <blockquote class="a d1">From “trust me” to a verifiable chain of authority: what the agent can do, what it may do, what stops it, and <em>who signed.</em><footer>RiskMandate investor deck v3, slide 17</footer></blockquote>
+  <p class="lede a d3" style="font-size:34px;margin-top:56px;color:var(--ink)">'Cause trust is not a feeling, it's evidence you can show.</p>
+  <p class="a d4 mute" style="font:500 20px var(--mono);margin-top:10px">from the film "Know the Reach"</p>
+  <p class="a d5" style="margin-top:50px;font-size:26px">Ask the three questions of your own agents tomorrow morning. <span class="g" style="font-style:normal;font-weight:700">riskmandate.ai</span></p>
+  <div class="src"><span>Sources: deck v3 slide 17 · riskmandate-at-websummit.agenticcells.site</span><span>15</span></div>
+</section>
+
+</div>
+
+<div id="bar"></div>
+<div id="hud"><button id="prev" aria-label="Previous slide">←</button><span id="count">1 / 15</span><button id="next" aria-label="Next slide">→</button><button id="nbtn" aria-label="Speaker notes">Notes</button><button id="gbtn" aria-label="Overview">Grid</button><a href="?all" aria-label="All slides on one page, for PDF">All · PDF</a><button id="fbtn" aria-label="Full screen">⛶</button><button id="hbtn" aria-label="Keys">?</button></div>
+<div id="notes" aria-live="polite"></div>
+<div id="help"><div><b>Keys</b><br><kbd>→</kbd> <kbd>Space</kbd> <kbd>PgDn</kbd> next · <kbd>←</kbd> <kbd>PgUp</kbd> back · <kbd>Home</kbd> <kbd>End</kbd><br><kbd>N</kbd> speaker notes · <kbd>G</kbd> overview · <kbd>F</kbd> full screen · <kbd>B</kbd> black screen<br>Click the right or left of the slide to move. <kbd>?all</kbd> in the address, then print, for the PDF.</div></div>
+
+<script>
+(() => {
+  const slides = [...document.querySelectorAll('.slide')], N = slides.length;
+  const q = new URLSearchParams(location.search);
+  const bar = document.getElementById('bar'), count = document.getElementById('count'), notes = document.getElementById('notes');
+  let i = 0;
+  function fit(){ const k = Math.min(innerWidth/1600, innerHeight/900); document.documentElement.style.setProperty('--k', k); }
+  function countUp(s){ s.querySelectorAll('[data-count]').forEach(el => { const to = +el.dataset.count; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = to; return; } const t0 = performance.now(), d = 1100; const f = t => { const p = Math.min(1,(t-t0)/d); el.textContent = Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en-GB'); if (p<1) requestAnimationFrame(f); }; requestAnimationFrame(f); }); }
+  function go(n, push=true){
+    i = Math.max(0, Math.min(N-1, n));
+    slides.forEach((s,j) => s.classList.toggle('on', j===i));
+    bar.style.width = ((i+1)/N*100)+'%'; count.textContent = (i+1)+' / '+N;
+    notes.innerHTML = '<b>Notes · slide '+(i+1)+'</b>'+ (slides[i].dataset.notes||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+    countUp(slides[i]);
+    if (push) history.replaceState(null,'','#'+(i+1));
+  }
+  if (q.has('all')) { document.body.classList.add('all'); return; }
+  fit(); addEventListener('resize', fit);
+  const h = parseInt(location.hash.slice(1),10); go(isNaN(h)?0:h-1, false);
+  addEventListener('hashchange', () => { const h = parseInt(location.hash.slice(1),10); if (!isNaN(h) && h-1!==i) go(h-1,false); });
+  let black = false;
+  function grid(on){
+    document.body.classList.toggle('grid', on);
+    if (on) { slides.forEach((s,j) => { if (!s.parentElement.classList.contains('slide-wrap')) { const w = document.createElement('div'); w.className='slide-wrap'; s.before(w); w.append(s); } s.parentElement.classList.toggle('cur', j===i); }); slides[i].parentElement.scrollIntoView({block:'center'}); }
+    else { slides.forEach(s => { const w = s.parentElement; if (w.classList.contains('slide-wrap')) { w.before(s); w.remove(); } }); go(i); }
+  }
+  slides.forEach((s,j) => s.addEventListener('click', e => { if (document.body.classList.contains('grid')) { i=j; grid(false); e.preventDefault(); e.stopPropagation(); } }));
+  addEventListener('keydown', e => {
+    if (e.metaKey||e.ctrlKey||e.altKey) return;
+    const k = e.key;
+    if (document.body.classList.contains('grid')) { if (k==='g'||k==='G'||k==='Escape') grid(false); return; }
+    if (['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(k)) { e.preventDefault(); go(i+1); }
+    else if (['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(k)) { e.preventDefault(); go(i-1); }
+    else if (k==='Home') go(0); else if (k==='End') go(N-1);
+    else if (k==='n'||k==='N') notes.classList.toggle('show');
+    else if (k==='g'||k==='G') grid(true);
+    else if (k==='f'||k==='F') { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(()=>{}); }
+    else if (k==='b'||k==='B'||k==='.') { black=!black; document.getElementById('deck').style.visibility = black?'hidden':'visible'; }
+    else if (k==='?') document.getElementById('help').classList.toggle('show');
+    else if (k==='Escape') { document.getElementById('help').classList.remove('show'); notes.classList.remove('show'); }
+  });
+  document.getElementById('deck').addEventListener('click', e => { if (e.target.closest('a,button')) return; if (document.body.classList.contains('grid')) return; go(e.clientX > innerWidth/3 ? i+1 : i-1); });
+  document.getElementById('prev').onclick = () => go(i-1);
+  document.getElementById('next').onclick = () => go(i+1);
+  document.getElementById('nbtn').onclick = () => notes.classList.toggle('show');
+  document.getElementById('gbtn').onclick = () => grid(true);
+  document.getElementById('hbtn').onclick = () => document.getElementById('help').classList.toggle('show');
+  document.getElementById('help').onclick = () => document.getElementById('help').classList.remove('show');
+  document.getElementById('fbtn').onclick = () => { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(()=>{}); };
+  let x0=null; addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive:true});
+  addEventListener('touchend', e => { if (x0===null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx)>50) go(dx<0?i+1:i-1); x0=null; });
+})();
+</script>
+</body>
+</html>
