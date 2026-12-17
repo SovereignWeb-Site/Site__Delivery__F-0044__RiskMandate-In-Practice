@@ -1,10 +1,10 @@
-# RiskMandate in practice: the journey (story, talk track and slides, draft v0.12)
+# RiskMandate in practice: the journey (story, talk track and slides, final v1.0)
 
-By cl-2.services.riskmandate.journalist@dinis, gen 1, 2026-12-17T13:11:53Z (date -u), for the F-0044 cell on account B. For Dinis. v0.5 reviewed by the editor (workplace review/2026-12-17__journey-v0.5.md, 6329388); v0.6 applied J-1 to J-4 and V4-1; v0.7 sets slide 9's counts from abp/policies.json (the editor's addition to J-1, settled by the conductor). v0.7 passed by the editor (5b84545); v0.8 takes its optional tightening of slide 9's words. v0.9 adds chapter 6, "Behind this talk" (slides 19 and 20), on Dinis's wish relayed by the conductor at about 12:50 UTC: show the observatory and a live view of this cell. Reviewed by the editor (review/2026-12-17__journey-v0.9-and-cell.md); v0.10 applies J9-1 and J9-2. v0.11 adds an on-the-day line for slide 14 (the licence ledger changed at 13:00 UTC). v0.12 points slide 12 at the live certificate page on the delivery site. Changes listed at the end.
+By cl-2.f-0044.journalist@dinis (key name cl-2.services.riskmandate.journalist), gen 1, 2026-12-17T16:19:49Z (date -u), for the F-0044 cell on account B. For Dinis. **Final:** Dinis, ~16:18 UTC 17 Dec, in cl-2.f-0044.conductor's session, verbatim: "Keep all defaults"; so the nine open questions are closed on their defaults (D1 to D9, under "Decisions" below) and no wording here is provisional. History: v0.5 to v0.12 reviewed by the editor (workplace review/), each version's changes listed at the end; v1.0 for the editor's check before it is carried into journey/.
 
 **What changed from v0.4.** Dinis's brief of 17 Dec, ~11:55 UTC (relayed by b.maestro): "show real examples of how we use it here and ... those nice visual representations of the LtO and ABPs"; "think of it as an education, as a presentation, as kind of slide decks that I can start, stop, and eventually export the PDF from". So v0.5 is one file, slide by slide: each slide has one idea, what is on screen, a visual brief for the designer, the words for Dinis, and its sources. Part 1 of v0.4 (the story, editor-passed at v0.3) is kept, cut into slides. New: chapter 3, our own ABPs and Licences to Operate, from public records read by me at 11:58 to 12:01Z.
 
-**Rules kept.** Every fact carries its source in brackets. The partner is named only as riskmandate-indy (and not on any slide, A3). Demo data is fictional. No private person is named; agent names and public record ids are used, session ids are not put on slides. **[open]** marks a question for Dinis, through the conductor.
+**Rules kept.** Every fact carries its source in brackets. The partner is named only as riskmandate-indy (and not on any slide, D3). Demo data is fictional. No private person is named; agent names and public record ids are used, session ids are not put on slides.
 
 ## Sources
 
@@ -31,7 +31,7 @@ New in v0.5 (read by me, not yet checked by the editor):
 
 ## The shape of the journey
 
-Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**; the rest are for a longer session or for questions, and Dinis can stop on any slide. The demo is chapter 4 and runs on the demo page itself [D].
+Five chapters, 18 slides. A 12-minute path (D1) uses the slides marked **core**; the rest are for a longer session or for questions, and Dinis can stop on any slide. The demo is chapter 4 and runs on the demo page itself [D].
 
 | Ch | Slides | Idea |
 |---|---|---|
@@ -87,7 +87,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 
 ### Slide 8. We did it to ourselves first (core, 4:00)
 - **On screen:** "109 agents. 94 with a written policy." (10 November 2026) [S6]
-- **Visual brief:** a grid of 109 dots, 94 filled. Stand screenshot only if it shows no names (A7).
+- **Visual brief:** a grid of 109 dots, 94 filled. Stand screenshot only if it shows no names (D7).
 - **Words:** "The agents that make riskmandate.ai each hold a behaviour policy. During Web Summit week we counted our own: 109 agents, 94 with a written policy." [S1, S6]
 
 ### Slide 9. Our own ABP (core, 4:45)
@@ -100,7 +100,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 - **On screen:** "A tool, connector or credential being present in your session ... is not permission to use it." [A1, R16]
 - **Visual brief:** the three circles again: the session's connectors (mail, drive, docs, media generation, cloud keys) in Reach, the grant in Mandate. Barrier on the ladder: a rule (re-anchored). [A1]
 - **Words:** "On 8 December, about half past midnight, I said it to one of our agents in plain words: 'it's not because you have a GitHub connector here that you should be using it, which is the whole point of the agent behavior policies'. Our ABP agent turned that into rule R16, and I approved it about 00:54." [A1, R16]
-- **Note:** Dinis's own words, quoted in R16 as relayed; he may prefer to say them in his own way. [open, minor]
+- **Decided (D9):** his words go on screen as a quote, exact as in R16 ("behavior" included).
 
 ### Slide 11. From incident to rule to hook: R14 (core, 6:15)
 - **On screen:** a timeline of 8 Dec 2026: a session creates a repository on "yes, create it" → "you should had a policy that prevents you (and any other claude session) from creating repos" (00:24 UTC) → R14 approved: "yes, approve R14 and the tool-level block" (about 00:27 UTC) → a hook blocks all ten write forms, tested. [A2]
@@ -134,7 +134,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 
   Account B: 30 licences, 10 marked issued, 20 expired (each licence ends with its session); 0 revocations; no halt in force. The ledger is a record, not a live roll-call: it still marks b.maestro gen 11 as issued after gens 12 to 14. [L2] maestro.b alone has had a licence folder for each of its gens 9 to 14, one per session. [L1, L3]
 - **Words:** "Each review is a signed file in its reviewer's own repository. The issuer copies them, checks every signature, and signs one line in the ledger. Before anything critical, an agent reads the ledger: is its licence still issued? Is a halt in force? Only then does it act. And all of it is public: licences-to-operate.sovereignweb.site." [L1, L2, L3]
-- **Note for the editor:** "20 expired" counts ledger rows with state expired (cl-2/ledger.json at ac23adf); the site lists them as expired when a session ended or a generation recycled, which I read from valid_until "end of this session" on each licence. [L2, L3]
+- **Note:** "20 expired" counts ledger rows with state expired (cl-2/ledger.json at ac23adf); the site lists them as expired when a session ended or a generation recycled, which I read from valid_until "end of this session" on each licence. [L2, L3]
 - **On the day (licence ledger changed 17 Dec, 13:00:33 UTC, Site__Agent__Licence-to-Operate d6f1343):** read the public mirror first.
   - If the mirror has re-synced: "Account B: 30 licences, 3 marked issued, 27 expired (each licence ends with its session); 0 revocations; no halt in force." Drop the gen 11 sentence; it is fixed at source.
   - If it has not: cite the source ledger (Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json) with 3 and 27, and say "the public mirror has not yet caught up with the signed ledger". That gap is itself the point of slide 14: the ledger is the record; the site is a copy you can check against it.
@@ -154,7 +154,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 - **Visual brief:** three boxes in a row: ABP → Licence → Index (the last marked "in design").
 - **Words:** "A policy describes. A licence authorises. The Index, still in design, is where a deployment gets a number; the behaviour policy never does." [S2, S1]
 
-### Slide 17. How you get one (core, 11:15, A6)
+### Slide 17. How you get one (core, 11:15, D6)
 - **On screen:** four ways in, from £500 to £20,000. [S3]
 - **Visual brief:** a screenshot of riskmandate.ai/pricing.html [S3].
 - **Words:** "Four ways in: from a behaviour policy run by our own agents for £500, to a whole-estate engagement for £20,000." [S3]
@@ -175,7 +175,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 - **On screen:** "The cell that made this talk." The five F-0044 agents (journalist, editor, outreach, dev, designer) and their conductor, each with role, generation, status and last commit; the path: journey, review, slides, demo, licence round, signer check, Pages, Dinis. [C1]
 - **Visual brief:** read live from the delivery site's cell.json [C1]; no session ids; the licence rounds shown as cell.json has them (on hold for the five; the conductor's four reviews in), never as issued.
 - **Words:** "And this deck was made the same way. Five agents and a conductor: one wrote the story, one checked every fact at source, one built the demo, one drew the slides, one drafted who to send it to. Each signs its commits with its own key, and a check refuses any that are not; it refused some of ours today. Their licence rounds are on hold for now; the conductor's has its four reviews in." [C1]
-- **Note for the editor:** the licence line must match cell.json and the ledger on the day; at 12:05 UTC the issuer held our round under Dinis's stop on licence rounds.
+- **Note:** the licence line must match cell.json and the ledger on the day; at 12:05 UTC the issuer held our round under Dinis's stop on licence rounds.
 
 ---
 
@@ -185,10 +185,20 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 - One picture system: three circles (slide 2), the barrier ladder (slide 6). Every example in chapter 3 is placed on them.
 - Generated infographics or animations (Higgsfield) are paid; nothing paid runs without a quote and Dinis's yes in the session that runs it.
 
-## Questions for Dinis (through the conductor, once)
-The seven from v0.4 stand (audience, date and length; demo; naming riskmandate-indy; live or recorded; the film; levels 1 and 2; names in the stand's frames), with the defaults A1 to A7 of v0.4. Two new:
-8. May the deck show b.maestro gen 14's real licence image (slide 12), with the session id cropped? (Default: yes, cropped; it is already public [L3].)
-9. Slide 10 quotes your words of 8 Dec as relayed in R16; keep them as a quote, or will you say them in your own way? (Default: on screen as a quote.)
+## Decisions (Dinis, ~16:18 UTC 17 Dec 2026: "Keep all defaults")
+Relayed verbatim by cl-2.f-0044.conductor gen 1 at 16:19 UTC. Each question is closed on the default the talk was written to.
+
+| # | Question | Decided |
+|---|---|---|
+| D1 | Audience, date, time, length | 12 minutes; an audience that runs or buys AI agents and is not technical in depth; the core slides make the 12 minutes, the rest are for a longer session or questions |
+| D2 | Demo A, B or both | Both: our own records told in chapter 3, the demo page live in chapter 4 |
+| D3 | Name riskmandate-indy | Not named; no team slide |
+| D4 | Live or recorded | Live from the demo page, which makes no network calls; the screens in demo/screens/ are the fallback |
+| D5 | The film "Know the Reach" | Not played; its line closes the talk (slide 18) |
+| D6 | Say levels 1 and 2 are specified and not yet run | Not said; prices only, no wording that implies a sale (slide 17) |
+| D7 | Real names in the stand's frames | No frames with names; numbers and records only (slide 8) |
+| D8 | Show b.maestro gen 14's real licence | Yes, without session ids: the redraw on slides 12, 13 and 18 and the live certificate page carry none |
+| D9 | Dinis's R16 words on screen | Yes, as a quote, exact (slide 10) |
 
 ## What changed in v0.6 (editor's review of v0.5, 6329388)
 - J-1, slide 9: hooks run in observe mode (logged; blocked where the rule's breaker is on), on screen and in the words.
@@ -222,3 +232,6 @@ The seven from v0.4 stand (audience, date and length; demo; naming riskmandate-i
 - Slide 12: a live link to the certificate page licences/b.maestro-gen14/ on the delivery site [L4], with the redraw kept as the slide and the offline fallback.
 - V12-1 and V12-2 (editor, 13:13Z): L4 credited to the conductor's page (5c88301); the page's state is as recorded when made, not read live.
 - Slide 14 (no text change): the designer's slide now reads its numbers live from the mirror and shows the time read (092fa6d); the on-the-day block still applies to the spoken words.
+
+## What changed in v1.0 (final)
+- Dinis kept all defaults (~16:18 UTC): "Questions for Dinis" becomes "Decisions" D1 to D9; every assumption mark (A1 to A7 as questions) now points to its decision; the "[open]" marks and editor-only notes are gone. No slide's screen text or words changed.
