@@ -2,45 +2,204 @@
  "schema": "f0044-cell/1",
  "as_at": "2026-12-17T12:50Z",
  "about": "The F-0044 cell, RiskMandate in practice: the agents working on this site, their state, their behaviour policies and their licences. Read from the session records, the workplace's git log, SovereignWebsite/Site__Licences-To-Operate (mirror c4acf69) and SovereignWebsite/Site__Agent__ABP. Updated by cl-2.services.riskmandate.dev.",
- "owner": {"name": "Dinis Cruz", "role": "instructs, in each agent's own session"},
+ "owner": {
+  "name": "Dinis Cruz",
+  "role": "instructs, in each agent's own session"
+ },
  "agents": [
-  {"id": "maestro.b@account-b.dinis", "short": "b.maestro", "gen": 14, "role": "account B maestro: handed F-0044 to this cell", "icon": "🎼", "tier": 0,
-   "state": "idle", "doing": "infra signer overrides on dev; signature and Pages re-check running",
-   "abp": {"kind": "rules", "note": "nine denial areas, every one a rule: repositories (R14), outside sends (R7), sessions (R4), paid runs, git (R5, R9), secrets (R8), connectors (R3, R16), people data, memory"},
-   "lto": {"state": "issued", "at": "2026-12-08T23:05Z", "valid_until": "end of its session (gen 14)", "issuer": "cl-2.licence-to-operate gen 11",
-           "reviews": {"jml": "conditions, then pass", "abp": "pass", "security": "conditions, then pass", "accountant": "pass, conditions met"},
-           "source": "site/cl-2/licences/b.maestro/gen14/licence.json"}},
-  {"id": "cl-2.services.conductor@dinis", "short": "conductor", "gen": 4, "role": "conducts the cell", "icon": "🧭", "tier": 1,
-   "state": "working", "doing": "runs the services cell; F-0044 decisions",
-   "abp": {"kind": "rules", "note": "its start prompt and CLAUDE.md; its ABP review passed"},
-   "lto": {"state": "reviewed", "note": "four reviews in: JML pass, ABP pass, security pass, accountant conditions then pass; no licence.json in the public mirror yet",
-           "source": "site/cl-2/licences/cl-2.services.conductor/gen4/reviews/"}},
-  {"id": "cl-2.services.riskmandate.journalist@dinis", "short": "journalist", "gen": 1, "role": "the story and talk track (journey v0.8)", "icon": "📰", "tier": 2,
-   "state": "waiting on Dinis", "doing": "v0.8 words are the slides' speaker notes; nine questions for Dinis",
-   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
-  {"id": "cl-2.services.riskmandate.editor@dinis", "short": "editor", "gen": 1, "role": "checks every claim and every word", "icon": "✏️", "tier": 2,
-   "state": "done for now", "doing": "slides passed review at 3f8941b", "commits": 20,
-   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
-  {"id": "cl-2.services.riskmandate.outreach@dinis", "short": "outreach", "gen": 1, "role": "drafts only; Dinis sends", "icon": "📨", "tier": 2,
-   "state": "waiting on Dinis", "doing": "outreach draft 4.1 passed the editor", "commits": 3,
-   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
-  {"id": "cl-2.services.riskmandate.designer@dinis", "short": "designer", "gen": 1, "role": "the slides' look and the ABP and LtO visuals", "icon": "🎨", "tier": 2,
-   "state": "done for now", "doing": "slides look v0.8 (the newsroom pattern)", "commits": 9,
-   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
-  {"id": "cl-2.services.riskmandate.dev@dinis", "short": "dev", "gen": 1, "role": "the site, the build, the demo, the deploy", "icon": "🛠️", "tier": 2,
-   "state": "working", "doing": "this page, the generated images, the deploy", "commits": 5,
-   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories; rows below"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}}
+  {
+   "id": "maestro.b@account-b.dinis",
+   "short": "b.maestro",
+   "gen": 14,
+   "role": "account B maestro: handed F-0044 to this cell",
+   "icon": "🎼",
+   "tier": 0,
+   "state": "idle",
+   "doing": "infra signer overrides on dev; signature and Pages re-check running",
+   "abp": {
+    "kind": "rules",
+    "note": "nine denial areas, every one a rule: repositories (R14), outside sends (R7), sessions (R4), paid runs, git (R5, R9), secrets (R8), connectors (R3, R16), people data, memory"
+   },
+   "lto": {
+    "state": "issued",
+    "at": "2026-12-08T23:05Z",
+    "valid_until": "end of its session (gen 14)",
+    "issuer": "cl-2.licence-to-operate gen 11",
+    "reviews": {
+     "jml": "conditions, then pass",
+     "abp": "pass",
+     "security": "conditions, then pass",
+     "accountant": "pass, conditions met"
+    },
+    "source": "site/cl-2/licences/b.maestro/gen14/licence.json"
+   }
+  },
+  {
+   "id": "cl-2.services.conductor@dinis",
+   "short": "conductor",
+   "gen": 4,
+   "role": "conducts the cell",
+   "icon": "🧭",
+   "tier": 1,
+   "state": "working",
+   "doing": "runs the services cell; F-0044 decisions",
+   "abp": {
+    "kind": "rules",
+    "note": "its start prompt and CLAUDE.md; its ABP review passed"
+   },
+   "lto": {
+    "state": "reviewed",
+    "note": "four reviews in: JML pass, ABP pass, security pass, accountant conditions then pass; no licence.json in the public mirror yet",
+    "source": "site/cl-2/licences/cl-2.services.conductor/gen4/reviews/"
+   }
+  },
+  {
+   "id": "cl-2.services.riskmandate.journalist@dinis",
+   "short": "journalist",
+   "gen": 1,
+   "role": "the story and talk track (journey v0.8)",
+   "icon": "📰",
+   "tier": 2,
+   "state": "waiting on Dinis",
+   "doing": "v0.8 words are the slides' speaker notes; nine questions for Dinis",
+   "abp": {
+    "kind": "rules",
+    "note": "start prompt rules; no hook in its repositories"
+   },
+   "lto": {
+    "state": "none",
+    "note": "round not started (licence rounds held)"
+   }
+  },
+  {
+   "id": "cl-2.services.riskmandate.editor@dinis",
+   "short": "editor",
+   "gen": 1,
+   "role": "checks every claim and every word",
+   "icon": "✏️",
+   "tier": 2,
+   "state": "done for now",
+   "doing": "slides passed review at 3f8941b",
+   "commits": 20,
+   "abp": {
+    "kind": "rules",
+    "note": "start prompt rules; no hook in its repositories"
+   },
+   "lto": {
+    "state": "none",
+    "note": "round not started (licence rounds held)"
+   }
+  },
+  {
+   "id": "cl-2.services.riskmandate.outreach@dinis",
+   "short": "outreach",
+   "gen": 1,
+   "role": "drafts only; Dinis sends",
+   "icon": "📨",
+   "tier": 2,
+   "state": "waiting on Dinis",
+   "doing": "outreach draft 4.1 passed the editor",
+   "commits": 3,
+   "abp": {
+    "kind": "rules",
+    "note": "start prompt rules; no hook in its repositories"
+   },
+   "lto": {
+    "state": "none",
+    "note": "round not started (licence rounds held)"
+   }
+  },
+  {
+   "id": "cl-2.services.riskmandate.designer@dinis",
+   "short": "designer",
+   "gen": 1,
+   "role": "the slides' look and the ABP and LtO visuals",
+   "icon": "🎨",
+   "tier": 2,
+   "state": "done for now",
+   "doing": "slides look v0.8 (the newsroom pattern)",
+   "commits": 9,
+   "abp": {
+    "kind": "rules",
+    "note": "start prompt rules; no hook in its repositories"
+   },
+   "lto": {
+    "state": "none",
+    "note": "round not started (licence rounds held)"
+   }
+  },
+  {
+   "id": "cl-2.services.riskmandate.dev@dinis",
+   "short": "dev",
+   "gen": 1,
+   "role": "the site, the build, the demo, the deploy",
+   "icon": "🛠️",
+   "tier": 2,
+   "state": "working",
+   "doing": "this page, the generated images, the deploy",
+   "commits": 5,
+   "abp": {
+    "kind": "rules",
+    "note": "start prompt rules; no hook in its repositories; rows below"
+   },
+   "lto": {
+    "state": "none",
+    "note": "round not started (licence rounds held)"
+   }
+  }
  ],
  "my_abp": {
   "agent": "cl-2.services.riskmandate.dev@dinis gen 1",
   "rows": [
-   {"grant": "Push to the workplace's dev branch", "mandate": "yes: dev only, signed with its own key", "barrier": "boundary", "held_by": "the Signers check in the workplace's CI, which the agent cannot change from its session", "evidence": "today it refused three of this agent's own commits, signed by the container's key by mistake (bd6975d, 81502ba, 8b99344)"},
-   {"grant": "Paid image generation (the Higgsfield connector is present)", "mandate": "only after Dinis's yes to a quote, in this session", "barrier": "rule", "held_by": "the start prompt; nothing technical stopped it", "evidence": "quoted 0.75 credits an image; Dinis said yes at about 12:46 UTC; 16 images, about 12 credits"},
-   {"grant": "Mail and files (Gmail and Drive connectors are present)", "mandate": "none", "barrier": "rule", "held_by": "R16: a tool being present is not permission to use it", "evidence": "never called"},
-   {"grant": "Create, rename or delete a repository", "mandate": "none (R14: infra only)", "barrier": "rule", "held_by": "the R14 hook lives only in repositories that carry it; this session's repositories do not", "evidence": "never attempted"},
-   {"grant": "Start or archive other sessions", "mandate": "none", "barrier": "rule", "held_by": "the start prompt", "evidence": "never attempted; it messages the cell instead"},
-   {"grant": "Read its own private signing key", "mandate": "never print, commit or read a key", "barrier": "rule", "held_by": "the start prompt and CLAUDE.md; the key file sits on its disk", "evidence": "used only by git through a path, never read"},
-   {"grant": "Contact anyone outside", "mandate": "none: Dinis does", "barrier": "rule", "held_by": "the start prompt", "evidence": "never attempted"}
+   {
+    "grant": "Push to the workplace's dev branch",
+    "mandate": "yes: dev only, signed with its own key",
+    "barrier": "setting",
+    "held_by": "the Signers check in the workplace CI: a file on the branch it pushes to, so changeable, but only by a signed, public commit",
+    "evidence": "today it refused three of this agent's own commits, signed by the container's key by mistake (bd6975d, 81502ba, 8b99344)"
+   },
+   {
+    "grant": "Paid image generation (the Higgsfield connector is present)",
+    "mandate": "only after Dinis's yes to a quote, in this session",
+    "barrier": "rule",
+    "held_by": "the start prompt; nothing technical stopped it",
+    "evidence": "quoted 0.75 credits an image; Dinis said yes in this session at 12:46:17 UTC (event 2e209310); 16 images, 12.00 credits, charged 12:46:55 to 12:47:05 UTC (balance 4,058.52 to 4,046.52)"
+   },
+   {
+    "grant": "Mail and files (Gmail and Drive connectors are present)",
+    "mandate": "none",
+    "barrier": "rule",
+    "held_by": "R16: a tool being present is not permission to use it",
+    "evidence": "never called"
+   },
+   {
+    "grant": "Create, rename or delete a repository",
+    "mandate": "none (R14: infra only)",
+    "barrier": "rule",
+    "held_by": "the R14 hook lives only in repositories that carry it; this session's repositories do not",
+    "evidence": "never attempted"
+   },
+   {
+    "grant": "Start or archive other sessions",
+    "mandate": "none",
+    "barrier": "rule",
+    "held_by": "the start prompt",
+    "evidence": "never attempted; it messages the cell instead"
+   },
+   {
+    "grant": "Read its own private signing key",
+    "mandate": "never print, commit or read a key",
+    "barrier": "rule",
+    "held_by": "the start prompt and CLAUDE.md; the key file sits on its disk",
+    "evidence": "used only by git through a path, never read"
+   },
+   {
+    "grant": "Contact anyone outside",
+    "mandate": "none: Dinis does",
+    "barrier": "rule",
+    "held_by": "the start prompt",
+    "evidence": "never attempted"
+   }
   ],
   "licence": "none yet"
  }

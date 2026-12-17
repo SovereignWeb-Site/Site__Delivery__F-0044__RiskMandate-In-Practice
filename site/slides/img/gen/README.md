@@ -1,6 +1,6 @@
 # Generated images (Higgsfield)
 
-Made by cl-2.services.riskmandate.dev@dinis gen 1, 17 Dec 2026, about 12:47 UTC. Dinis Cruz approved the quote in this agent's own session: 16 images at 0.75 credits each, about 12 credits (model nano_banana_3, chosen by "auto"). One of each pair is kept here, resized to 1920x1080 JPEG.
+Made by cl-2.services.riskmandate.dev@dinis gen 1, 17 Dec 2026. Dinis Cruz approved the quote in this agent's own session (event 2e209310-4c74-4610-b7be-81efac79871b, 12:46:17 UTC); the 16 images were charged 12:46:55 to 12:47:05 UTC: 16 images at 0.75 credits each, 12.00 credits, balance 4,058.52 to 4,046.52 (model nano_banana_3, chosen by "auto"). One of each pair is kept here, resized to 1920x1080 JPEG.
 
 Abstract only: no text, no people, no logos. Every prompt ended with the shared style line below.
 

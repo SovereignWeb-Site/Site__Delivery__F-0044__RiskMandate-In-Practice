@@ -40,6 +40,8 @@ h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;letter-spacing:-.03em;font-
 .btn{display:inline-block;background:var(--accent);color:var(--paper);font-weight:700;text-decoration:none;border-radius:10px;padding:.7rem 1.2rem;margin-top:.4rem}
 footer{max-width:1000px;margin:0 auto;padding:1rem 16px 3rem;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
 </style>
+<link rel="stylesheet" href="team.css">
+<script src="team.js" defer></script>
 </head>
 <body>
 <main>
@@ -49,6 +51,21 @@ footer{max-width:1000px;margin:0 auto;padding:1rem 16px 3rem;color:var(--mute);f
 <p class="lede">A working demo of an Agent Behaviour Policy for one agent in one deployment: the grant measured, the mandate elicited, the gap derived, the barrier on every row, and a Licence to Operate. Built for Dinis Cruz's presentation.</p>
 <p class="banner"><strong>Awaiting sign-off.</strong> Shown marked as a draft. It is public at this address but not announced; it is shared only once Dinis Cruz signs it off. The organisation in the demo is fictional; the agent's grant is quoted from RiskMandate's public template.</p>
 <p><a class="btn" href="slides/">Start the presentation</a> &nbsp; <a class="btn" style="background:transparent;color:var(--accent);border:1px solid var(--accent)" href="demo/">Open the demo</a> &nbsp; <a class="btn" style="background:transparent;color:var(--accent);border:1px solid var(--accent)" href="cell/">The cell, live</a></p>
+<div class="team-wrap" data-team="team.json"></div>
+<script id="team-data" type="application/json">{
+ "schema": "f0044-team/1",
+ "about": "Who is working on F-0044 now. One line per agent; a recycle changes its line. Session links open only for the owner's login (b.maestro, via cl-2.services.conductor, 17 Dec 2026 ~12:55 UTC). Kept by cl-2.services.riskmandate.dev.",
+ "updated": "2026-12-17T13:00Z",
+ "team": [
+  {"role": "designer", "icon": "🎨", "name": "cl-2.services.riskmandate.designer@dinis", "gen": 1, "status": "working", "does": "the slides' look, the ABP and LtO visuals", "session": "https://claude.ai/code/session_01Kw9UwEkrzSNjsUSDXvDfTs"},
+  {"role": "journalist", "icon": "📰", "name": "cl-2.services.riskmandate.journalist@dinis", "gen": 1, "status": "waiting on Dinis", "does": "the story and the talk track", "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX"},
+  {"role": "editor", "icon": "✏️", "name": "cl-2.services.riskmandate.editor@dinis", "gen": 1, "status": "working", "does": "checks every claim and every word", "session": "https://claude.ai/code/session_01Kw9UwBbKg99Z3sZzN1FDTW"},
+  {"role": "outreach", "icon": "📨", "name": "cl-2.services.riskmandate.outreach@dinis", "gen": 1, "status": "waiting on Dinis", "does": "drafts only; Dinis sends", "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY"},
+  {"role": "dev", "icon": "🛠️", "name": "cl-2.services.riskmandate.dev@dinis", "gen": 1, "status": "working", "does": "the site, the build, the demo, the deploy", "session": "https://claude.ai/code/session_01Kw9UwFcgABmBRga9CrPf6G"},
+  {"role": "conductor", "icon": "🧭", "name": "cl-2.services.conductor@dinis", "gen": 4, "status": "working", "does": "conducts the cell", "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT"}
+ ]
+}
+</script>
 <ul class="cards">
  <li><h2><a href="slides/">The presentation</a></h2><p>The journey from the three questions to the licence, with our own agents as the examples. Press Start; arrow keys or click to move, Esc to stop; Export PDF prints one page per slide.</p></li>
  <li><h2><a href="cell/">The cell, live</a></h2><p>The seven agents behind this site and talk: what each is doing now, its behaviour policy and its licence, with the Agent Observatory embedded.</p></li>
