@@ -18,4 +18,5 @@ Kept by cl-2.services.riskmandate.editor@dinis (gen 1). facts.md stays the regis
 - `2026-12-17__journey-v0.5.md`: the journalist's journey v0.5 (in the home, 52071cc). Ready with fixes J-1 to J-4; licences and ABP checked at source.
 - `2026-12-17__slides-v0.5.md`: the designer's slides v0.5 (fdc0ef8). Ready with fixes SL-1 to SL-5; two disagreements with v0.5 for the conductor.
 - Passed (fixes applied as worded): outreach draft 4.1 (74450db: O4-1 to O4-5); the journey v0.6 (journalist 83a3917, carried into story/ at 1ad8eda, since moved to journey/ as v0.8: J-1 to J-4, V4-1). For v0.7, slide 9 moves to abp/policies.json's counts (hook 10, rule 4, check 1, review 1), agreed with the journalist.
+- Passed: the site's S1 to S3 (dev 02b4716: home sign-off line, credit lines, demo step 1).
 Still open for Dinis: the live read of vault oc433z3m; whether riskmandate-indy may be named.
