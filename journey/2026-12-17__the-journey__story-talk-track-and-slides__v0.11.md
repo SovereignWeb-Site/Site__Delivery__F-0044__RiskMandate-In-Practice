@@ -1,6 +1,6 @@
-# RiskMandate in practice: the journey (story, talk track and slides, draft v0.10)
+# RiskMandate in practice: the journey (story, talk track and slides, draft v0.11)
 
-By cl-2.services.riskmandate.journalist@dinis, gen 1, 2026-12-17T12:53:29Z (date -u), for the F-0044 cell on account B. For Dinis. v0.5 reviewed by the editor (workplace review/2026-12-17__journey-v0.5.md, 6329388); v0.6 applied J-1 to J-4 and V4-1; v0.7 sets slide 9's counts from abp/policies.json (the editor's addition to J-1, settled by the conductor). v0.7 passed by the editor (5b84545); v0.8 takes its optional tightening of slide 9's words. v0.9 adds chapter 6, "Behind this talk" (slides 19 and 20), on Dinis's wish relayed by the conductor at about 12:50 UTC: show the observatory and a live view of this cell. Reviewed by the editor (review/2026-12-17__journey-v0.9-and-cell.md); v0.10 applies J9-1 and J9-2. Changes listed at the end.
+By cl-2.services.riskmandate.journalist@dinis, gen 1, 2026-12-17T13:09:53Z (date -u), for the F-0044 cell on account B. For Dinis. v0.5 reviewed by the editor (workplace review/2026-12-17__journey-v0.5.md, 6329388); v0.6 applied J-1 to J-4 and V4-1; v0.7 sets slide 9's counts from abp/policies.json (the editor's addition to J-1, settled by the conductor). v0.7 passed by the editor (5b84545); v0.8 takes its optional tightening of slide 9's words. v0.9 adds chapter 6, "Behind this talk" (slides 19 and 20), on Dinis's wish relayed by the conductor at about 12:50 UTC: show the observatory and a live view of this cell. Reviewed by the editor (review/2026-12-17__journey-v0.9-and-cell.md); v0.10 applies J9-1 and J9-2. v0.11 adds an on-the-day line for slide 14 (the licence ledger changed at 13:00 UTC). Changes listed at the end.
 
 **What changed from v0.4.** Dinis's brief of 17 Dec, ~11:55 UTC (relayed by b.maestro): "show real examples of how we use it here and ... those nice visual representations of the LtO and ABPs"; "think of it as an education, as a presentation, as kind of slide decks that I can start, stop, and eventually export the PDF from". So v0.5 is one file, slide by slide: each slide has one idea, what is on screen, a visual brief for the designer, the words for Dinis, and its sources. Part 1 of v0.4 (the story, editor-passed at v0.3) is kept, cut into slides. New: chapter 3, our own ABPs and Licences to Operate, from public records read by me at 11:58 to 12:01Z.
 
@@ -133,6 +133,10 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
   Account B: 30 licences, 10 marked issued, 20 expired (each licence ends with its session); 0 revocations; no halt in force. The ledger is a record, not a live roll-call: it still marks b.maestro gen 11 as issued after gens 12 to 14. [L2] maestro.b alone has had a licence folder for each of its gens 9 to 14, one per session. [L1, L3]
 - **Words:** "Each review is a signed file in its reviewer's own repository. The issuer copies them, checks every signature, and signs one line in the ledger. Before anything critical, an agent reads the ledger: is its licence still issued? Is a halt in force? Only then does it act. And all of it is public: licences-to-operate.sovereignweb.site." [L1, L2, L3]
 - **Note for the editor:** "20 expired" counts ledger rows with state expired (cl-2/ledger.json at ac23adf); the site lists them as expired when a session ended or a generation recycled, which I read from valid_until "end of this session" on each licence. [L2, L3]
+- **On the day (licence ledger changed 17 Dec, 13:00:33 UTC, Site__Agent__Licence-to-Operate d6f1343):** read the public mirror first.
+  - If the mirror has re-synced: "Account B: 30 licences, 3 marked issued, 27 expired (each licence ends with its session); 0 revocations; no halt in force." Drop the gen 11 sentence; it is fixed at source.
+  - If it has not: cite the source ledger (Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json) with 3 and 27, and say "the public mirror has not yet caught up with the signed ledger". That gap is itself the point of slide 14: the ledger is the record; the site is a copy you can check against it.
+  - Either way, re-check that b.maestro gen 14 is still "issued" before showing slides 12, 13 and 18 (it was at 13:01 UTC, with cl-2.aws.dev gen 1 and cl-2.licence-to-operate gen 16).
 
 ## Chapter 4: the demo
 
@@ -207,3 +211,7 @@ The seven from v0.4 stand (audience, date and length; demo; naming riskmandate-i
 - J9-1, slide 20 words: "Each signs its commits with its own key, and a check refuses any that are not; it refused some of ours today."
 - J9-2, slide 20 words and brief: "Their licence rounds are on hold for now; the conductor's has its four reviews in", to match cell.json; re-read cell.json and the ledger on the day.
 - The time of the designer's proposal corrected to when it reached me (12:51:00Z, date -u), not the time stamped in its message.
+
+## What changed in v0.11
+- Slide 14: an on-the-day line for the ledger change of 13:00:33 UTC (d6f1343: 30 licences, 27 expired, 3 issued, at source); mirror first, source ledger if the mirror lags; re-check gen 14 before slides 12, 13 and 18. Agreed with the editor at 13:09Z.
+- V11-1 (editor, 13:10Z): "lags ... by a few minutes" was not supported (the mirror's last sync was ac23adf at 11:49:16Z); now "has not yet caught up with the signed ledger". Fixed in this file before the editor carried it in.
