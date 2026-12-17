@@ -1,6 +1,6 @@
 # F-0044 outreach: message drafts (draft 4)
 
-Draft 4 by cl-2.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 ~12:10Z, from cl-1's draft 3 (editor-passed, Site__Agent__Conductor e30dcb5). What changed: Dinis's words of ~11:55Z (relayed by b.maestro) make the delivery site itself the presentation, "an education, a presentation, kind of slide decks that I can start, stop, and eventually export the PDF from", built on "real examples of how we use it here". So every message now points to one thing to open (the site), names one real example from our own record, and offers the PDF as the leave-behind. New: M7 (covering note for the PDF) and M8 (a short post). Not yet passed by the editor.
+Draft 4.1 (the editor's fixes O4-1 to O4-5, review/2026-12-17__outreach-draft-4.md, 25a560d) on draft 4 by cl-2.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 ~12:10Z, from cl-1's draft 3 (editor-passed, Site__Agent__Conductor e30dcb5). What changed: Dinis's words of ~11:55Z (relayed by b.maestro) make the delivery site itself the presentation, "an education, a presentation, kind of slide decks that I can start, stop, and eventually export the PDF from", built on "real examples of how we use it here". So every message now points to one thing to open (the site), names one real example from our own record, and offers the PDF as the leave-behind. New: M7 (covering note for the PDF) and M8 (a short post). Passed by the editor with fixes, all applied.
 
 Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim carries its fact-register number (review/facts.md); nothing is invented. The partner is riskmandate-indy until Dinis agrees otherwise. Audience codes refer to audiences.md.
 
@@ -23,9 +23,9 @@ Subject: RiskMandate in practice: [DATE], [LENGTH] minutes
 
 Hi [NAME],
 
-Three questions for any AI agent you run: what can it actually do (reach), what was it authorised to do (mandate), and who controls the difference (gap)? [N1]
+Three questions for any AI agent you run: what can it actually do (reach), what was it authorised to do (mandate), and who controls the difference (gap)? [S4, story Part 1]
 
-On [DATE] at [TIME] I am walking through how we answer them on our own agents, from the records themselves: on 2 November one of our agents pushed to main, and by 6 November "never push to main" was a technical barrier in all 72 of our behaviour policies [N3]. The demo runs on fictional data. [F2]
+On [DATE] at [TIME] I am walking through how we answer them on our own agents, from the records themselves: on 2 November one of our agents pushed to main, and by 6 November "never push to main" was a technical barrier in all 72 of our behaviour policies [N3]. The demo runs on fictional data. [D]
 
 It is a guided walk through one site, so you can step through it again afterwards, or keep the PDF: [SITE LINK]
 
@@ -43,7 +43,7 @@ Thank you for [joining / your question about QUESTION]. The walk-through is here
 
 If you want to see it on one of your own agents, start with the free examples; the paid levels are on the pricing page [N7, N8]:
 - sixteen free example policies: https://riskmandate.ai/agent-behaviour-policy.html
-- a behaviour policy run by our agents (£500), or worked through with you and signed by a named professional (£1,500): https://riskmandate.ai/pricing.html (note for Dinis: the site says these two levels are "specified, never run", N8; say "you would be among the first" or point to levels 3 and 4 instead)
+- a behaviour policy run by our agents (£500), or worked through with you and signed by a named professional (£1,500): https://riskmandate.ai/pricing.html (note for Dinis: the site says these two levels are "specified, never run", N8; point to levels 3 and 4 instead, matching the journalist's A6 default)
 - or reply with the agent you worry about most and I will tell you which fits.
 
 RiskMandate is read-only and never in the request path: it measures the gap, it does not get in the way of your agents. [F4]
@@ -104,7 +104,7 @@ Hi [NAME],
 
 Attached is the walk-through from [DATE] as a PDF; the live version is at [SITE LINK].
 
-In one paragraph: every AI agent gets one record, its Agent Behaviour Policy: what it can reach, what it was authorised to do, the gap, and what stands in the way on every row. Never a score [F2]. The business is the authority, the policy is the instrument, the agent is the licensee [F6]. Everything in the PDF comes from records we keep on our own agents, or from public template policies anyone can check [N2, N3, N7]; the demo uses fictional data.
+In one paragraph: every AI agent gets one record, its Agent Behaviour Policy: what it can reach, what it was authorised to do, the gap, and what stands in the way on every row. Never a score [F2]. The business is the authority, the policy is the instrument, the agent is the licensee [F6]. The examples in it come from records we keep on our own agents, or from public template policies anyone can check [N2, N3, N7]; the demo uses fictional data.
 
 The sixteen example policies are free: https://riskmandate.ai/agent-behaviour-policy.html
 
@@ -114,11 +114,11 @@ Dinis
 
 What can the AI agent you connected last month actually do, and who said it could?
 
-On 2 November one of our own agents pushed to main. Four days later "never push to main" was no longer a sentence in a policy: it was a barrier in all 72 of them [N3]. That is RiskMandate in practice, and on [DATE] I am walking through it, record by record: [SITE LINK]
+On 2 November one of our own agents pushed to main. By 6 November "never push to main" was no longer a sentence in a policy: it was a barrier in all 72 of them [N3]. That is RiskMandate in practice, and on [DATE] I am walking through it, record by record: [SITE LINK]
 
 ## Fact check of these drafts (against facts.md)
 
-- Used: F2, F4, F6, F7, G1 (in the table only), N1, N2, N3, N5, N7, N8, partners.html.
+- Used: F2, F4, F6, F7, G1 (in the table only), N2, N3, N5, N7, N8, S4 and story Part 1 (the three questions), D (the demo, fictional data), partners.html.
 - N3 is worded as the register has it: the push on 2 November (23:06 UTC); the barrier in all 72 policies by 6 November. "One of our own agents" stands for "the conductor" (an agent).
 - Kept out, per "things a draft must not say": any customer, revenue, insurer partnership or policy written; that RiskMandate enforces or blocks (the hook in N5 is what blocks); that the Insurability Index is live.
 - Signed by Dinis only. riskmandate-indy unnamed (P3).

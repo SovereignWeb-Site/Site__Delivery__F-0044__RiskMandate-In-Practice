@@ -37,4 +37,4 @@ Questions 1, 2 and 4 are the same as the journalist's A1 and A3 (story/story-and
 4. Does riskmandate-indy agree to be named, and should he be in the presentation?
 5. Which channels will you send through (email, LinkedIn, a post), so the drafts fit their length?
 6. Is there a list of people you already know for A2 and A3 that you will pick from? I never see or hold it; I only shape the messages.
-7. The site as the presentation: may the invitations point people to it before the talk, or only after (M1, M8)? And is the PDF for anyone who asks, or only for people who attended (M7)?
+7. The site as the presentation: it is already public at its github.io address, so this is about announcing, not access. May the invitations point people to it before the talk, or only after (M1, M8)? And is the PDF for anyone who asks, or only for people who attended (M7)?
