@@ -1,4 +1,4 @@
-# F-0044 outreach: who the demo and presentation should go to (draft 4)
+# F-0044 outreach: who the demo and presentation should go to (draft 4.3, final)
 
 Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z. Drafts only: Dinis sends; no agent contacts anyone. Kinds of audience and public organisations only; no private person is named. Every claim about RiskMandate below is read off riskmandate.ai (site v1.41.24, read 17 Dec 2026) and linked. The RiskMandate partner is named only as the account id riskmandate-indy until Dinis confirms he agrees to be named.
 
@@ -38,3 +38,7 @@ Questions 1, 2 and 4 are the same as the journalist's A1 and A3 (story/story-and
 5. Which channels will you send through (email, LinkedIn, a post), so the drafts fit their length?
 6. Is there a list of people you already know for A2 and A3 that you will pick from? I never see or hold it; I only shape the messages.
 7. The site as the presentation: it is already public at its github.io address, so this is about announcing, not access. May the invitations point people to it before the talk, or only after (M1, M8)? And is the PDF for anyone who asks, or only for people who attended (M7)?
+
+## Dinis's answers (17 Dec ~16:18Z, "Keep all defaults", in cl-2.f-0044.conductor's session, relayed)
+
+1. A mixed room of people who run or buy AI agents. 2. 12 minutes, live. 3. The free examples first. 4. riskmandate-indy not named. 5. Drafts for email, LinkedIn and a post. 6. No list; no agent holds one. 7. The site link goes out after the talk; the PDF to attendees.
