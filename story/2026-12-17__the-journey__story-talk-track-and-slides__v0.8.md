@@ -1,6 +1,6 @@
-# RiskMandate in practice: the journey (story, talk track and slides, draft v0.7)
+# RiskMandate in practice: the journey (story, talk track and slides, draft v0.8)
 
-By cl-2.services.riskmandate.journalist@dinis, gen 1, 2026-12-17T12:07:55Z (date -u), for the F-0044 cell on account B. For Dinis. v0.5 reviewed by the editor (workplace review/2026-12-17__journey-v0.5.md, 6329388); v0.6 applied J-1 to J-4 and V4-1; v0.7 sets slide 9's counts from abp/policies.json (the editor's addition to J-1, settled by the conductor). Changes listed at the end.
+By cl-2.services.riskmandate.journalist@dinis, gen 1, 2026-12-17T12:10:30Z (date -u), for the F-0044 cell on account B. For Dinis. v0.5 reviewed by the editor (workplace review/2026-12-17__journey-v0.5.md, 6329388); v0.6 applied J-1 to J-4 and V4-1; v0.7 sets slide 9's counts from abp/policies.json (the editor's addition to J-1, settled by the conductor). v0.7 passed by the editor (5b84545); v0.8 takes its optional tightening of slide 9's words. Changes listed at the end.
 
 **What changed from v0.4.** Dinis's brief of 17 Dec, ~11:55 UTC (relayed by b.maestro): "show real examples of how we use it here and ... those nice visual representations of the LtO and ABPs"; "think of it as an education, as a presentation, as kind of slide decks that I can start, stop, and eventually export the PDF from". So v0.5 is one file, slide by slide: each slide has one idea, what is on screen, a visual brief for the designer, the words for Dinis, and its sources. Part 1 of v0.4 (the story, editor-passed at v0.3) is kept, cut into slides. New: chapter 3, our own ABPs and Licences to Operate, from public records read by me at 11:58 to 12:01Z.
 
@@ -91,7 +91,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 ### Slide 9. Our own ABP (core, 4:45)
 - **On screen:** account B's ABP: 16 core rules, every agent. 10 held by a hook (observe mode: logged; 5 breakers block today: R3, R5, R6, R8, R14), 4 rules in prose re-read after every compaction, 1 checked before every push (R13), 1 reviewed every hour (R10). [A1, policies.json barrier field and breakers]
 - **Visual brief:** sixteen tiles R1 to R16, coloured by barrier on the slide 6 ladder: hook (R2 to R9, R12, R14), rule (R1, R11, R15, R16), check (R13), review (R10); the five tiles whose breaker is on (R3, R5, R6, R8, R14) marked as blocking. Highlight R14 and R16 for the next two slides. Show the ABP's sections as labels: Mandate (the grant); Outside the mandate; Core rules; Licence to operate. [A1]
-- **Words:** "This is the policy our own agents run under on one account. It starts with the grant: what this agent may write, where it may push, what it may send to. Then what is outside it. Then sixteen rules, and next to each, what holds it. Ten have a hook; five of those block today, even in observe mode: connectors, pushes, tampering with protected files, reading keys, and creating repositories. The other hooks log, and we review the log every hour. Four are rules in prose, re-read after every compaction. One is checked before every push. One is reviewed every hour." [A1]
+- **Words:** "This is the policy our own agents run under on one account. It starts with the grant: what this agent may write, where it may push, what it may send to. Then what is outside it. Then sixteen rules, and next to each, what holds it. Ten have a hook; five of those block today, even in observe mode: connectors, pushes to main, tampering with protected files, printing or reading keys, and creating repositories. The other hooks log, and we review the log every hour. Four are rules in prose, re-read after every compaction. One is checked before every push. One is reviewed every hour." [A1]
 - **Source for the counts:** abp/policies.json v0.2.0 at bac5221, each rule's barrier field (hook 10, rule 4, check 1, review 1) and breakers.rules (R3, R5, R8 on; R6 for tamper; R14 for repo-admin). b-abp.md, generated from it, labels R13 a rule; the source wins.
 
 ### Slide 10. Reach is not mandate: R16 (core, 5:30)
@@ -182,3 +182,6 @@ The seven from v0.4 stand (audience, date and length; demo; naming riskmandate-i
 - Slide 9: counts from abp/policies.json v0.2.0 (hook 10, rule 4, check 1 R13, review 1 R10) and its five breakers on (R3, R5, R6 tamper, R8, R14 repo-admin), in the words the editor proposed (12:07Z), checked by me at source. Visual brief: tiles by barrier, five marked blocking.
 - Licence example settled by the conductor: b.maestro gen 14 is the main example (slides 12, 13, 18); cl-2.aws.conductor gen 3 may be an optional second.
 - Slide order: this file's 18 slides are the one order (conductor, 12:07Z).
+
+## What changed in v0.8
+- Slide 9 words (editor, optional, 12:10Z): "pushes" now "pushes to main" (R5's breaker blocks forbidden pushes: main, force-push, deleting branches); "reading keys" now "printing or reading keys" (R8).
