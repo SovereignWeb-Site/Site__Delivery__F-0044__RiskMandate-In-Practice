@@ -44,3 +44,26 @@
     }).catch(() => {});
   });
 })();
+// Licence counts, read live from the licences site (data-ledger="<base url>"): index.json per account, cl-2/ledger.json for
+// account B's states, halt.json. The typed values stay if it cannot load. Added by cl-2.f-0044.designer.
+(function () {
+  document.querySelectorAll('[data-ledger]').forEach(t => {
+    const base = t.dataset.ledger, j = u => fetch(base + u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    Promise.all([j('index.json'), j('cl-2/ledger.json'), j('halt.json').catch(() => null)]).then(([idx, led, halt]) => {
+      (idx.accounts || []).forEach(a => {
+        const row = t.querySelector('[data-acc="' + a.account + '"]'); if (!row) return;
+        const set = (k, v) => { const e = row.querySelector('[data-k="' + k + '"]'); if (e && v != null) e.textContent = v; };
+        set('licences', a.licences); set('issued', a.issued);
+        if (a.account === 'cl-2') {
+          const n = s => (led.licences || []).filter(l => l.state === s).length;
+          set('expired', n('expired')); set('revoked', n('revoked'));
+          const h = halt && (halt.halt || halt.active || halt.in_force);
+          set('halt', h ? 'a halt is in force' : 'no halt in force');
+        }
+      });
+      const at = t.parentElement.querySelector('[data-ledger-at]');
+      const now = new Date().toISOString();
+      if (at) at.textContent = 'Read live from licences-to-operate.sovereignweb.site at ' + now.slice(0, 10) + ' ' + now.slice(11, 16) + 'Z.';
+    }).catch(() => {});
+  });
+})();

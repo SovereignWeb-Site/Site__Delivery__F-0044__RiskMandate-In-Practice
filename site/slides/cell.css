@@ -49,3 +49,4 @@
 .s:has(.cellbox) h2.mid{font-size:calc(36*var(--u))}
 .livelink{position:absolute!important;right:calc(84*var(--u));top:calc(44*var(--u));font-family:var(--mono);font-size:calc(12*var(--u))!important}
 .livelink a{color:#22c55e}
+.ledger-at{font-family:var(--mono);font-size:calc(11*var(--u))!important;color:rgba(247,246,242,.55)!important;margin-top:calc(-6*var(--u))}

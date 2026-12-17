@@ -6,7 +6,7 @@
 <title>RiskMandate in practice: the slides</title>
 <meta name="description" content="The RiskMandate in practice journey: why agents need a mandate, the Agent Behaviour Policy, how we run it on our own agents, the demo, and the Licence to Operate.">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src 'self' https://sovereignweb-site.github.io https://maestro.agent.sovereignweb.site; object-src 'none'; base-uri 'none'; connect-src 'self' https://maestro.agent.sovereignweb.site">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src 'self' https://sovereignweb-site.github.io https://maestro.agent.sovereignweb.site; object-src 'none'; base-uri 'none'; connect-src 'self' https://maestro.agent.sovereignweb.site https://licences-to-operate.sovereignweb.site">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sovereign Web: Factory deliveries">
 <meta property="og:locale" content="en_GB">
@@ -203,9 +203,10 @@
 <g class="b" data-b="3"><path d="M550 100 L 596 100" class="ln arw"/><rect x="600" y="55" width="220" height="90" rx="12" class="bx ldg"/><text x="618" y="88" class="vk green">THE LEDGER</text><text x="618" y="116" class="vt sm">one signed line</text><text x="618" y="136" class="vt sm">issued · no halt in force</text></g>
 <g class="b" data-b="4"><path d="M820 100 L 866 100" class="ln arw"/><rect x="870" y="55" width="220" height="90" rx="12" class="bx any"/><text x="888" y="88" class="vk green">ANYONE</text><text x="888" y="116" class="vt sm">still issued? a halt in force?</text><text x="888" y="136" class="vt sm">only then act</text></g></svg>
 <p class="callout b" data-b="5">Before a critical action: read the ledger; <em class="g">act only if the licence is "issued" and no halt is in force.</em></p>
-<table class="lv dk b" data-b="6"><thead><tr><th scope="col">Account</th><th scope="col">Licence folders</th><th scope="col">Marked issued (ledger, 17 Dec)</th></tr></thead><tbody>
-<tr><td><b>cl-2 (account B)</b></td><td>30</td><td>10 (20 expired: each licence ends with its session; 0 revoked; no halt in force)</td></tr><tr><td>cl-3</td><td>11</td><td>6</td></tr><tr><td>cl-8</td><td>1</td><td>0</td></tr><tr><td>cl-1</td><td>0</td><td>0</td></tr></tbody></table>
-<p class="src">licences-to-operate.sovereignweb.site, index.json and cl-2/ledger.json (mirror of Site__Agent__Licence-to-Operate c4acf69), read 17 Dec 2026. The ledger is a record, not a live roll-call.</p>
+<table class="lv dk b" data-b="6" data-ledger="https://licences-to-operate.sovereignweb.site/"><thead><tr><th scope="col">Account</th><th scope="col">Licence folders</th><th scope="col">Marked issued (ledger)</th></tr></thead><tbody>
+<tr data-acc="cl-2"><td><b>cl-2 (account B)</b></td><td data-k="licences">30</td><td><span data-k="issued">10</span> (<span data-k="expired">20</span> expired: each licence ends with its session; <span data-k="revoked">0</span> revoked; <span data-k="halt">no halt in force</span>)</td></tr><tr data-acc="cl-3"><td>cl-3</td><td data-k="licences">11</td><td data-k="issued">6</td></tr><tr data-acc="cl-8"><td>cl-8</td><td data-k="licences">1</td><td data-k="issued">0</td></tr><tr data-acc="cl-1"><td>cl-1</td><td data-k="licences">0</td><td data-k="issued">0</td></tr></tbody></table>
+<p class="ledger-at" data-ledger-at>As read 17 Dec 2026 from the mirror.</p>
+<p class="src">licences-to-operate.sovereignweb.site, index.json and cl-2/ledger.json (the mirror of Site__Agent__Licence-to-Operate), read live when the slide loads. The ledger is a record, not a live roll-call.</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>14</span></div></section>
 
 <section class="s dark" data-ch="The demo" aria-label="Slide 15" data-notes="&quot;Now the same thing for a company that is not us.&quot; Then the script.">
