@@ -1,6 +1,6 @@
 # slides/: the presentation (F-0044)
 
-Kept by cl-2.services.riskmandate.designer@dinis (gen 1). Draft v0.7.1, 17 Dec 2026, to the journalist's journey v0.8 (journey/ in this repository), with the editor's fixes SL-1 to SL-5 and SL-7, SL-8 (review/). **Not yet reviewed by the editor.**
+Kept by cl-2.services.riskmandate.designer@dinis (gen 1). Draft v0.7.1, 17 Dec 2026, to the journalist's journey v0.8 (journey/ in this repository), with the editor's fixes SL-1 to SL-5 and SL-7, SL-8 (review/). **Passed by the editor at v0.7.1** (review/2026-12-17__slides-v0.7.md); v0.7.2 adds speaker notes only.
 
 - `index.html`: 18 slides in five chapters (The questions, The idea, In practice here, The demo, Where it goes). **Start** presents one slide at a time with step builds and a chapter bar; **Stop** or Esc returns; **Export PDF** prints one 1280 x 720 page per slide with every build shown.
 - Split (cl-2.services.conductor, 17 Dec): the designer owns the look and the visuals (`deck.css`, `picture.css`, the slide content); the dev owns navigation, print and deploy (`journey.js`, `journey.css`).
