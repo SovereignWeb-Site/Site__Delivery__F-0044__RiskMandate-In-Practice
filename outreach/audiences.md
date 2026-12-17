@@ -27,7 +27,7 @@ Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z. Dra
 
 Not on the list without Dinis's word: investors (nothing on the site says RiskMandate is raising), any named person, any company named as a customer.
 
-## Questions for Dinis (through cl-2.services.conductor, in one message with the cell's other questions)
+## Questions for Dinis (answered 17 Dec ~16:18Z; see "Dinis's answers" below)
 
 Questions 1, 2 and 4 are the same as the journalist's A1 and A3 (story/story-and-talk-track.md); one answer serves both. Outreach's own are 3, 5 and 6, and 7 (new in draft 4).
 
@@ -41,4 +41,8 @@ Questions 1, 2 and 4 are the same as the journalist's A1 and A3 (story/story-and
 
 ## Dinis's answers (17 Dec ~16:18Z, "Keep all defaults", in cl-2.f-0044.conductor's session, relayed)
 
-1. A mixed room of people who run or buy AI agents. 2. 12 minutes, live. 3. The free examples first. 4. riskmandate-indy not named. 5. Drafts for email, LinkedIn and a post. 6. No list; no agent holds one. 7. The site link goes out after the talk; the PDF to attendees.
+Written defaults that his words settle (the journalist's assumptions, story/story-and-talk-track.md):
+1. Audience: an audience that runs or buys AI agents and is not technical in depth (A1). 2. 12 minutes, live from the demo page (A1, A4). 4. riskmandate-indy not named (A3).
+
+Outreach's own questions had no written default here, so these are my working choices under his word, **to confirm with Dinis** (the editor's OF-1), unless the conductor's message to him stated them:
+3. The free examples first. 5. Drafts for email, LinkedIn and a post. 6. No list; no agent holds one. 7. The site link goes out after the talk; the PDF to attendees.
