@@ -47,3 +47,5 @@
 .s .cellbox{--cu:calc(var(--u) * .8)}
 .s:has(.cellbox){gap:calc(12*var(--u));padding-top:calc(44*var(--u));padding-bottom:calc(70*var(--u))}
 .s:has(.cellbox) h2.mid{font-size:calc(36*var(--u))}
+.livelink{position:absolute!important;right:calc(84*var(--u));top:calc(44*var(--u));font-family:var(--mono);font-size:calc(12*var(--u))!important}
+.livelink a{color:#22c55e}
