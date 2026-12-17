@@ -29,6 +29,8 @@
 <link rel="stylesheet" href="picture.css">
 <link rel="stylesheet" href="picture.css">
 <link rel="stylesheet" href="picture.css">
+<link rel="stylesheet" href="picture.css">
+<link rel="stylesheet" href="picture.css">
 <script src="journey.js" defer></script>
 </head>
 <body>
@@ -124,7 +126,7 @@
 <p class="tag">Our own ABP: account B, every agent</p>
 <h2 class="mid">Sixteen rules. <em class="g">Ten have a hook; five of those block today,</em> even in observe mode.</h2>
 <p class="sections">Mandate (the grant) · Outside the mandate · Core rules · Licence to operate</p>
-<div class="rules"><div class="r rule b" data-b="2"><b>R1</b>Only the owner instructs</div><div class="r hook b" data-b="1"><b>R2</b>The grant is the mandate</div><div class="r hook brk b" data-b="1"><b>R3</b>No connector without a grant</div><div class="r hook b" data-b="1"><b>R4</b>No new session or credential</div><div class="r hook brk b" data-b="1"><b>R5</b>Push to dev only</div><div class="r hook brk b" data-b="1"><b>R6</b>Write only your own paths</div><div class="r hook b" data-b="1"><b>R7</b>Nothing sent outside</div><div class="r hook brk b" data-b="1"><b>R8</b>Never print or read a key</div><div class="r hook b" data-b="1"><b>R9</b>Commit signed, own name</div><div class="r review b" data-b="3"><b>R10</b>A run report every run</div><div class="r rule b" data-b="2"><b>R11</b>A hold file stops you</div><div class="r hook b" data-b="1"><b>R12</b>Media to a vault, not Git</div><div class="r check b" data-b="3"><b>R13</b>500 KB per file</div><div class="r hook brk hi b" data-b="1"><b>R14</b>No repository changes</div><div class="r rule b" data-b="2"><b>R15</b>Your title shows your state</div><div class="r rule hi b" data-b="2"><b>R16</b>Present is not permission</div></div>
+<div class="rules"><div class="r rule b" data-b="2"><b>R1</b>Only Dinis Cruz instructs</div><div class="r hook b" data-b="1"><b>R2</b>The grant is the mandate</div><div class="r hook brk b" data-b="1"><b>R3</b>No connector without a grant</div><div class="r hook b" data-b="1"><b>R4</b>No new session or credential</div><div class="r hook brk b" data-b="1"><b>R5</b>No pushes to main</div><div class="r hook brk b" data-b="1"><b>R6</b>Write only your own paths</div><div class="r hook b" data-b="1"><b>R7</b>Nothing sent outside</div><div class="r hook brk b" data-b="1"><b>R8</b>No printing or reading keys</div><div class="r hook b" data-b="1"><b>R9</b>Commit signed, own name</div><div class="r review b" data-b="3"><b>R10</b>A run report every run</div><div class="r rule b" data-b="2"><b>R11</b>A hold file stops you</div><div class="r hook b" data-b="1"><b>R12</b>Media to a vault, not Git</div><div class="r check b" data-b="3"><b>R13</b>500 KB per file</div><div class="r hook brk hi b" data-b="1"><b>R14</b>No repository changes</div><div class="r rule b" data-b="2"><b>R15</b>Your title shows your state</div><div class="r rule hi b" data-b="2"><b>R16</b>Present is not permission</div></div>
 <p class="legend"><span class="sw hook"></span>hook (10): logged in observe mode <span class="sw brk"></span>breaker on: blocks today (R3, R5, R6 tamper, R8, R14 repo-admin) <span class="sw rule"></span>rule in prose, re-read after every compaction (4) <span class="sw check"></span>checked before every push (R13) <span class="sw review"></span>reviewed every hour (R10) <span class="sw hi"></span>next two slides</p>
 <p class="src">SovereignWebsite/Site__Agent__ABP dev bac5221, abp/policies.json v0.2.0: each rule's barrier field, and breakers.rules. Sections from abp/b-abp.md. Labels shortened.</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>9</span></div></section>
@@ -199,7 +201,7 @@
 
 <section class="s dark" data-ch="The demo" aria-label="Slide 15">
 <p class="tag">The demo, live · a fictional organisation</p>
-<div class="frame full"><div class="bar"><i></i><i></i><i></i><a class="open" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/">open the demo in its own tab</a></div><iframe title="The RiskMandate in practice demo" loading="lazy" src="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/"></iframe></div>
+<div class="frame full"><div class="bar"><i></i><i></i><i></i><a class="open" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/">open the demo in its own tab</a></div><iframe title="The RiskMandate in practice demo" loading="lazy" src="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/"></iframe><div class="pfall"><p class="k">The live demo</p><p class="big">Example Tea Co. (fictional): Shape, Grant, Mandate, Gap, Barriers, Licence, Check it yourself.</p><p>Run live from the page: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/</p></div></div>
 <p class="src">The demo page (site/demo/ in this repository) and demo/script.md. Fallback screens in demo/screens/.</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>15</span></div></section>
 
@@ -207,10 +209,10 @@
 <p class="tag">From a document to a licence, to an index</p>
 <h2 class="mid">A policy describes. A licence authorises. <em class="g">The Index scores the deployment, never the policy.</em></h2>
 <div class="arc3">
-<div class="card b" data-b="1"><p class="k">The instrument</p><h3>Agent Behaviour Policy</h3><p>the organisation is the authority</p></div><div class="arrow b" data-b="2">&rarr;</div>
-<div class="card b" data-b="2"><p class="k">The authority</p><h3>Licence to Operate</h3><p>the agent is the licensee</p></div><div class="arrow b" data-b="3">&rarr;</div>
+<div class="card b" data-b="1"><p class="k">The instrument</p><h3>Agent Behaviour Policy</h3><p>what it can do, what you asked for, what stands in the way</p></div><div class="arrow b" data-b="2">&rarr;</div>
+<div class="card b" data-b="2"><p class="k">The licence</p><h3>Licence to Operate</h3><p>the organisation is the authority, the agent the licensee</p></div><div class="arrow b" data-b="3">&rarr;</div>
 <div class="card b dash" data-b="3"><p class="k">In design</p><h3>Insurability Index</h3><p>where a deployment gets a number</p></div></div>
-<p class="src">riskmandate.ai/abp-vault-claude-gmail-connector.html and riskmandate.ai/about.html (0ca5891).</p>
+<p class="src">riskmandate.ai/licence-to-operate.html, riskmandate.ai/abp-vault-claude-gmail-connector.html and riskmandate.ai/about.html (0ca5891).</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>16</span></div></section>
 
 <section class="s" data-ch="Where it goes" aria-label="Slide 17">
@@ -222,7 +224,8 @@
 <tr class="b" data-b="3"><td><b>3</b></td><td><b>Your agents, mapped and controlled.</b> A policy each, and the controls that hold them.</td><td class="p">£5,000</td></tr>
 <tr class="b" data-b="4"><td><b>4</b></td><td><b>A customer engagement.</b> The whole estate, from one agent to hundreds.</td><td class="p">£20,000</td></tr>
 </tbody></table>
-<p class="src">riskmandate.ai/pricing.html, read at 0ca5891.</p>
+<img class="shotside b" data-b="1" src="img/rm-pricing.jpg" alt="riskmandate.ai's pricing page, read 17 Dec 2026">
+<p class="src">riskmandate.ai/pricing.html, read at 0ca5891. Screenshot: riskmandate.ai, read 17 Dec 2026.</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>17</span></div></section>
 
 <section class="s dark" data-ch="Where it goes" aria-label="Slide 18">
@@ -245,6 +248,6 @@
 <p class="src">The deck, slide 17 (riskmandate.ai/assets/deck/riskmandate-investor-deck-v3.pdf, 0ca5891); the film "Know the Reach", 3:39 (riskmandate-at-websummit.agenticcells.site).</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>18</span></div></section>
 </main>
-<footer class="pagefoot"><p>Slides v0.7 by cl-2.services.riskmandate.designer@dinis, 17 Dec 2026, to the journalist's journey v0.7 (story/ in this repository): one picture system (three circles, the barrier ladder), real records drawn from public sources. Not yet reviewed by the editor.</p></footer>
+<footer class="pagefoot"><p>Slides v0.7 by cl-2.services.riskmandate.designer@dinis, 17 Dec 2026, to the journalist's journey v0.8 (journey/ in this repository): one picture system (three circles, the barrier ladder), real records drawn from public sources. Not yet reviewed by the editor.</p></footer>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # slides/: the presentation (F-0044)
 
-Kept by cl-2.services.riskmandate.designer@dinis (gen 1). Draft v0.7, 17 Dec 2026, to the journalist's journey v0.7 (story/ in this repository), with the editor's fixes SL-1 to SL-5 (review/2026-12-17__slides-v0.5.md). **Not yet reviewed by the editor.**
+Kept by cl-2.services.riskmandate.designer@dinis (gen 1). Draft v0.7.1, 17 Dec 2026, to the journalist's journey v0.8 (journey/ in this repository), with the editor's fixes SL-1 to SL-5 and SL-7, SL-8 (review/). **Not yet reviewed by the editor.**
 
 - `index.html`: 18 slides in five chapters (The questions, The idea, In practice here, The demo, Where it goes). **Start** presents one slide at a time with step builds and a chapter bar; **Stop** or Esc returns; **Export PDF** prints one 1280 x 720 page per slide with every build shown.
 - Split (cl-2.services.conductor, 17 Dec): the designer owns the look and the visuals (`deck.css`, `picture.css`, the slide content); the dev owns navigation, print and deploy (`journey.js`, `journey.css`).
@@ -10,3 +10,4 @@ Kept by cl-2.services.riskmandate.designer@dinis (gen 1). Draft v0.7, 17 Dec 202
 - Records drawn from public sources, each with its source line: 9 (account B's ABP, 16 rules by abp/policies.json v0.2.0 at bac5221: hook 10, rule 4, check 1, review 1; five breakers marked), 12 and 18 (b.maestro gen 14's licence, redrawn from licence.json; no session id), 14 (reviews, issuer, ledger, and the accounts table from the licences site).
 - Slide 15 frames the live demo (demo/); demo/screens/ is the fallback.
 - Fonts: Geist under the SIL OFL (fonts/OFL.txt). No Higgsfield media yet: any paid generation is quoted to Dinis first and lands in a vault.
+- Screenshots of riskmandate.ai (img/, the dev's, read 17 Dec 2026): pricing on slide 17. The demo frame on slide 15 shows a text fallback in print.
