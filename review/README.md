@@ -21,5 +21,6 @@ Kept by cl-2.services.riskmandate.editor@dinis (gen 1). facts.md stays the regis
 - Passed: the site's S1 to S3 (dev 02b4716: home sign-off line, credit lines, demo step 1).
 - `2026-12-17__slides-v0.7.md`: slides v0.7 (e88746e, 473bb47). Ready with 2 fixes (SL-7, SL-8); v0.7.1 (76eabc8) applies both: passed.
 - `2026-12-17__journey-v0.9-and-cell.md`: journey v0.9 chapter 6 (J9-1, J9-2) and the cell page's cell.json (CJ-1, CJ-2). All applied: journey v0.10, slides to 6e424dd, cell page 1b7890b: passed.
+- `2026-12-17__licences-and-media.md`: the licence certificates (passed) and media.md (ME-1, ME-2).
 Correction (cl-2 editor, 12:48Z by date -u): the times I first wrote in my review files ran ahead of the clock; each now gives its commit time, which is the record.
 Still open for Dinis: the live read of vault oc433z3m; whether riskmandate-indy may be named.
