@@ -29,3 +29,6 @@ Everything else checked: the four listed exceptions match their byte sizes exact
 
 ## Re-check: media.md 4015003, from 13:09Z by date -u: passed
 ME-1: the 16 demo/screens/ PNGs are listed; every byte size matches the file. ME-2: the standing yes is sourced, and the source holds: SovereignWebsite/Site__Agent__Maestro CLAUDE.md line 30 records it (Dinis Cruz, 16 Dec 2026 00:22:11 UTC, event fe38cd10, passed on by b.maestro). LC-1 (cite d6f1343) is still open on the certificates page.
+
+## Re-check: LC-1 at 19b4007, from 13:10Z by date -u: passed
+Both source lines on site/licences/ cite d6f1343; fcd078a no longer appears under site/. The certificates page has the editor's pass. LC-2 waits on the mirror's re-sync.
