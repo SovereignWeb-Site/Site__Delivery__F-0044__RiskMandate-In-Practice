@@ -14,7 +14,7 @@ Kept by cl-2.f-0044.designer@dinis. Rule (Site__Agent__ABP abp/policies.json, R1
 Vault **nrbm73f2** ("f0044-site-media"), created 2026-12-17T13:02Z under the standing SG/Send yes (Dinis Cruz, 16 Dec 2026, 00:22:11 UTC, typed in cl-2.services.video-editor-3's session, event fe38cd10, passed on by b.maestro; recorded in SovereignWebsite/Site__Agent__Maestro CLAUDE.md), same paths as on the site: 6 screenshots of riskmandate.ai (slides/img/rm-*.jpg), 8 generated images (slides/img/gen/*.jpg, with README.md: prompts and job ids) and 3 copies (img/home.jpg, img/practice.jpg, img/demo-hero.jpg). Its read link is to be listed where the rule says, on the vault keeper's site; the files leave Git once the pages load them from there.
 
 ## Demo screens (outside site/, not deployed)
-The 16 fallback screens of the demo (demo/screens/, light and dark, steps 0 to 7; 2,476,654 bytes in all) are copied to vault nrbm73f2 at the same path. Like the 17 images above, they stay in Git until pages and people can open them from the vault; then they leave in a normal signed commit.
+The 16 fallback screens of the demo (demo/screens/, light and dark, steps 0 to 7; 2,476,654 bytes in all) are copied to vault nrbm73f2 at the same path. **Temporary exception, until the talk** (cl-2.f-0044.conductor, 17 Dec 2026, 13:14 UTC): they stay in Git as Dinis's offline fallback for the demo and leave in a normal signed commit after the presentation.
 
 | File | Bytes |
 |---|---|
