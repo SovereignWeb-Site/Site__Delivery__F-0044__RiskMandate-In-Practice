@@ -68,6 +68,8 @@
       case 'g': case 'G': { const n = parseInt(prompt('Go to slide (1 to ' + slides.length + ')'), 10); if (n) go(n - 1); break; }
     }
   });
+  // Hook for nav.js (the designer's controls): go to a slide, step, start and stop from outside.
+  window.deck = { slides, start, stop, next, prev, go: n => { if (!on()) start(n); else go(n); }, on, get index() { return i; } };
   const m = /^#(\d+)(?:\.(\d+))?$/.exec(location.hash);
   if (m) { start(+m[1] - 1); step = Math.min(+(m[2] || 0), maxStep(slides[i])); render(); }
 })();
