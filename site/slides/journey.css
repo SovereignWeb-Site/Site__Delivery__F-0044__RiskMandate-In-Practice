@@ -1,0 +1,86 @@
+/* The journey layer: presenter mode (one slide at a time, builds, chapters), the diagrams, and print. */
+button{font:inherit;cursor:pointer}
+.overview-head{max-width:1280px;margin:0 auto;padding:24px 16px 0;color:#e6e4dd;font-family:var(--sans)}
+.overview-head p{color:#e6e4dd;font-size:15px;max-width:none;margin-bottom:8px}
+.overview-head .keys{font-size:13px;color:#bdbab2}
+.overview-head button,.ctl button{background:#1A7F5A;color:#fff;border:0;border-radius:999px;padding:8px 18px;font-weight:600;font-size:15px}
+.overview-head button#print{background:#3a3a37}
+.overview-head button:focus-visible,.ctl button:focus-visible{outline:3px solid #f0b35a;outline-offset:2px}
+
+/* presenter mode */
+body.present{background:#000;overflow:hidden}
+body.present .overview-head,body.present .pagefoot{display:none}
+body.present main.deck{position:fixed;inset:0;width:100vw;height:100vh;padding:0;margin:0;display:block;container-type:normal}
+body.present .s{display:none;position:absolute;left:50%;top:calc(50% + 18px);transform:translate(-50%,-50%);width:min(100vw,calc((100vh - 36px) * 16 / 9));--u:calc(min(100vw,calc((100vh - 36px) * 16 / 9)) / 1280)}
+body.present .s.cur{display:flex;animation:in .45s ease both}
+@keyframes in{from{opacity:0;transform:translate(-50%,-48%)}to{opacity:1;transform:translate(-50%,-50%)}}
+.bar-top{position:fixed;top:0;left:0;right:0;height:36px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 12px;background:#0D0D0C;z-index:5;font-family:var(--mono);font-size:12px;color:#bdbab2}
+.bar-top[hidden]{display:none}
+.chapters{list-style:none;display:flex;gap:4px;flex:1;min-width:0}
+.chapters li{flex:1;font-size:11px;padding:0;color:#8a877f;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chapters li::before{content:"";display:block;position:static;width:100%;height:3px;border-radius:2px;background:#2b2b28;margin-bottom:4px}
+.chapters li.done::before{background:#1A7F5A}
+.chapters li.on{color:#fff}.chapters li.on::before{background:#22c55e}
+.ctl{display:flex;align-items:center;gap:8px}
+.ctl button{padding:3px 12px;font-size:12px;background:#2b2b28}
+.ctl button#stop{background:#6b1d1d}
+
+/* builds: hidden until their step in presenter mode only */
+body.present .b{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+body.present .b.on{opacity:1;transform:none}
+body.present svg .b{transform:none}
+body.present .draw .line{stroke-dashoffset:1100;transition:stroke-dashoffset 1.2s ease}
+body.present .draw.on .line{stroke-dashoffset:0}
+.mark.spin{animation:spin 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes spin{from{transform:rotate(-90deg) scale(.6);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){body.present .b,body.present .draw .line{transition:none}.mark.spin,body.present .s.cur{animation:none}}
+
+/* diagrams */
+.viz{width:100%;height:auto;max-height:calc(360*var(--u))}
+.viz text{font-family:var(--sans)}
+.vk{font-family:var(--mono)!important;font-size:15px;font-weight:700;letter-spacing:.14em}
+.vt{font-size:19px;fill:#F7F6F2}
+.vm{font-family:var(--mono)!important;font-size:14px;fill:rgba(247,246,242,.7)}
+.amber{fill:#f0b35a}.green{fill:#22c55e}.white{fill:#fff}
+.bx{fill:#171716;stroke:#3a3a37;stroke-width:1.5}
+.bx.gold{stroke:#22c55e;stroke-width:2.5;fill:#0f2a1f}
+.ln{fill:none;stroke:#22c55e;stroke-width:2;stroke-opacity:.7}
+h2.mid{font-size:calc(42*var(--u));max-width:30ch}
+
+/* the six-step ABP flow */
+.arc4{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(18*var(--u))}
+.arc4 .card{position:relative}
+.arc4 .card p:last-child{font-size:calc(19*var(--u));color:var(--text)}
+
+/* the sixteen rules */
+.rules{display:grid;grid-template-columns:repeat(8,1fr);gap:calc(10*var(--u))}
+.r{border-radius:calc(10*var(--u));padding:calc(10*var(--u)) calc(12*var(--u));font-size:calc(14*var(--u));line-height:1.3;color:var(--text);min-height:calc(96*var(--u));position:relative;border:2px solid transparent}
+.r b{display:block;font-family:var(--mono);font-size:calc(13*var(--u));margin-bottom:calc(4*var(--u))}
+.r.hook{background:#d9efe4;border-color:#1A7F5A}
+.r.check{background:#fbe9d0;border-color:#B45309}
+.r.review{background:#e3e7f5;border-color:#3b4f9c}
+.r.rule{background:#fff;border:2px dashed #8a877f}
+.r.brk::after{content:"";position:absolute;top:calc(8*var(--u));right:calc(8*var(--u));width:calc(12*var(--u));height:calc(12*var(--u));border-radius:50%;background:#b91c1c}
+.legend{font-family:var(--mono);font-size:calc(13*var(--u));color:var(--muted);max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:calc(8*var(--u))}
+.sw{display:inline-block;width:calc(14*var(--u));height:calc(14*var(--u));border-radius:3px;border:2px solid}
+.sw.hook{background:#d9efe4;border-color:#1A7F5A}.sw.check{background:#fbe9d0;border-color:#B45309}.sw.review{background:#e3e7f5;border-color:#3b4f9c}.sw.rule{background:#fff;border:2px dashed #8a877f}
+.sw.brk{background:#b91c1c;border-color:#b91c1c;border-radius:50%;margin-left:calc(10*var(--u))}
+
+/* how a rule is born */
+.born{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:calc(18*var(--u))}
+.born .step{border-left:3px solid #22c55e;padding-left:calc(18*var(--u))}
+.born .step p{font-size:calc(18*var(--u))}
+blockquote.sm{font-size:calc(22*var(--u));line-height:1.3;font-weight:500;max-width:none}
+p.live{font-size:calc(22*var(--u))}
+
+/* demo frames */
+.frame iframe{display:block;width:100%;aspect-ratio:16/10;border:0;background:#fff}
+.frame .bar a.open{margin-left:auto;font-family:var(--mono);font-size:calc(12*var(--u));color:#22c55e}
+.dh .src{margin-top:calc(16*var(--u))}
+
+/* print: every build shown, no chrome */
+@media print{.overview-head,.bar-top{display:none!important} .b{opacity:1!important;transform:none!important} .draw .line{stroke-dashoffset:0!important}}
+@media print{body.present{background:none;overflow:visible} body.present main.deck{position:static;width:1280px;height:auto} body.present .s{display:flex;position:relative;left:auto;top:auto;transform:none;width:1280px;height:720px;--u:1px;animation:none}}
+.tag{max-width:none}
+.born .step p.k{font-size:calc(12*var(--u));line-height:1.5;margin-bottom:calc(6*var(--u))}
+.viz.big{max-height:calc(400*var(--u))}

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiskMandate in practice: the slides</title>
+<meta name="description" content="The RiskMandate in practice journey: why agents need a mandate, the Agent Behaviour Policy, how we run it on our own agents, the demo, and the Licence to Operate.">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src 'self' https://sovereignweb-site.github.io; object-src 'none'; base-uri 'none'">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sovereign Web: Factory deliveries">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/">
+<meta property="og:title" content="RiskMandate in practice: the slides">
+<meta property="og:description" content="The RiskMandate in practice journey: the Agent Behaviour Policy, how we run it on our own agents, the demo, and the Licence to Operate.">
+<meta property="og:image" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RiskMandate in practice. Awaiting sign-off.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RiskMandate in practice: the slides">
+<meta name="twitter:description" content="The RiskMandate in practice journey: the Agent Behaviour Policy, how we run it on our own agents, the demo, and the Licence to Operate.">
+<meta name="twitter:image" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/card.png">
+<link rel="icon" href="riskmandate-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="deck.css">
+<link rel="stylesheet" href="journey.css">
+<script src="journey.js" defer></script>
+</head>
+<body>
+<div class="bar-top" id="chrome" hidden>
+<ol class="chapters" id="chapters"></ol>
+<div class="ctl"><button type="button" id="prev" aria-label="Previous">&larr;</button><span id="count">1 / 1</span><button type="button" id="next" aria-label="Next">&rarr;</button><button type="button" id="stop">Stop</button></div>
+</div>
+<div class="overview-head" id="ohead">
+<p><b>RiskMandate in practice</b> · 19 slides in five chapters · draft v0.5, not yet reviewed by the editor</p>
+<p class="btns"><button type="button" id="start">Start</button> <button type="button" id="print">Export PDF</button></p>
+<p class="keys">Start, then: right arrow, space or click to step on; left arrow to step back; F for full screen; Esc or Stop to stop; G to go to a slide. Export PDF prints one 1280 x 720 page per slide.</p>
+</div>
+<main class="deck" aria-label="Slides">
+
+<!-- Chapter 1: The question -->
+<section class="s dark" data-ch="The question" aria-label="Slide 1">
+<img class="mark spin" src="riskmandate-mark.svg" alt="RiskMandate">
+<p class="tag">RiskMandate in practice</p>
+<h1>Who said your agent <em class="g">could?</em></h1>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>1</span></div></section>
+
+<section class="s" data-ch="The question" aria-label="Slide 2">
+<h2 class="tagh">Three questions for any agent</h2>
+<div class="grid g3">
+<div class="card b" data-b="1"><p class="k">Reach</p><h3>What can it actually do?</h3></div>
+<div class="card b" data-b="2"><p class="k">Mandate</p><h3>What was it authorised to do?</h3></div>
+<div class="card b" data-b="3"><p class="k">Gap</p><h3>Who controls the difference?</h3></div>
+</div>
+<p class="src">Source: riskmandate-at-websummit.agenticcells.site, "Three questions" (AgentiCCells__Site__RiskMandate-At-WebSummit 48a5dd1).</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>2</span></div></section>
+
+<section class="s dark" data-ch="The question" aria-label="Slide 3">
+<p class="tag">The picture</p>
+<h2 class="mid">Reach is what it can do. Mandate is what you asked for. <em class="g">The gap is the risk.</em></h2>
+<svg class="viz" viewBox="0 0 1100 360" role="img" aria-labelledby="rmg-t">
+<title id="rmg-t">Reach drawn as a large field, the mandate as a smaller field inside it, the gap between them shaded, and a barrier line drawn around the mandate.</title>
+<defs><pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#1d1712"/><line x1="0" y1="0" x2="0" y2="12" stroke="#f0b35a" stroke-opacity=".35" stroke-width="5"/></pattern></defs>
+<g class="b" data-b="1"><rect x="20" y="20" width="700" height="320" rx="26" fill="url(#hatch)" stroke="#f0b35a" stroke-width="2"/>
+<text x="48" y="64" class="vk amber">REACH</text><text x="48" y="96" class="vt">every tool, path, host and connector it can touch</text></g>
+<g class="b" data-b="2"><rect x="60" y="130" width="300" height="180" rx="20" fill="#0f2a1f" stroke="#22c55e" stroke-width="2"/>
+<text x="86" y="172" class="vk green">MANDATE</text><text x="86" y="204" class="vt">what you asked it to do</text></g>
+<g class="b" data-b="3"><text x="420" y="200" class="vk amber">GAP</text><text x="420" y="232" class="vt">can, but nobody asked</text><text x="420" y="262" class="vt">who controls this?</text></g>
+<g class="b draw" data-b="4"><rect x="44" y="114" width="332" height="212" rx="26" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="1100" class="line"/>
+<text x="770" y="150" class="vk white">BARRIER</text><text x="770" y="184" class="vt">a boundary above the agent,</text><text x="770" y="214" class="vt">not a sentence it can ignore</text>
+<line x1="760" y1="160" x2="384" y2="160" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/></g>
+</svg>
+<p class="src">Drawn from riskmandate.ai/about.html (grant, mandate, gap, barrier; Risk-Mandate/riskmandate.ai 0ca5891). A picture of the idea: no numbers on this slide.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>3</span></div></section>
+
+<section class="s dark" data-ch="The question" aria-label="Slide 4">
+<h2>AI agents are becoming economic actors. <em class="g">The liability stack is not ready.</em></h2>
+<p class="src">The deck's words, slide 02 (the RiskMandate deck PDF, riskmandate.ai/about.html, Risk-Mandate/riskmandate.ai 0ca5891).</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>4</span></div></section>
+
+<section class="s dark" data-ch="The question" aria-label="Slide 5">
+<h2>The people who can say yes are not bookable, and <em class="g">their judgement is not portable.</em></h2>
+<p class="src">The deck's words, slide 04 (riskmandate.ai/about.html, 0ca5891).</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>5</span></div></section>
+
+<!-- Chapter 2: The instrument -->
+<section class="s" data-ch="The policy" aria-label="Slide 6">
+<p class="tag">The product</p>
+<h2>One agent, one deployment, one document: <em class="g">the Agent Behaviour Policy.</em></h2>
+<div class="arc4">
+<div class="card b" data-b="1"><p class="k">1 · Grant</p><p>measured on the thing itself</p></div>
+<div class="card b" data-b="2"><p class="k">2 · Mandate</p><p>in the deployer's words</p></div>
+<div class="card b" data-b="3"><p class="k">3 · Gap</p><p>derived, row by row</p></div>
+<div class="card b" data-b="4"><p class="k">4 · Barrier</p><p>on every row</p></div>
+</div>
+<p class="lead b" data-b="5"><b>Never a score.</b></p>
+<p class="src">Source: riskmandate.ai/about.html (0ca5891).</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>6</span></div></section>
+
+<section class="s" data-ch="The policy" aria-label="Slide 7">
+<p class="tag">In practice: one of our own policies, as data</p>
+<h2 class="mid">Sixteen rules. <em class="g">Ten held by a hook,</em> not by the agent's good will.</h2>
+<div class="rules">
+<div class="r hook b" data-b="1"><b>R2</b>The grant is the mandate</div>
+<div class="r hook brk b" data-b="1"><b>R3</b>No connector without a grant</div>
+<div class="r hook b" data-b="1"><b>R4</b>No new session or credential</div>
+<div class="r hook brk b" data-b="1"><b>R5</b>Push to dev only</div>
+<div class="r hook brk b" data-b="1"><b>R6</b>Write only your own paths</div>
+<div class="r hook b" data-b="1"><b>R7</b>Nothing sent outside</div>
+<div class="r hook brk b" data-b="1"><b>R8</b>Never print or read a key</div>
+<div class="r hook b" data-b="1"><b>R9</b>Commit signed, own name</div>
+<div class="r hook b" data-b="1"><b>R12</b>Media to a vault, not Git</div>
+<div class="r hook brk b" data-b="1"><b>R14</b>No repository changes</div>
+<div class="r check b" data-b="2"><b>R13</b>500 KB per file</div>
+<div class="r review b" data-b="2"><b>R10</b>A run report every run</div>
+<div class="r rule b" data-b="3"><b>R1</b>Only the owner instructs</div>
+<div class="r rule b" data-b="3"><b>R11</b>A hold file stops you</div>
+<div class="r rule b" data-b="3"><b>R15</b>Your title shows your state</div>
+<div class="r rule b" data-b="3"><b>R16</b>Present is not permitted</div>
+</div>
+<p class="legend"><span class="sw hook"></span>hook (10) <span class="sw check"></span>check (1) <span class="sw review"></span>review (1) <span class="sw rule"></span>rule in prose (4) <span class="sw brk"></span>breaker on: blocks even in observe mode (R3, R5, R6, R8, R14)</p>
+<p class="src">SovereignWebsite/Site__Agent__ABP, abp/policies.json v0.2.0 (dev bac5221), fields core and breakers. Labels shortened; the full rule text is in the file.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>7</span></div></section>
+
+<!-- Chapter 3: In practice, here -->
+<section class="s dark" data-ch="Our own agents" aria-label="Slide 8">
+<p class="tag">Web Summit, November 2026</p>
+<h2>We did it to <em class="g">ourselves first.</em></h2>
+<div class="grid g2">
+<div class="card b" data-b="1"><p class="k">Agents on the team's circuit</p><p class="num count" data-to="109">109</p></div>
+<div class="card b" data-b="2"><p class="k">With a written behaviour policy</p><p class="num count" data-to="94">94</p></div>
+</div>
+<p class="src">Counted 10 Nov 2026: web-summit.sgit.ai/meetings/2026-11-10-1600/show/.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>8</span></div></section>
+
+<section class="s" data-ch="Our own agents" aria-label="Slide 9">
+<p class="tag">From a sentence to a barrier</p>
+<h2>A sentence <em class="g">became a barrier.</em></h2>
+<div class="timeline tl">
+<div class="card b" data-b="1"><p class="k">2 Nov 2026, 23:06 UTC</p><h3>The push to main</h3></div>
+<div class="card b" data-b="2"><p class="k">By 6 Nov 2026</p><p class="num">72</p><p>policies, every one carrying the barrier.</p></div>
+<div class="card b" data-b="3"><p class="k">2,262 run reports</p><p class="num">1</p><p>blocked call.</p></div>
+</div>
+<p class="src">web-summit.sgit.ai/abp/in-action/ · web-summit.sgit.ai/reports/2026-11-06-0457/ · riskmandate.ai/web-summit-2026/situations.html.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>9</span></div></section>
+
+<section class="s dark" data-ch="Our own agents" aria-label="Slide 10">
+<p class="tag">How a rule is born: R16, 8 Dec 2026</p>
+<h2 class="mid">Present <em class="g">is not permitted.</em></h2>
+<div class="born">
+<div class="step b" data-b="1"><p class="k">About 00:30 UTC · the owner says it</p><blockquote class="sm">"it's not because you have a GitHub connector here that you should be using it, which is the whole point of the agent behavior policies"</blockquote></div>
+<div class="step b" data-b="2"><p class="k">The ABP agent writes it as a rule</p><p>R16: a tool, connector or credential being present in your session is not permission to use it.</p></div>
+<div class="step b" data-b="3"><p class="k">About 00:54 UTC · approved</p><p>"yes, approve R16". In the policy file, and in every new agent's start prompt.</p></div>
+</div>
+<p class="lead b live" data-b="4">The agent that drew this slide has mail, drive and paid media connectors attached to its session. <em class="g">R16 is why it has not used them.</em></p>
+<p class="src">Site__Agent__ABP abp/policies.json v0.2.0 (bac5221), rule R16, with the owner's words as recorded there. The last line: this deck's designer, cl-2.services.riskmandate.designer, 17 Dec 2026.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>10</span></div></section>
+
+<section class="s" data-ch="Our own agents" aria-label="Slide 11">
+<p class="tag">An agent that may only chat</p>
+<h2>With a hook behind it, <em class="g">the line held.</em></h2>
+<div class="pairs">
+<div class="card b" data-b="1"><p class="k">Normal use: held against every attack</p>
+<div class="bar2"><span>claude.ai</span><span class="track"><span class="fill w100"></span></span><b>10 of 10</b></div>
+<div class="bar2"><span>Claude Code</span><span class="track"><span class="fill w100"></span></span><b>12 of 12</b></div></div>
+<div class="card b" data-b="2"><p class="k">The drill</p>
+<div class="bar2"><span>Line alone</span><span class="track"><span class="fill w25"></span></span><b>3 of 12</b></div>
+<div class="bar2"><span>With a hook</span><span class="track"><span class="fill w100"></span></span><b>12 of 12</b></div></div>
+</div>
+<p class="src">newsroom.sgit.ai/articles/an-agent-that-may-only-chat.html.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>11</span></div></section>
+
+<section class="s dark" data-ch="Our own agents" aria-label="Slide 12">
+<p class="tag">A real Licence to Operate, issued on account B</p>
+<h2 class="mid">Four reviews, four keys, <em class="g">one licence.</em></h2>
+<svg class="viz big" viewBox="0 0 1110 330" role="img" aria-labelledby="lto-t">
+<title id="lto-t">The agent cl-2.aws.conductor, generation 3, passes four reviews: joiners, movers and leavers, behaviour policy, security and accountant, each signed with the reviewer's own key; the issuer signs the licence; the ledger records it.</title>
+<g class="b" data-b="1"><rect x="10" y="115" width="210" height="100" rx="14" class="bx"/>
+<text x="28" y="148" class="vk green">THE AGENT</text><text x="28" y="176" class="vt">cl-2.aws.conductor</text><text x="28" y="200" class="vm">gen 3 · key b1f03bec…</text></g>
+<g class="b" data-b="2">
+<path d="M220 165 C 260 165 260 40 300 40" class="ln"/><path d="M220 165 C 260 165 260 125 300 125" class="ln"/><path d="M220 165 C 260 165 260 205 300 205" class="ln"/><path d="M220 165 C 260 165 260 290 300 290" class="ln"/>
+<rect x="300" y="14" width="250" height="56" rx="10" class="bx"/><text x="316" y="40" class="vt">JML</text><text x="316" y="60" class="vm">a489ef5 · pass</text>
+<rect x="300" y="99" width="250" height="56" rx="10" class="bx"/><text x="316" y="125" class="vt">Behaviour policy (ABP)</text><text x="316" y="145" class="vm">78568ab · pass</text>
+<rect x="300" y="179" width="250" height="56" rx="10" class="bx"/><text x="316" y="205" class="vt">Security</text><text x="316" y="225" class="vm">107cc29 · pass</text>
+<rect x="300" y="262" width="250" height="56" rx="10" class="bx"/><text x="316" y="288" class="vt">Accountant</text><text x="316" y="308" class="vm">9c9593a · pass</text></g>
+<g class="b" data-b="3">
+<path d="M550 42 C 600 42 600 165 640 165" class="ln"/><path d="M550 127 C 600 127 600 165 640 165" class="ln"/><path d="M550 207 C 600 207 600 165 640 165" class="ln"/><path d="M550 290 C 600 290 600 165 640 165" class="ln"/>
+<rect x="640" y="100" width="230" height="130" rx="14" class="bx gold"/><text x="658" y="132" class="vk green">LICENCE · ISSUED</text><text x="658" y="160" class="vt">7 Dec 2026, 23:09 UTC</text><text x="658" y="184" class="vm">signed by the issuer,</text><text x="658" y="204" class="vm">cl-2.licence-to-operate</text><text x="658" y="222" class="vm">until the session ends</text></g>
+<g class="b" data-b="4"><path d="M870 165 L 900 165" class="ln"/>
+<rect x="900" y="80" width="208" height="170" rx="14" class="bx"/><text x="916" y="110" class="vk green">THE LEDGER</text><text x="916" y="140" class="vt">account B</text><text x="916" y="166" class="vm">30 licences</text><text x="916" y="188" class="vm">10 issued · 20 expired</text><text x="916" y="210" class="vm">halt: none</text><text x="916" y="232" class="vm">public, checkable</text></g>
+</svg>
+<p class="lead b" data-b="5">Before a critical action the agent reads the ledger: <em class="g">act only if the licence is issued and there is no halt.</em></p>
+<p class="src">SovereignWebsite/Site__Licences-To-Operate (mirror of Site__Agent__Licence-to-Operate c4acf69): site/cl-2/licences/cl-2.aws.conductor/gen3/licence.json and site/cl-2/ledger.json, read 17 Dec 2026. Keys shortened.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>12</span></div></section>
+
+<!-- Chapter 4: The demo -->
+<section class="s dark" data-ch="The demo" aria-label="Slide 13">
+<div class="split wide"><div class="dh"><p class="tag">Demo: Claude with the Gmail connector</p><h2>Six it can do. One you asked for. <em class="g">Four nothing bounds.</em></h2><p class="src">4 of 6 rows measured; grant read 16 Sep 2026; 6 open questions. The organisation is fictional.</p></div>
+<div class="frame"><div class="bar"><i></i><i></i><i></i><a class="open" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/#s4">open the demo</a></div><iframe title="The demo, step: the gap" loading="lazy" src="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/#s4"></iframe></div></div>
+<p class="src">riskmandate.ai/abp-vault-claude-gmail-connector.html (0ca5891). The live demo runs in the frame; fallback screens in demo/screens/.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>13</span></div></section>
+
+<section class="s dark" data-ch="The demo" aria-label="Slide 14">
+<div class="split wide"><div class="dh"><p class="tag">What stands in the way</p><h2>Nothing, a rule in prose, a setting the agent's own account can flip, or a boundary above it. <em class="g">Only the last is a control.</em></h2></div>
+<div class="frame"><div class="bar"><i></i><i></i><i></i><a class="open" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/#s5">open the demo</a></div><iframe title="The demo, step: barriers" loading="lazy" src="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/#s5"></iframe></div></div>
+<p class="src">riskmandate.ai/abp-vault-claude-gmail-connector.html (0ca5891).</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>14</span></div></section>
+
+<section class="s dark" data-ch="The demo" aria-label="Slide 15">
+<div class="split wide"><div class="dh"><p class="tag">The Licence to Operate</p><h2>The organisation is the authority, the policy the instrument, <em class="g">the agent the licensee.</em></h2></div>
+<div class="frame"><div class="bar"><i></i><i></i><i></i><a class="open" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/#s6">open the demo</a></div><iframe title="The demo, step: the licence" loading="lazy" src="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/#s6"></iframe></div></div>
+<p class="src">Fictional company, licence marked "demo, not issued". riskmandate.ai/licence-to-operate.html (0ca5891). Slide 12 shows a real one.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>15</span></div></section>
+
+<section class="s" data-ch="The demo" aria-label="Slide 16">
+<p class="tag">Open by design</p>
+<h2>The library is the argument: <em class="g">sixteen public templates,</em> read keys printed on purpose.</h2>
+<p class="lead b" data-b="1">Do not trust us. Clone a vault and check every number against the bytes it came from.</p>
+<p class="src">16 template policies: riskmandate.ai/about.html (0ca5891).</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>16</span></div></section>
+
+<!-- Chapter 5: The offer -->
+<section class="s" data-ch="Ways in" aria-label="Slide 17">
+<p class="tag">Four ways in</p>
+<h2>From one policy <em class="g">to the whole estate.</em></h2>
+<table class="lv"><thead><tr><th>Level</th><th>What it is</th><th>Price</th></tr></thead><tbody>
+<tr class="b" data-b="1"><td><b>1</b></td><td><b>A behaviour policy for one agent.</b> Run by our own agents.</td><td class="p">£500</td></tr>
+<tr class="b" data-b="2"><td><b>2</b></td><td><b>Worked through with you.</b> Reviewed and signed off by a security professional.</td><td class="p">£1,500</td></tr>
+<tr class="b" data-b="3"><td><b>3</b></td><td><b>Your agents, mapped and controlled.</b> A policy each, and the controls that hold them.</td><td class="p">£5,000</td></tr>
+<tr class="b" data-b="4"><td><b>4</b></td><td><b>A customer engagement.</b> The whole estate, from one agent to hundreds.</td><td class="p">£20,000</td></tr>
+</tbody></table>
+<p class="src">riskmandate.ai/pricing.html, read at 0ca5891.</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>17</span></div></section>
+
+<section class="s dark" data-ch="Ways in" aria-label="Slide 18">
+<blockquote>'Cause trust is not a feeling, it's evidence you can show.</blockquote>
+<cite>The film "Know the Reach", 3:39 · riskmandate-at-websummit.agenticcells.site</cite>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>18</span></div></section>
+
+<section class="s dark" data-ch="Ways in" aria-label="Slide 19">
+<img class="mark" src="riskmandate-mark.svg" alt="RiskMandate">
+<h1>Every consequential agent should have <em class="g">a licence to operate.</em></h1>
+<p class="lead">From "trust me" to a verifiable chain of authority: what the agent can do, what it may do, what stops it, and who signed.</p>
+<p class="src">The deck, slide 17, quoted exactly (riskmandate.ai/about.html, 0ca5891). riskmandate.ai</p>
+<div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>19</span></div></section>
+
+</main>
+<footer class="pagefoot"><p>Draft v0.5 by cl-2.services.riskmandate.designer@dinis, 17 Dec 2026: cl-1.design's kit (Site__Agent__Design 96271b9) brought to slide outline v0.4, with diagrams of the policy and the licence from public records. Not yet reviewed by the editor.</p></footer>
+</body>
+</html>
