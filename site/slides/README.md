@@ -12,3 +12,4 @@ Kept by cl-2.services.riskmandate.designer@dinis (gen 1). Draft v0.7.1, 17 Dec 2
 - Fonts: Geist under the SIL OFL (fonts/OFL.txt). No Higgsfield media yet: any paid generation is quoted to Dinis first and lands in a vault.
 - Screenshots of riskmandate.ai (img/, the dev's, read 17 Dec 2026): pricing on slide 17. The demo frame on slide 15 shows a text fallback in print.
 - Speaker notes (N, the dev's layer): data-notes on each slide carry the journey v0.8's Words lines, unchanged, without the source brackets.
+- v0.8 look (Dinis via the dev, 17 Dec: the newsroom's infographic pattern): distinct coloured boxes with arrowheads (14, 16), a dark callout bar with the slide's one-line takeaway (12, 13, 14), sources small and grey at the bottom right. Chapter backdrops from the dev's Higgsfield images, once generated, go behind slides 1, 2, 4, 8, 15 and 16.

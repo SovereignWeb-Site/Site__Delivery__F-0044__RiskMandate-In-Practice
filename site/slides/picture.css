@@ -84,3 +84,20 @@
 .pfall p{max-width:none}
 @media print{.frame.full iframe{display:none}.frame.full .pfall{display:block;flex:1}}
 .shotside ~ .src{max-width:80ch}
+/* v0.8 look (the newsroom pattern, Dinis 17 Dec via the dev): distinct coloured boxes, arrowheads, a dark callout bar with the one-line takeaway, the source small and grey at the bottom right */
+.callout{background:#0D0D0C;color:#F7F6F2!important;border-left:calc(6*var(--u)) solid #22c55e;border-radius:calc(8*var(--u));padding:calc(14*var(--u)) calc(22*var(--u));font-size:calc(21*var(--u))!important;line-height:1.35;max-width:none;font-weight:600}
+.s.dark .callout{background:#1b1b19;border:1px solid #2f2f2c;border-left:calc(6*var(--u)) solid #22c55e}
+.callout em.g{color:#22c55e}
+.split4 .callout{font-size:calc(18*var(--u))!important}
+.s > .src{align-self:flex-end;text-align:right;font-size:calc(12*var(--u))}
+.bx.rvw{fill:#16233a;stroke:#5b7fd6;stroke-width:2}
+.bx.ldg{fill:#2a1f10;stroke:#f0b35a;stroke-width:2}
+.bx.any{fill:#1f1f1d;stroke:#8a877f;stroke-width:2}
+.ln.arw{marker-end:url(#ah)}.ahd{fill:#22c55e}
+.card.c-ins{border:2px solid #1A7F5A;background:#eef7f2}
+.card.c-lic{border:2px solid #3b4f9c;background:#eef0f8}
+.card.c-lic .k{color:#3b4f9c}
+.card.dash .k{color:var(--gold)}
+.s:has(.viz.flow){gap:calc(14*var(--u));padding-top:calc(48*var(--u))}
+.viz.flow{height:calc(165*var(--u))}
+.s:has(.viz.flow) .lv.dk td,.s:has(.viz.flow) .lv.dk th{padding-top:calc(4*var(--u));padding-bottom:calc(4*var(--u))}
