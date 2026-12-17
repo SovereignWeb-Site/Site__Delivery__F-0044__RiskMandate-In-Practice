@@ -1,0 +1,28 @@
+/* The F-0044 cell view (cell.js). Designer's; usable on the slide and the site page. Needs --u (slides) or falls back to 1px. */
+[data-cell]{--cu:var(--u,1px);font-family:var(--sans,system-ui,sans-serif);color:#F7F6F2}
+.cv-agents{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(12*var(--cu))}
+.cv-agent{background:#171716;border:1px solid #2f2f2c;border-top:calc(4*var(--cu)) solid #8a877f;border-radius:calc(10*var(--cu));padding:calc(12*var(--cu)) calc(14*var(--cu))}
+.cv-agent.st-working{border-top-color:#22c55e}.cv-agent.st-waiting{border-top-color:#f0b35a}.cv-agent.st-paused{border-top-color:#b91c1c}
+.cv-top{display:flex;align-items:center;gap:calc(8*var(--cu));font-family:var(--mono,ui-monospace,monospace);font-size:calc(12*var(--cu));letter-spacing:.1em;text-transform:uppercase}
+.cv-dot{width:calc(10*var(--cu));height:calc(10*var(--cu));border-radius:50%;background:#8a877f}
+.st-working .cv-dot{background:#22c55e;animation:cvp 1.6s ease-in-out infinite}.st-waiting .cv-dot{background:#f0b35a}.st-paused .cv-dot{background:#b91c1c}
+@keyframes cvp{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.cv-dot{animation:none!important}}
+.cv-role{color:#22c55e;font-weight:700}.cv-gen{margin-left:auto;color:rgba(247,246,242,.6)}
+[data-cell] p{max-width:none;margin:0}
+[data-cell] .cv-name{font-size:calc(15*var(--cu));color:#fff;margin-top:calc(6*var(--cu));word-break:break-all}
+[data-cell] .cv-status{font-size:calc(13*var(--cu));color:rgba(247,246,242,.7)}
+[data-cell] .cv-last{font-size:calc(12*var(--cu));color:rgba(247,246,242,.6);margin-top:calc(6*var(--cu));line-height:1.35}
+.cv-last code{font-family:var(--mono,ui-monospace,monospace);color:#f0b35a}
+.cv-path{list-style:none;display:flex;gap:calc(4*var(--cu));margin-top:calc(16*var(--cu));padding:0}
+.cv-stage{flex:1;padding:calc(8*var(--cu)) calc(10*var(--cu));background:#1f1f1d;border-radius:calc(6*var(--cu));position:relative;display:flex;flex-direction:column;gap:calc(2*var(--cu))}
+.cv-stage::before{display:none}
+.cv-stage.s-done{background:#0f2a1f;border:1px solid #1A7F5A}.cv-stage.s-now{background:#2a1f10;border:1px solid #f0b35a}.cv-stage.s-next{border:1px dashed #3a3a37}
+.cv-sn{font-size:calc(13*var(--cu));color:#fff;font-weight:600}
+.cv-sr{font-family:var(--mono,ui-monospace,monospace);font-size:calc(10*var(--cu));color:rgba(247,246,242,.6)}
+[data-cell] .cv-foot,[data-cell] .cv-empty{font-family:var(--mono,ui-monospace,monospace);font-size:calc(11*var(--cu));color:rgba(247,246,242,.55);margin-top:calc(10*var(--cu));text-align:right}
+[data-cell] .cv-empty{text-align:left;font-size:calc(16*var(--cu));padding:calc(30*var(--cu));border:1px dashed #3a3a37;border-radius:calc(10*var(--cu))}
+/* the observatory frame */
+.frame.obs iframe{display:block;width:100%;height:calc(470*var(--u));border:0;background:#070b17}
+.frame.obs .pfall{background:#070b17}
+@media print{.frame.obs iframe{display:none}.frame.obs .pfall{display:block;height:calc(470*var(--u))}}
