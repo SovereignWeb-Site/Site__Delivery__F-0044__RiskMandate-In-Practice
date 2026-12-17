@@ -36,3 +36,9 @@
 .s .cx .cx-kick{color:#7a5a12}.s .cx .cx-sub,.s .cx .cx-line,.s .cx .cx-iss,.s .cx .cx-foot{color:var(--soft)}
 .s .cx .cx-rev span{color:var(--ok)}.s .cx .cx-cond{color:var(--cond)}.s .cx .cx-den b{color:var(--seal)}
 .s .cx .cx-who{color:var(--ink)}
+/* states */
+.cx-stamp{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) rotate(-14deg);border:calc(5*var(--cu)) solid #8a1c1c;color:#8a1c1c!important;
+  font:800 calc(54*var(--cu))/1 system-ui,sans-serif!important;letter-spacing:.18em;padding:calc(4*var(--cu)) calc(18*var(--cu));opacity:.62;pointer-events:none;border-radius:calc(8*var(--cu));z-index:2}
+.cx.expired > :not(.cx-stamp):not(.cx-exp):not(.cx-seal){opacity:.72}
+.s .cx .cx-exp,.lp .cx .cx-exp,.cx .cx-exp{margin-top:calc(8*var(--cu));padding:calc(6*var(--cu)) calc(10*var(--cu));border:1px solid #8a1c1c;border-radius:calc(5*var(--cu));background:#f8e9e6;color:#5a1a14;font:calc(11.5*var(--cu))/1.35 system-ui,sans-serif;text-align:left}
+.s .cx .cx-act,.lp .cx .cx-act,.cx .cx-act{margin-top:calc(8*var(--cu));color:#1f6b3a;font:calc(11.5*var(--cu))/1.35 system-ui,sans-serif}
