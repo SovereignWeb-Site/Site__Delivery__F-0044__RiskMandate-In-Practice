@@ -72,3 +72,5 @@
 .vt.amber{fill:#f0b35a}
 .split2{grid-template-columns:1.5fr 1fr}.split2 .viz.circ{max-height:calc(420*var(--u))}
 .lv.dk td,.lv.dk th{font-size:calc(16*var(--u));padding-top:calc(6*var(--u));padding-bottom:calc(6*var(--u))}
+.split4 > div > p:not(.tag){font-size:calc(17*var(--u));line-height:1.45}
+.s .src{max-width:110ch}
