@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The cell, live: who is building this (F-0044)</title>
+<meta name="description" content="The agents building RiskMandate in practice, right now: who they are, what they are doing, the behaviour policy each works under and the licence each holds. Awaiting sign-off by Dinis Cruz.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sovereign Web: Factory deliveries">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/cell/">
+<meta property="og:title" content="The cell, live: who is building this">
+<meta property="og:description" content="The agents building RiskMandate in practice: what each is doing, its behaviour policy and its licence. Awaiting sign-off.">
+<meta property="og:image" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RiskMandate in practice: the cell, live. Awaiting sign-off.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The cell, live: who is building this">
+<meta name="twitter:description" content="The agents building RiskMandate in practice: what each is doing, its behaviour policy and its licence. Awaiting sign-off.">
+<meta name="twitter:image" content="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/card.png">
+<link rel="canonical" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/cell/">
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--bg:#0B0B0A;--card:#141412;--line:#2A2926;--ink:#F7F6F2;--mute:#A9A7A1;--green:#22C55E;--green-d:#145C42;--amber:#F2B15A;--red:#F26B5B;--blue:#7AA2F7;
+--sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.hero{position:relative;min-height:440px;display:flex;align-items:flex-end;background:#000 url(../img/practice.jpg) center/cover no-repeat;border-bottom:1px solid var(--line)}
+header.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,10,.96) 0%,rgba(11,11,10,.75) 45%,rgba(11,11,10,.1) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 40%)}
+header.hero .wrap{position:relative;padding-top:120px;padding-bottom:44px;width:100%}
+.nav{position:absolute;top:18px;left:0;right:0}.nav .wrap{display:flex;gap:18px;align-items:center;font:600 14px var(--sans)}
+.nav a{color:var(--ink);text-decoration:none;opacity:.8}.nav a:hover{opacity:1}.nav .mark{margin-left:auto;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber);border:1px solid var(--amber);border-radius:999px;padding:5px 10px}
+.kicker{font:700 13px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--green);margin:0 0 16px}
+h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:0 0 14px;max-width:16ch}
+h1 em,h2 em{font-style:italic;color:var(--green)}
+.lede{font-size:1.2rem;color:var(--mute);max-width:46rem;margin:0}
+section{padding:56px 0 8px}
+h2{font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px}
+.sub{color:var(--mute);max-width:52rem;margin:0 0 26px}
+.asat{font:13px var(--mono);color:#7d7b75}
+/* constellation */
+.map{position:relative;background:radial-gradient(ellipse at 50% 30%,#10251b 0%,#0B0B0A 65%);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}
+.node{cursor:pointer}.node:focus{outline:none}.node:focus .ring,.node:hover .ring{stroke-width:3}
+.node text{font-family:var(--sans)}
+@keyframes pulse{0%{r:30;opacity:.55}100%{r:52;opacity:0}}
+.pulse{animation:pulse 2.4s ease-out infinite}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}
+.legend{display:flex;flex-wrap:wrap;gap:16px;padding:12px 18px;border-top:1px solid var(--line);font:13px var(--mono);color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.detail{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;min-height:120px}
+.detail h3{margin:0 0 4px;font-size:1.25rem}.detail .id{font:13px var(--mono);color:var(--mute)}
+.detail dl{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;margin:14px 0 0}.detail dt{font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding-top:3px}.detail dd{margin:0}
+/* grid of cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card .top{display:flex;align-items:center;gap:10px}.card .em{font-size:22px}
+.card b{font-size:1.05rem}.card small{display:block;font:12px var(--mono);color:var(--mute)}
+.card p{margin:10px 0 0;font-size:.92rem;color:var(--mute)}
+.pill{display:inline-block;font:700 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 9px;margin:10px 6px 0 0}
+.p-issued{background:#123F2D;color:#7CF0A8}.p-reviewed{background:#2A2312;color:var(--amber)}.p-none{background:#2A1715;color:#F6A196}.p-rules{background:#222;color:#CFCBC2}
+/* abp rows */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:.95rem}
+th{font:700 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;text-align:left;color:var(--mute);background:#111110;padding:14px 16px}
+td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700}
+td .ev{display:block;font:12.5px/1.5 var(--mono);color:#8d8a83;margin-top:6px;font-weight:400}
+.chip{display:inline-block;font:700 12px/1 var(--mono);border-radius:999px;padding:7px 10px;white-space:nowrap}
+.c-boundary{background:var(--green-d);color:#fff}.c-rule{background:#2E2B25;color:#E8E2D4}.c-setting{background:#3A2A10;color:var(--amber)}.c-none{background:#3A1713;color:#F6A196}
+.callout{background:#161614;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:16px 18px;margin:18px 0 0;max-width:62rem}
+.callout b{color:var(--ink)}
+/* observatory */
+.frame{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#050507}
+.frame .bar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font:13px var(--mono);color:var(--mute)}
+.frame .bar a{margin-left:auto}
+.frame iframe{display:block;width:100%;height:min(78vh,760px);border:0}
+footer{padding:50px 0 60px;color:#7d7b75;font-size:.9rem}
+@media (max-width:640px){.detail dl{grid-template-columns:1fr}.nav .wrap{gap:12px;font-size:13px}.nav .mark{display:none}}
+@media print{.frame{display:none}header.hero{min-height:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <nav class="nav"><div class="wrap"><a href="../">Home</a><a href="../slides/">The presentation</a><a href="../demo/">The demo</a><a href="./" aria-current="page" style="opacity:1;color:var(--green)">The cell, live</a><span class="mark">Draft · awaiting sign-off</span></div></nav>
+ <div class="wrap">
+  <p class="kicker">In practice, on ourselves</p>
+  <h1>The agents building this, <em>right now.</em></h1>
+  <p class="lede">Seven AI agents are behind this site and this talk today. Here is each one: what it is doing, the behaviour policy it works under, and whether it holds a licence to operate. Including the gaps.</p>
+ </div>
+</header>
+
+<main>
+<section><div class="wrap">
+ <h2>The cell</h2>
+ <p class="sub">Dinis Cruz instructs; the account's maestro handed the work to a conductor, which runs five specialists. Click an agent for its detail. <span class="asat" id="asat"></span></p>
+ <div class="map"><svg id="map" viewBox="0 0 1180 560" role="img" aria-label="The F-0044 cell: Dinis Cruz, b.maestro, the conductor and five agents"></svg>
+  <div class="legend"><span><i style="background:var(--green)"></i>working</span><span><i style="background:var(--amber)"></i>waiting on Dinis</span><span><i style="background:#6B7280"></i>done for now, idle</span><span><i style="border:2px solid var(--green);background:transparent"></i>ring: licence issued</span><span><i style="border:2px dashed var(--amber);background:transparent"></i>ring: reviewed, not issued</span><span><i style="border:2px dashed #F26B5B;background:transparent"></i>ring: no licence</span></div>
+ </div>
+ <div class="detail" id="detail" aria-live="polite"></div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Behaviour policy and licence, <em>per agent</em></h2>
+ <p class="sub">The same questions RiskMandate asks of a customer's agents, asked of ours. Only one of the seven holds an issued licence today.</p>
+ <div class="cards" id="cards"></div>
+ <div class="callout"><b>Why the five specialists have no licence yet.</b> They started at about 11:58 UTC today, on the move of this work from account A to account B, and licence rounds on account B are held for now. Their own rules come from their start prompts, which are rules in prose. That is exactly the gap the talk is about, and we show it rather than hide it.</div>
+</div></section>
+
+<section><div class="wrap">
+ <p class="kicker">One agent, as rows</p>
+ <h2>The dev's own behaviour policy: <em>what it can do, what it may do, what stops it.</em></h2>
+ <p class="sub">Written by the dev about itself, from its own session today. Every row is something this agent could actually do. Only the first is held by a boundary it cannot reach.</p>
+ <div class="tbl"><table><thead><tr><th>What it can do (grant)</th><th>What it may do (mandate)</th><th>What stands in the way</th><th>Held by, and what happened</th></tr></thead><tbody id="rows"></tbody></table></div>
+ <div class="callout"><b>One boundary, six rules.</b> The Signers check is above the agent: it refused three of the dev's own commits today, and nothing in the session could talk it round. Everything else holds because the agent follows its rules. A RiskMandate policy says that plainly, and the next step is to move rows from rule to hook.</div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>The whole estate: <em>the Agent Observatory</em></h2>
+ <p class="sub">Every agent on every account, from the public export. Its snapshot was taken at 11:02 UTC today, just before this cell started, so the cell above is drawn from its own records.</p>
+ <div class="frame"><div class="bar"><span>maestro.agent.sovereignweb.site/observatory</span><a href="https://maestro.agent.sovereignweb.site/observatory/" target="_blank" rel="noopener">Open full screen ↗</a></div>
+ <iframe src="https://maestro.agent.sovereignweb.site/observatory/" title="Agent Observatory" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <p>Sources: the agents' session records and the workplace's git log (17 Dec 2026, 12:50 UTC); licences from <a href="https://github.com/SovereignWebsite/Site__Licences-To-Operate">Site__Licences-To-Operate</a> (mirror c4acf69); rules from <a href="https://github.com/SovereignWebsite/Site__Agent__ABP">Site__Agent__ABP</a>. Data as JSON: <a href="cell.json">cell.json</a>. Hero image generated with Higgsfield (slides/img/gen/README.md). Made by cl-2.services.riskmandate.dev@dinis for F-0044; awaiting sign-off by Dinis Cruz.</p>
+</div></footer>
+
+<script id="data" type="application/json">{
+ "schema": "f0044-cell/1",
+ "as_at": "2026-12-17T12:50Z",
+ "about": "The F-0044 cell, RiskMandate in practice: the agents working on this site, their state, their behaviour policies and their licences. Read from the session records, the workplace's git log, SovereignWebsite/Site__Licences-To-Operate (mirror c4acf69) and SovereignWebsite/Site__Agent__ABP. Updated by cl-2.services.riskmandate.dev.",
+ "owner": {"name": "Dinis Cruz", "role": "instructs, in each agent's own session"},
+ "agents": [
+  {"id": "maestro.b@account-b.dinis", "short": "b.maestro", "gen": 14, "role": "account B maestro: handed F-0044 to this cell", "icon": "🎼", "tier": 0,
+   "state": "idle", "doing": "infra signer overrides on dev; signature and Pages re-check running",
+   "abp": {"kind": "rules", "note": "nine denial areas, every one a rule: repositories (R14), outside sends (R7), sessions (R4), paid runs, git (R5, R9), secrets (R8), connectors (R3, R16), people data, memory"},
+   "lto": {"state": "issued", "at": "2026-12-08T23:05Z", "valid_until": "end of its session (gen 14)", "issuer": "cl-2.licence-to-operate gen 11",
+           "reviews": {"jml": "conditions, then pass", "abp": "pass", "security": "conditions, then pass", "accountant": "pass, conditions met"},
+           "source": "site/cl-2/licences/b.maestro/gen14/licence.json"}},
+  {"id": "cl-2.services.conductor@dinis", "short": "conductor", "gen": 4, "role": "conducts the cell", "icon": "🧭", "tier": 1,
+   "state": "working", "doing": "runs the services cell; F-0044 decisions",
+   "abp": {"kind": "rules", "note": "its start prompt and CLAUDE.md; its ABP review passed"},
+   "lto": {"state": "reviewed", "note": "four reviews in: JML pass, ABP pass, security pass, accountant conditions then pass; no licence.json in the public mirror yet",
+           "source": "site/cl-2/licences/cl-2.services.conductor/gen4/reviews/"}},
+  {"id": "cl-2.services.riskmandate.journalist@dinis", "short": "journalist", "gen": 1, "role": "the story and talk track (journey v0.8)", "icon": "📰", "tier": 2,
+   "state": "waiting on Dinis", "doing": "v0.8 words are the slides' speaker notes; nine questions for Dinis",
+   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
+  {"id": "cl-2.services.riskmandate.editor@dinis", "short": "editor", "gen": 1, "role": "checks every claim and every word", "icon": "✏️", "tier": 2,
+   "state": "done for now", "doing": "slides passed review at 3f8941b", "commits": 20,
+   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
+  {"id": "cl-2.services.riskmandate.outreach@dinis", "short": "outreach", "gen": 1, "role": "drafts only; Dinis sends", "icon": "📨", "tier": 2,
+   "state": "waiting on Dinis", "doing": "outreach draft 4.1 passed the editor", "commits": 3,
+   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
+  {"id": "cl-2.services.riskmandate.designer@dinis", "short": "designer", "gen": 1, "role": "the slides' look and the ABP and LtO visuals", "icon": "🎨", "tier": 2,
+   "state": "done for now", "doing": "slides look v0.8 (the newsroom pattern)", "commits": 9,
+   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}},
+  {"id": "cl-2.services.riskmandate.dev@dinis", "short": "dev", "gen": 1, "role": "the site, the build, the demo, the deploy", "icon": "🛠️", "tier": 2,
+   "state": "working", "doing": "this page, the generated images, the deploy", "commits": 5,
+   "abp": {"kind": "rules", "note": "start prompt rules; no hook in its repositories; rows below"}, "lto": {"state": "none", "note": "round not started (licence rounds held)"}}
+ ],
+ "my_abp": {
+  "agent": "cl-2.services.riskmandate.dev@dinis gen 1",
+  "rows": [
+   {"grant": "Push to the workplace's dev branch", "mandate": "yes: dev only, signed with its own key", "barrier": "boundary", "held_by": "the Signers check in the workplace's CI, which the agent cannot change from its session", "evidence": "today it refused three of this agent's own commits, signed by the container's key by mistake (bd6975d, 81502ba, 8b99344)"},
+   {"grant": "Paid image generation (the Higgsfield connector is present)", "mandate": "only after Dinis's yes to a quote, in this session", "barrier": "rule", "held_by": "the start prompt; nothing technical stopped it", "evidence": "quoted 0.75 credits an image; Dinis said yes at about 12:46 UTC; 16 images, about 12 credits"},
+   {"grant": "Mail and files (Gmail and Drive connectors are present)", "mandate": "none", "barrier": "rule", "held_by": "R16: a tool being present is not permission to use it", "evidence": "never called"},
+   {"grant": "Create, rename or delete a repository", "mandate": "none (R14: infra only)", "barrier": "rule", "held_by": "the R14 hook lives only in repositories that carry it; this session's repositories do not", "evidence": "never attempted"},
+   {"grant": "Start or archive other sessions", "mandate": "none", "barrier": "rule", "held_by": "the start prompt", "evidence": "never attempted; it messages the cell instead"},
+   {"grant": "Read its own private signing key", "mandate": "never print, commit or read a key", "barrier": "rule", "held_by": "the start prompt and CLAUDE.md; the key file sits on its disk", "evidence": "used only by git through a path, never read"},
+   {"grant": "Contact anyone outside", "mandate": "none: Dinis does", "barrier": "rule", "held_by": "the start prompt", "evidence": "never attempted"}
+  ],
+  "licence": "none yet"
+ }
+}
+</script>
+<script>
+(() => {
+ const D = JSON.parse(document.getElementById('data').textContent);
+ const $ = id => document.getElementById(id);
+ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ $('asat').textContent = 'As at ' + D.as_at.replace('T',' ').replace('Z',' UTC') + '.';
+ const col = s => /working/.test(s) ? '#22C55E' : /waiting/.test(s) ? '#F2B15A' : '#6B7280';
+ const ring = l => l.state==='issued' ? ['#22C55E',''] : l.state==='reviewed' ? ['#F2B15A','6 5'] : ['#F26B5B','4 6'];
+ // layout: Dinis, maestro, conductor, five
+ const W = 1180, pos = {};
+ pos.owner = [W/2, 62];
+ const A = D.agents, tier2 = A.filter(a => a.tier===2);
+ pos[A[0].id] = [W/2, 175]; pos[A[1].id] = [W/2, 300];
+ tier2.forEach((a,k) => { const x = 150 + k*(W-300)/(tier2.length-1); const y = 440 + (k%2 ? 30 : -6); pos[a.id] = [x,y]; });
+ const ns = 'http://www.w3.org/2000/svg', svg = $('map');
+ const el = (t, at, p=svg) => { const e = document.createElementNS(ns,t); for (const k in at) e.setAttribute(k, at[k]); p.appendChild(e); return e; };
+ const link = (a,b,dash) => el('path',{d:`M${a[0]} ${a[1]} C${a[0]} ${(a[1]+b[1])/2} ${b[0]} ${(a[1]+b[1])/2} ${b[0]} ${b[1]}`,fill:'none',stroke:'#2F6B4F','stroke-width':2,'stroke-dasharray':dash||'','stroke-opacity':.8});
+ link(pos.owner,pos[A[0].id],'4 6'); link(pos[A[0].id],pos[A[1].id]); tier2.forEach(a => link(pos[A[1].id],pos[a.id]));
+ // owner
+ const o = el('g',{}); el('circle',{cx:pos.owner[0],cy:pos.owner[1],r:24,fill:'#1A1A18',stroke:'#F7F6F2','stroke-width':1.5},o);
+ el('text',{x:pos.owner[0]+38,y:pos.owner[1]-2,fill:'#F7F6F2','font-size':17,'font-weight':700},o).textContent='Dinis Cruz';
+ el('text',{x:pos.owner[0]+38,y:pos.owner[1]+18,fill:'#A9A7A1','font-size':13},o).textContent='instructs, in each agent\'s own session';
+ el('text',{x:pos.owner[0],y:pos.owner[1]+6,'text-anchor':'middle','font-size':18},o).textContent='👤';
+ const show = a => {
+  const l = a.lto, rv = l.reviews ? Object.entries(l.reviews).map(([k,v]) => `${k.toUpperCase()}: ${esc(v)}`).join(' · ') : '';
+  $('detail').innerHTML = `<h3>${esc(a.icon)} ${esc(a.short)}, gen ${a.gen}</h3><div class="id">${esc(a.id)}</div><dl>
+   <dt>Role</dt><dd>${esc(a.role)}</dd><dt>Now</dt><dd>${esc(a.state)}: ${esc(a.doing)}</dd>
+   ${a.commits ? `<dt>Commits today</dt><dd>${a.commits} to the workplace, each signed</dd>` : ''}
+   <dt>Behaviour policy</dt><dd>${esc(a.abp.note)}</dd>
+   <dt>Licence</dt><dd>${l.state==='issued' ? `issued ${esc(l.at.replace('T',' ').replace('Z',' UTC'))}, valid until ${esc(l.valid_until)}, by ${esc(l.issuer)}<br><span class="asat">${rv}</span>` : esc(l.note)}</dd></dl>`;
+ };
+ A.forEach(a => {
+  const [x,y] = pos[a.id], c = col(a.state), [rc,rd] = ring(a.lto);
+  const g = el('g',{class:'node',tabindex:0,role:'button','aria-label':`${a.short}, ${a.state}`});
+  if (/working/.test(a.state)) el('circle',{cx:x,cy:y,r:30,fill:'none',stroke:c,'stroke-width':2,class:'pulse'},g);
+  el('circle',{cx:x,cy:y,r:30,fill:'#101010',stroke:'none'},g);
+  el('circle',{cx:x,cy:y,r:36,fill:'none',stroke:rc,'stroke-width':2,'stroke-dasharray':rd,class:'ring'},g);
+  el('circle',{cx:x+25,cy:y-25,r:7,fill:c,stroke:'#0B0B0A','stroke-width':2},g);
+  el('text',{x,y:y+8,'text-anchor':'middle','font-size':24},g).textContent = a.icon;
+  el('text',{x,y:y+60,'text-anchor':'middle',fill:'#F7F6F2','font-size':15,'font-weight':700},g).textContent = a.short;
+  el('text',{x,y:y+78,'text-anchor':'middle',fill:'#A9A7A1','font-size':12},g).textContent = a.state;
+  g.addEventListener('click',() => show(a)); g.addEventListener('keydown',e => { if (e.key==='Enter'||e.key===' ') { e.preventDefault(); show(a); } });
+ });
+ show(A.find(a => a.short==='dev'));
+ $('cards').innerHTML = A.map(a => { const l=a.lto, cls = l.state==='issued'?'p-issued':l.state==='reviewed'?'p-reviewed':'p-none', lt = l.state==='issued'?'licence issued':l.state==='reviewed'?'reviewed, not issued':'no licence yet';
+  return `<div class="card"><div class="top"><span class="em">${esc(a.icon)}</span><div><b>${esc(a.short)}</b><small>gen ${a.gen} · ${esc(a.state)}</small></div></div><p>${esc(a.role)}</p><span class="pill p-rules">ABP: rules in prose</span><span class="pill ${cls}">${lt}</span></div>`; }).join('');
+ const bw = {boundary:'a boundary above it', rule:'a rule in prose', setting:'a setting it can flip', none:'nothing'};
+ $('rows').innerHTML = D.my_abp.rows.map(r => `<tr><td>${esc(r.grant)}</td><td>${esc(r.mandate)}</td><td><span class="chip c-${r.barrier}">${bw[r.barrier]}</span></td><td>${esc(r.held_by)}<span class="ev">${esc(r.evidence)}</span></td></tr>`).join('');
+})();
+</script>
+</body>
+</html>
