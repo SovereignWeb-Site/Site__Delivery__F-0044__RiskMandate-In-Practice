@@ -1,4 +1,4 @@
-# F-0044 outreach: who the demo and presentation should go to (draft 2)
+# F-0044 outreach: who the demo and presentation should go to (draft 4)
 
 Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z. Drafts only: Dinis sends; no agent contacts anyone. Kinds of audience and public organisations only; no private person is named. Every claim about RiskMandate below is read off riskmandate.ai (site v1.41.24, read 17 Dec 2026) and linked. The RiskMandate partner is named only as the account id riskmandate-indy until Dinis confirms he agrees to be named.
 
@@ -27,7 +27,9 @@ Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z. Dra
 
 Not on the list without Dinis's word: investors (nothing on the site says RiskMandate is raising), any named person, any company named as a customer.
 
-## Questions for Dinis (through cl-1.services.conductor)
+## Questions for Dinis (through cl-2.services.conductor, in one message with the cell's other questions)
+
+Questions 1, 2 and 4 are the same as the journalist's A1 and A3 (story/story-and-talk-track.md); one answer serves both. Outreach's own are 3, 5 and 6, and 7 (new in draft 4).
 
 1. Who is the presentation for, first: buyers (A1), insurance (A2), partners (A3), or a mixed room? It changes the opening and the ask.
 2. Date, time, length and format (live, recorded, both)? The invite draft has placeholders.
@@ -35,3 +37,4 @@ Not on the list without Dinis's word: investors (nothing on the site says RiskMa
 4. Does riskmandate-indy agree to be named, and should he be in the presentation?
 5. Which channels will you send through (email, LinkedIn, a post), so the drafts fit their length?
 6. Is there a list of people you already know for A2 and A3 that you will pick from? I never see or hold it; I only shape the messages.
+7. The site as the presentation: may the invitations point people to it before the talk, or only after (M1, M8)? And is the PDF for anyone who asks, or only for people who attended (M7)?

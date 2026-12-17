@@ -1,28 +1,45 @@
-# F-0044 outreach: message drafts (draft 3)
+# F-0044 outreach: message drafts (draft 4)
 
-Draft by cl-1.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 11:31Z; draft 2 11:35Z, aligned with the journalist's story v0.1 (three questions: Reach, Mandate, Gap) and checked against the editor's fact register (Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services.riskmandate.editor/facts.md: F, N and P numbers below). Draft 3: the editor's pass 1 fixes O1 to O3 (Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services.riskmandate.editor/reviews/2026-12-17__outreach-draft-2.md, 12d8e94). Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim is from riskmandate.ai (read 17 Dec 2026) or will come from the demo once it exists; nothing is invented. The partner is riskmandate-indy until he agrees to be named. Audience codes refer to audiences.md.
+Draft 4 by cl-2.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 ~12:10Z, from cl-1's draft 3 (editor-passed, Site__Agent__Conductor e30dcb5). What changed: Dinis's words of ~11:55Z (relayed by b.maestro) make the delivery site itself the presentation, "an education, a presentation, kind of slide decks that I can start, stop, and eventually export the PDF from", built on "real examples of how we use it here". So every message now points to one thing to open (the site), names one real example from our own record, and offers the PDF as the leave-behind. New: M7 (covering note for the PDF) and M8 (a short post). Not yet passed by the editor.
 
-## M1. Invitation before the presentation (A1, A7; short enough for LinkedIn or email)
+Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim carries its fact-register number (review/facts.md); nothing is invented. The partner is riskmandate-indy until Dinis agrees otherwise. Audience codes refer to audiences.md.
+
+Links that do not exist yet are placeholders, never guessed: [SITE LINK] (the delivery site's journey), [PDF LINK] (the export, once the dev has built it), [RECORDING LINK].
+
+## The real examples these drafts may use (and only these)
+
+| Hook | Words a message may use | Fact |
+|---|---|---|
+| Our own count | "On 10 November our team ran 109 agents; 94 had a written behaviour policy." Never "hundreds". | N2 |
+| A rule became a barrier | "On 2 November one of our own agents pushed to main. By 6 November 'never push to main' was a technical barrier in all 72 behaviour policies, not a sentence." | N3 |
+| What a sentence is worth | "One line in a prompt held 3 of 12 attacks under a drill; with a hook behind it, 12 of 12." | N5 |
+| A shape you may run | "Claude with the Gmail connector: six things it can do, one you asked for, four that nothing bounds." | G1 |
+| The licence | "The business is the authority, the policy is the instrument, the agent is the licensee." | F6 |
+| What it is not | "Read-only, never in the request path: it measures the gap; it does not enforce it." | F4 |
+
+## M1. Invitation (A1, A7; short enough for LinkedIn or email)
 
 Subject: RiskMandate in practice: [DATE], [LENGTH] minutes
 
 Hi [NAME],
 
-Three questions for any AI agent you run: what can it actually do (reach), what was it authorised to do (mandate), and who controls the difference (gap)? On [DATE] at [TIME] I am showing RiskMandate in practice: one agent's behaviour policy, end to end, with a [live / recorded] demo on fictional data. [F2; three questions from the Web Summit site, N1]
+Three questions for any AI agent you run: what can it actually do (reach), what was it authorised to do (mandate), and who controls the difference (gap)? [N1]
 
-At Web Summit in November we ran this on our own team: on 10 November, 109 agents, 94 of them with a written policy, and the record is public: https://riskmandate.ai/
+On [DATE] at [TIME] I am walking through how we answer them on our own agents, from the records themselves: on 2 November one of our agents pushed to main, and by 6 November "never push to main" was a technical barrier in all 72 of our behaviour policies [N3]. The demo runs on fictional data. [F2]
 
-[LINK OR HOW TO JOIN]
+It is a guided walk through one site, so you can step through it again afterwards, or keep the PDF: [SITE LINK]
+
+[HOW TO JOIN]
 
 Dinis
 
 ## M2. Follow-up after the presentation (A1)
 
-Subject: RiskMandate in practice: the demo and the next step
+Subject: RiskMandate in practice: the walk-through and the next step
 
 Hi [NAME],
 
-Thank you for [joining / your question about QUESTION]. The demo and slides are here: [LINK].
+Thank you for [joining / your question about QUESTION]. The walk-through is here, to step through at your own pace: [SITE LINK]; the PDF: [PDF LINK].
 
 If you want to see it on one of your own agents, start with the free examples; the paid levels are on the pricing page [N7, N8]:
 - sixteen free example policies: https://riskmandate.ai/agent-behaviour-policy.html
@@ -41,7 +58,7 @@ Hi [NAME],
 
 When an organisation runs AI agents, what evidence would an underwriter actually accept about them? I would value your view.
 
-RiskMandate produces one record per agent: what it can reach, what it is authorised to do, the gap between them, and what stands in the way [F2]; the record an insurer can read, with the residual risk owned, is in design [F7]. On [DATE] I am showing it in practice [LINK]; I would rather hear what is missing from it than pitch it.
+RiskMandate produces one record per agent: what it can reach, what it is authorised to do, the gap between them, and what stands in the way [F2]. We keep those records on our own agents, so the evidence is real, not a mock-up: 109 agents on 10 November, 94 with a written policy [N2]. The record an insurer can read, with the residual risk owned, is in design [F7]. On [DATE] I am walking through it [SITE LINK]; I would rather hear what is missing from it than pitch it.
 
 Would [twenty minutes / a reply] be possible?
 
@@ -55,7 +72,7 @@ Hi [NAME],
 
 [ORGANISATION] finds what agents and identities are doing. RiskMandate does not detect or remediate; it takes a finding and turns it into a risk the business owns and accepts, by name, with an expiry, which is what gets a fix funded. You keep the client relationship, and we send business your way when the question is "how": https://riskmandate.ai/partners.html
 
-I am showing it in practice on [DATE] [LINK]. Would you be open to a short call on one finding, worked through together?
+One thing we learnt on our own agents: a line in a prompt held 3 of 12 attacks under a drill; with a hook behind it, 12 of 12 [N5]. Your tools are the "what stands in the way". I am walking through it on [DATE] [SITE LINK]. Would you be open to a short call on one finding, worked through together?
 
 Dinis
 
@@ -67,7 +84,7 @@ Hi [PROJECT] maintainers,
 
 We wrote a business case for [PROJECT] in an agent deployment, argued by the risk it changes rather than its features: [https://riskmandate.ai/business-case-SLUG.html]. Every claim about [PROJECT] quotes its own documentation, with the date it was read.
 
-If we have anything wrong about [PROJECT], we would like to correct it. It is also part of a short presentation on [DATE] [LINK].
+If we have anything wrong about [PROJECT], we would like to correct it. It is also part of a short walk-through on [DATE] [SITE LINK].
 
 Dinis
 
@@ -75,16 +92,38 @@ Dinis
 
 Hi,
 
-Dinis is presenting RiskMandate in practice on [DATE]. Before anything goes out: (1) do you agree to be named, and how; (2) is there anything in the deck or the demo you want changed? Drafts: [LINK].
+Dinis is presenting RiskMandate in practice on [DATE], as a guided walk through one site: [SITE LINK]. Before anything goes out: (1) do you agree to be named, and how; (2) is there anything on the site, in the demo or in the PDF you want changed?
 
 [from Dinis]
 
+## M7. Covering note for the PDF (any audience, after the talk; new)
+
+Subject: RiskMandate in practice (PDF)
+
+Hi [NAME],
+
+Attached is the walk-through from [DATE] as a PDF; the live version is at [SITE LINK].
+
+In one paragraph: every AI agent gets one record, its Agent Behaviour Policy: what it can reach, what it was authorised to do, the gap, and what stands in the way on every row. Never a score [F2]. The business is the authority, the policy is the instrument, the agent is the licensee [F6]. Everything in the PDF comes from records we keep on our own agents, or from public template policies anyone can check [N2, N3, N7]; the demo uses fictional data.
+
+The sixteen example policies are free: https://riskmandate.ai/agent-behaviour-policy.html
+
+Dinis
+
+## M8. A short post (LinkedIn or similar; new; only if Dinis posts)
+
+What can the AI agent you connected last month actually do, and who said it could?
+
+On 2 November one of our own agents pushed to main. Four days later "never push to main" was no longer a sentence in a policy: it was a barrier in all 72 of them [N3]. That is RiskMandate in practice, and on [DATE] I am walking through it, record by record: [SITE LINK]
+
 ## Fact check of these drafts (against facts.md)
 
-- Used: F2, F4, N1, N2 (109 agents, 94 with a policy, said as "more than a hundred" or the exact count, never "hundreds"), N7, N8, partners.html.
-- Kept out, per "things a draft must not say": any customer, revenue, insurer partnership or policy written; that RiskMandate enforces or blocks; that the Insurability Index is live.
-- Founders (P1) are public on about.html; the drafts are signed by Dinis only. riskmandate-indy unnamed (P3).
+- Used: F2, F4, F6, F7, G1 (in the table only), N1, N2, N3, N5, N7, N8, partners.html.
+- N3 is worded as the register has it: the push on 2 November (23:06 UTC); the barrier in all 72 policies by 6 November. "One of our own agents" stands for "the conductor" (an agent).
+- Kept out, per "things a draft must not say": any customer, revenue, insurer partnership or policy written; that RiskMandate enforces or blocks (the hook in N5 is what blocks); that the Insurability Index is live.
+- Signed by Dinis only. riskmandate-indy unnamed (P3).
+- Not claimed: that the PDF export or the visual LtO and ABP pages exist yet; they are [PDF LINK] and [SITE LINK] until the dev and designer ship them.
 
-## Not drafted yet, waiting on Dinis's answers (audiences.md, questions 1 to 6)
+## Not drafted yet (waiting on Dinis's answers, audiences.md)
 
 A5 (UK programmes: each has its own form, so no cold message), A6 (press pitch, once there is a date and a recording), A9 (Web Summit contacts, only with consent).
