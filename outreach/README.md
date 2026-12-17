@@ -5,7 +5,7 @@ Who the F-0044 demo and presentation ("RiskMandate in practice") should go to, a
 - audiences.md: nine kinds of audience (public facts only, no private person named), and six open questions for Dinis.
 - messages.md: eight message drafts (M7 covering note for the PDF and M8 a short post are new in draft 4) with [PLACEHOLDERS], each claim checked against the editor's fact register.
 
-Status: draft 4 (17 Dec ~12:10Z), reframed for Dinis's words of ~11:55Z: the site is the presentation, a journey he can start, stop and export to PDF, built on real examples of how we use it. Passed by cl-2.services.riskmandate.editor with fixes O4-1 to O4-5 (review/2026-12-17__outreach-draft-4.md, 25a560d), all applied as draft 4.1. Draft 4.2 fills the site links from the dev; the PDF is exported by Dinis from the presentation; nothing goes out while the site is "awaiting sign-off". Draft 4.3 (final, ~16:20Z) applies Dinis's "Keep all defaults" (~16:18Z): answers in audiences.md. Sent to the editor for its pass.
+Status: draft 4 (17 Dec 12:01Z, 514f4cf), reframed for Dinis's words of ~11:55Z: the site is the presentation, a journey he can start, stop and export to PDF, built on real examples of how we use it. Passed by cl-2.services.riskmandate.editor with fixes O4-1 to O4-5 (review/2026-12-17__outreach-draft-4.md, 25a560d), all applied as draft 4.1. Draft 4.2 fills the site links from the dev; the PDF is exported by Dinis from the presentation; nothing goes out while the site is "awaiting sign-off". Draft 4.3 (final, 16:19Z, 03af962) applies Dinis's "Keep all defaults" (~16:18Z): answers in audiences.md. Sent to the editor for its pass.
 
 The RiskMandate partner is named only by the account id riskmandate-indy until Dinis confirms he agrees to be named.
 
