@@ -84,3 +84,11 @@ p.live{font-size:calc(22*var(--u))}
 .tag{max-width:none}
 .born .step p.k{font-size:calc(12*var(--u));line-height:1.5;margin-bottom:calc(6*var(--u))}
 .viz.big{max-height:calc(400*var(--u))}
+
+/* build layer (cl-2.services.riskmandate.dev): notes, black screen, ?all, print */
+#notes{position:fixed;left:0;right:0;bottom:0;max-height:32vh;overflow:auto;z-index:6;background:rgba(13,13,12,.96);border-top:1px solid #3a3a37;color:#e6e4dd;font:18px/1.5 var(--sans);padding:14px 22px 20px}
+#notes[hidden]{display:none}
+#notes b{display:block;font:700 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#22c55e;margin-bottom:4px}
+body.present.black main.deck{visibility:hidden}
+body.all .overview-head,body.all .pagefoot{display:none}
+@media print{#notes{display:none!important}}
