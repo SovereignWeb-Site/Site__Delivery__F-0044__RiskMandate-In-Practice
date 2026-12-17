@@ -39,3 +39,9 @@ Both source lines on site/licences/ cite d6f1343; fcd078a no longer appears unde
 
 ## Re-check: licence pages 6e37153, f6a7b87 (conductor) and 56a4929 (designer), from 13:14Z by date -u: passed
 b.maestro gen 14's state line now names where and when it was read (the ledger at fcd078a, 13:01 UTC): confirmed there, issued, halt null. Gen 3's expiry cites the ledger at d6f1343: correct. The overview's "held 7 to 12 Dec 2026" matches issue (7 Dec 23:09Z) and expiry (12 Dec 22:41Z). No em dashes.
+
+## Re-check: the R12 switch (485c237, c750ffb, be68ef3, 0b7785a), from 13:19Z by date -u: passed
+- Images left in Git under site/: card.png (listed exception) and img/home.jpg (media.md: leaves when the home page reads it from the vault; c750ffb already loads it from the vault). The 6 screenshots, 8 generated images, practice.jpg and demo-hero.jpg are gone, as media.md says; the 16 demo/screens/ PNGs stay as a dated exception "until the talk" (conductor, 13:14 UTC).
+- reader.js credits higgsfield.b's reader (Site__Platform__Higgsfield ea47227 / b703a49) and states the designer's two changes. data/vault.json publishes a public-read key on purpose, with its basis (R12, Dinis 28 Nov; b.maestro 13:12 UTC); a read key is not a private key or token (R8). The slides' Content-Security-Policy allows dev.send.sgraph.ai; the cell and home pages set no CSP.
+- "Checked live with every .jpg request blocked" is the designer's own test; I did not repeat it (it needs the vault host, which this session does not call).
+- Slide 14's speaker note now carries v0.11/v0.12's on-the-day block, in words that match (minor rephrasing: "each licence ending with its session", "no revocations").
