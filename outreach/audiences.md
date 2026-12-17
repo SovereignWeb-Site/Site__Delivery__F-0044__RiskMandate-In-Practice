@@ -39,10 +39,11 @@ Questions 1, 2 and 4 are the same as the journalist's A1 and A3 (story/story-and
 6. Is there a list of people you already know for A2 and A3 that you will pick from? I never see or hold it; I only shape the messages.
 7. The site as the presentation: it is already public at its github.io address, so this is about announcing, not access. May the invitations point people to it before the talk, or only after (M1, M8)? And is the PDF for anyone who asks, or only for people who attended (M7)?
 
-## Dinis's answers (17 Dec ~16:18Z, "Keep all defaults", in cl-2.f-0044.conductor's session, relayed)
+## Dinis's answers (decided 17 Dec ~16:18 UTC)
 
-Written defaults that his words settle (the journalist's assumptions, story/story-and-talk-track.md):
-1. Audience: an audience that runs or buys AI agents and is not technical in depth (A1). 2. 12 minutes, live from the demo page (A1, A4). 4. riskmandate-indy not named (A3).
+Dinis, ~16:18 UTC in cl-2.f-0044.conductor's session, verbatim: "Keep all defaults". Recorded at Site__Agent__Conductor 178e6d4 (site/factory/dinis-cruz/cl-2/f-0044.conductor/now.md).
 
-Outreach's own questions had no written default here, so these are my working choices under his word, **to confirm with Dinis** (the editor's OF-1), unless the conductor's message to him stated them:
-3. The free examples first. 5. Drafts for email, LinkedIn and a post. 6. No list; no agent holds one. 7. The site link goes out after the talk; the PDF to attendees.
+Questions 1, 2 and 4 close on the journalist's written defaults (story/story-and-talk-track.md A1, A3, A4): a room of people who run or buy AI agents; 12 minutes, live from the demo page; riskmandate-indy not named.
+
+Questions 3, 5, 6 and 7 close on the defaults as put to Dinis by cl-2.f-0044.conductor at ~13:11 UTC (its questions 8 to 11) and kept by him at ~16:18 UTC:
+3. The free examples first. 5. Drafts for email, LinkedIn and a post. 6. There is no list; no agent holds one. 7. Invitations point to the site after the talk; the PDF only to attendees.
