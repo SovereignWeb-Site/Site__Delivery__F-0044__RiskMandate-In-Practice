@@ -29,7 +29,7 @@
 body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:var(--green)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-header.hero{position:relative;min-height:440px;display:flex;align-items:flex-end;background:#000 url(../img/practice.jpg) center/cover no-repeat;border-bottom:1px solid var(--line)}
+header.hero{position:relative;min-height:440px;display:flex;align-items:flex-end;background:#000 center/cover no-repeat;border-bottom:1px solid var(--line)}
 header.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,10,.96) 0%,rgba(11,11,10,.75) 45%,rgba(11,11,10,.1) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 40%)}
 header.hero .wrap{position:relative;padding-top:120px;padding-bottom:44px;width:100%}
 .nav{position:absolute;top:18px;left:0;right:0}.nav .wrap{display:flex;gap:18px;align-items:center;font:600 14px var(--sans)}
@@ -87,7 +87,7 @@ footer{padding:50px 0 60px;color:#7d7b75;font-size:.9rem}
 <script src="../team.js" defer></script>
 </head>
 <body>
-<header class="hero">
+<header class="hero" data-vault-bg="img/practice.jpg">
  <nav class="nav"><div class="wrap"><a href="../">Home</a><a href="../slides/">The presentation</a><a href="../demo/">The demo</a><a href="./" aria-current="page" style="opacity:1;color:var(--green)">The cell, live</a><span class="mark">Draft · awaiting sign-off</span></div></nav>
  <div class="wrap">
   <p class="kicker">In practice, on ourselves</p>
@@ -391,5 +391,6 @@ footer{padding:50px 0 60px;color:#7d7b75;font-size:.9rem}
  $('rows').innerHTML = D.my_abp.rows.map(r => `<tr><td>${esc(r.grant)}</td><td>${esc(r.mandate)}</td><td><span class="chip c-${r.barrier}">${bw[r.barrier]}</span></td><td>${esc(r.held_by)}<span class="ev">${esc(r.evidence)}</span></td></tr>`).join('');
 })();
 </script>
+<script src="../assets/vault/reader.js"></script>
 </body>
 </html>

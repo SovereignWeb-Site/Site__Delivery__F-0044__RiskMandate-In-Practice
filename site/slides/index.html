@@ -6,7 +6,7 @@
 <title>RiskMandate in practice: the slides</title>
 <meta name="description" content="The RiskMandate in practice journey: why agents need a mandate, the Agent Behaviour Policy, how we run it on our own agents, the demo, and the Licence to Operate.">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src 'self' https://sovereignweb-site.github.io https://maestro.agent.sovereignweb.site; object-src 'none'; base-uri 'none'; connect-src 'self' https://maestro.agent.sovereignweb.site https://licences-to-operate.sovereignweb.site">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://sovereignweb-site.github.io https://maestro.agent.sovereignweb.site; object-src 'none'; base-uri 'none'; connect-src 'self' https://maestro.agent.sovereignweb.site https://licences-to-operate.sovereignweb.site https://dev.send.sgraph.ai">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sovereign Web: Factory deliveries">
 <meta property="og:locale" content="en_GB">
@@ -32,6 +32,7 @@
 <script src="cell.js" defer></script>
 <script src="journey.js" defer></script>
 <script src="nav.js" defer></script>
+<script src="../assets/vault/reader.js" defer></script>
 </head>
 <body>
 <div class="bar-top" id="chrome" hidden>
@@ -46,7 +47,7 @@
 <main class="deck" aria-label="Slides">
 
 <section class="s dark" data-ch="The questions" aria-label="Slide 1" data-notes="&quot;Last month somebody in your organisation connected an AI agent to something that matters. Who said it could? And what can it actually do?&quot;">
-<img class="chbg bg-cover" src="img/gen/cover.jpg" alt="">
+<img class="chbg bg-cover" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-vault-src="slides/img/gen/cover.jpg" alt="">
 <img class="mark spin" src="riskmandate-mark.svg" alt="RiskMandate">
 <p class="tag">RiskMandate in practice</p>
 <h1>What can this agent actually do, <em class="g">and who said it could?</em></h1>
@@ -66,14 +67,14 @@
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>2</span></div></section>
 
 <section class="s dark" data-ch="The questions" aria-label="Slide 3" data-notes="&quot;Somebody clicked &#x27;allow&#x27;. Nobody wrote down what that meant.&quot;">
-<img class="chbg bg-questions" src="img/gen/questions.jpg" alt="">
+<img class="chbg bg-questions" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-vault-src="slides/img/gen/questions.jpg" alt="">
 <h2>AI agents are becoming economic actors. <em class="g">The liability stack is not ready.</em></h2>
 <p class="lead b" data-b="1">The people who can say “yes” are not bookable, and their judgement is not portable.</p>
 <p class="src">The deck, slides 02 and 04 (riskmandate.ai/assets/deck/riskmandate-investor-deck-v3.pdf, Risk-Mandate/riskmandate.ai 0ca5891).</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>3</span></div></section>
 
 <section class="s dark" data-ch="The idea" aria-label="Slide 4" data-notes="&quot;The answer is one document, and the document is the product. What it can reach, what you authorised, the gap, and what stands in the way of each row. Never a score.&quot;">
-<img class="chbg bg-idea" src="img/gen/idea.jpg" alt="">
+<img class="chbg bg-idea" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-vault-src="slides/img/gen/idea.jpg" alt="">
 <p class="tag">One agent, one deployment, one document</p>
 <h2 class="mid">The Agent Behaviour Policy. <em class="g">Never a score.</em></h2>
 <div class="doc"><div class="dtop">ABP · one agent · one deployment</div>
@@ -118,7 +119,7 @@
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>7</span></div></section>
 
 <section class="s dark" data-ch="In practice, here" aria-label="Slide 8" data-notes="&quot;The agents that make riskmandate.ai each hold a behaviour policy. During Web Summit week we counted our own: 109 agents, 94 with a written policy.&quot;">
-<img class="chbg bg-practice" src="img/gen/practice.jpg" alt="">
+<img class="chbg bg-practice" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-vault-src="slides/img/gen/practice.jpg" alt="">
 <p class="tag">Web Summit week, 10 November 2026</p>
 <h2 class="mid">We did it to ourselves first: <em class="g">109 agents, 94 with a written policy.</em></h2>
 <svg class="viz dots b" data-b="1" viewBox="0 0 840 260" role="img" aria-labelledby="d8"><title id="d8">109 dots, 94 of them filled.</title><circle cx="20" cy="20" r="15" class="df"/><circle cx="64" cy="20" r="15" class="df"/><circle cx="108" cy="20" r="15" class="df"/><circle cx="152" cy="20" r="15" class="df"/><circle cx="196" cy="20" r="15" class="df"/><circle cx="240" cy="20" r="15" class="df"/><circle cx="284" cy="20" r="15" class="df"/><circle cx="328" cy="20" r="15" class="df"/><circle cx="372" cy="20" r="15" class="df"/><circle cx="416" cy="20" r="15" class="df"/><circle cx="460" cy="20" r="15" class="df"/><circle cx="504" cy="20" r="15" class="df"/><circle cx="548" cy="20" r="15" class="df"/><circle cx="592" cy="20" r="15" class="df"/><circle cx="636" cy="20" r="15" class="df"/><circle cx="680" cy="20" r="15" class="df"/><circle cx="724" cy="20" r="15" class="df"/><circle cx="768" cy="20" r="15" class="df"/><circle cx="812" cy="20" r="15" class="df"/><circle cx="20" cy="64" r="15" class="df"/><circle cx="64" cy="64" r="15" class="df"/><circle cx="108" cy="64" r="15" class="df"/><circle cx="152" cy="64" r="15" class="df"/><circle cx="196" cy="64" r="15" class="df"/><circle cx="240" cy="64" r="15" class="df"/><circle cx="284" cy="64" r="15" class="df"/><circle cx="328" cy="64" r="15" class="df"/><circle cx="372" cy="64" r="15" class="df"/><circle cx="416" cy="64" r="15" class="df"/><circle cx="460" cy="64" r="15" class="df"/><circle cx="504" cy="64" r="15" class="df"/><circle cx="548" cy="64" r="15" class="df"/><circle cx="592" cy="64" r="15" class="df"/><circle cx="636" cy="64" r="15" class="df"/><circle cx="680" cy="64" r="15" class="df"/><circle cx="724" cy="64" r="15" class="df"/><circle cx="768" cy="64" r="15" class="df"/><circle cx="812" cy="64" r="15" class="df"/><circle cx="20" cy="108" r="15" class="df"/><circle cx="64" cy="108" r="15" class="df"/><circle cx="108" cy="108" r="15" class="df"/><circle cx="152" cy="108" r="15" class="df"/><circle cx="196" cy="108" r="15" class="df"/><circle cx="240" cy="108" r="15" class="df"/><circle cx="284" cy="108" r="15" class="df"/><circle cx="328" cy="108" r="15" class="df"/><circle cx="372" cy="108" r="15" class="df"/><circle cx="416" cy="108" r="15" class="df"/><circle cx="460" cy="108" r="15" class="df"/><circle cx="504" cy="108" r="15" class="df"/><circle cx="548" cy="108" r="15" class="df"/><circle cx="592" cy="108" r="15" class="df"/><circle cx="636" cy="108" r="15" class="df"/><circle cx="680" cy="108" r="15" class="df"/><circle cx="724" cy="108" r="15" class="df"/><circle cx="768" cy="108" r="15" class="df"/><circle cx="812" cy="108" r="15" class="df"/><circle cx="20" cy="152" r="15" class="df"/><circle cx="64" cy="152" r="15" class="df"/><circle cx="108" cy="152" r="15" class="df"/><circle cx="152" cy="152" r="15" class="df"/><circle cx="196" cy="152" r="15" class="df"/><circle cx="240" cy="152" r="15" class="df"/><circle cx="284" cy="152" r="15" class="df"/><circle cx="328" cy="152" r="15" class="df"/><circle cx="372" cy="152" r="15" class="df"/><circle cx="416" cy="152" r="15" class="df"/><circle cx="460" cy="152" r="15" class="df"/><circle cx="504" cy="152" r="15" class="df"/><circle cx="548" cy="152" r="15" class="df"/><circle cx="592" cy="152" r="15" class="df"/><circle cx="636" cy="152" r="15" class="df"/><circle cx="680" cy="152" r="15" class="df"/><circle cx="724" cy="152" r="15" class="df"/><circle cx="768" cy="152" r="15" class="df"/><circle cx="812" cy="152" r="15" class="df"/><circle cx="20" cy="196" r="15" class="df"/><circle cx="64" cy="196" r="15" class="df"/><circle cx="108" cy="196" r="15" class="df"/><circle cx="152" cy="196" r="15" class="df"/><circle cx="196" cy="196" r="15" class="df"/><circle cx="240" cy="196" r="15" class="df"/><circle cx="284" cy="196" r="15" class="df"/><circle cx="328" cy="196" r="15" class="df"/><circle cx="372" cy="196" r="15" class="df"/><circle cx="416" cy="196" r="15" class="df"/><circle cx="460" cy="196" r="15" class="df"/><circle cx="504" cy="196" r="15" class="df"/><circle cx="548" cy="196" r="15" class="df"/><circle cx="592" cy="196" r="15" class="df"/><circle cx="636" cy="196" r="15" class="df"/><circle cx="680" cy="196" r="15" class="df"/><circle cx="724" cy="196" r="15" class="df"/><circle cx="768" cy="196" r="15" class="df"/><circle cx="812" cy="196" r="15" class="de"/><circle cx="20" cy="240" r="15" class="de"/><circle cx="64" cy="240" r="15" class="de"/><circle cx="108" cy="240" r="15" class="de"/><circle cx="152" cy="240" r="15" class="de"/><circle cx="196" cy="240" r="15" class="de"/><circle cx="240" cy="240" r="15" class="de"/><circle cx="284" cy="240" r="15" class="de"/><circle cx="328" cy="240" r="15" class="de"/><circle cx="372" cy="240" r="15" class="de"/><circle cx="416" cy="240" r="15" class="de"/><circle cx="460" cy="240" r="15" class="de"/><circle cx="504" cy="240" r="15" class="de"/><circle cx="548" cy="240" r="15" class="de"/><circle cx="592" cy="240" r="15" class="de"/></svg>
@@ -210,7 +211,7 @@
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>14</span></div></section>
 
 <section class="s dark" data-ch="The demo" aria-label="Slide 15" data-notes="&quot;Now the same thing for a company that is not us.&quot; Then the script.">
-<img class="chbg bg-demo" src="img/gen/demo.jpg" alt="">
+<img class="chbg bg-demo" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-vault-src="slides/img/gen/demo.jpg" alt="">
 <p class="tag">The demo, live · a fictional organisation</p>
 <div class="frame full"><div class="bar"><i></i><i></i><i></i><a class="open" href="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/">open the demo in its own tab</a></div><iframe title="The RiskMandate in practice demo" loading="lazy" src="https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/"></iframe><div class="pfall"><p class="k">The live demo</p><p class="big">Example Tea Co. (fictional): Shape, Grant, Mandate, Gap, Barriers, Licence, Check it yourself.</p><p>Run live from the page: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/</p></div></div>
 <p class="src">The demo page (site/demo/ in this repository) and demo/script.md. Fallback screens in demo/screens/.</p>
@@ -235,12 +236,12 @@
 <tr class="b" data-b="3"><td><b>3</b></td><td><b>Your agents, mapped and controlled.</b> A policy each, and the controls that hold them.</td><td class="p">£5,000</td></tr>
 <tr class="b" data-b="4"><td><b>4</b></td><td><b>A customer engagement.</b> The whole estate, from one agent to hundreds.</td><td class="p">£20,000</td></tr>
 </tbody></table>
-<img class="shotside b" data-b="1" src="img/rm-pricing.jpg" alt="riskmandate.ai's pricing page, read 17 Dec 2026">
+<img class="shotside b" data-b="1" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-vault-src="slides/img/rm-pricing.jpg" alt="riskmandate.ai's pricing page, read 17 Dec 2026">
 <p class="src">riskmandate.ai/pricing.html, read at 0ca5891. Screenshot: riskmandate.ai, read 17 Dec 2026.</p>
 <div class="foot"><span>riskmandate.ai · RiskMandate in practice</span><span>17</span></div></section>
 
 <section class="s dark" data-ch="Where it goes" aria-label="Slide 18" data-notes="&quot;From &#x27;trust me&#x27; to a verifiable chain of authority: what the agent can do, what it may do, what stops it, and who signed.&quot; &quot;As our film puts it: &#x27;Cause trust is not a feeling, it&#x27;s evidence you can show.&quot; &quot;Ask the three questions of your own agents tomorrow morning.&quot; ---">
-<img class="chbg bg-where" src="img/gen/where.jpg" alt="">
+<img class="chbg bg-where" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-vault-src="slides/img/gen/where.jpg" alt="">
 <article class="cx ghost" aria-label="Licence to Operate certificate: maestro.b@account-b.dinis, generation 14">
 <svg class="cx-seal" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke-width="3"/><circle cx="50" cy="50" r="38" fill="none" stroke-width="1.5" stroke-dasharray="3 3"/><text x="50" y="44" text-anchor="middle">ACCOUNT B</text><text x="50" y="60" text-anchor="middle" class="big">LICENSED</text><text x="50" y="74" text-anchor="middle" class="sm">8 XII 2026</text></svg>
 

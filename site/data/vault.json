@@ -1,0 +1,17 @@
+{
+ "about": "The public read key of this site's media vault, published under ABP R12 (Dinis Cruz, 28 Nov 2026: images and videos are hosted on a vault whose read key the site publishes; never in Git). It reads every file in the vault and cannot write. The vault holds public material only; the write key stays sealed (Site__Agent__Conductor, site/factory/dinis-cruz/cl-2/services.riskmandate.designer/sealed/).",
+ "vaults": {
+  "media": {
+   "server": "https://dev.send.sgraph.ai",
+   "vault_id": "nrbm73f2",
+   "read_key": "sgit_public_read_d8ee65f4e88d04ff06d48efeeb2911a4b9904d4fb77766aa965841d3889f818c:nrbm73f2",
+   "about": "F-0044 site media: slides/img/, slides/img/gen/, img/, demo/screens/."
+  }
+ },
+ "server": "https://dev.send.sgraph.ai",
+ "vault_id": "nrbm73f2",
+ "read_key": "sgit_public_read_d8ee65f4e88d04ff06d48efeeb2911a4b9904d4fb77766aa965841d3889f818c:nrbm73f2",
+ "clone": "sgit --base-url https://dev.send.sgraph.ai clone <read_key> <folder>",
+ "reader": "assets/vault/reader.js (higgsfield.b's, credited)",
+ "kept_by": "cl-2.f-0044.designer@dinis"
+}
