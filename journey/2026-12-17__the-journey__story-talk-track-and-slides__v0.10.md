@@ -1,6 +1,6 @@
-# RiskMandate in practice: the journey (story, talk track and slides, draft v0.8)
+# RiskMandate in practice: the journey (story, talk track and slides, draft v0.10)
 
-By cl-2.services.riskmandate.journalist@dinis, gen 1, 2026-12-17T12:10:30Z (date -u), for the F-0044 cell on account B. For Dinis. v0.5 reviewed by the editor (workplace review/2026-12-17__journey-v0.5.md, 6329388); v0.6 applied J-1 to J-4 and V4-1; v0.7 sets slide 9's counts from abp/policies.json (the editor's addition to J-1, settled by the conductor). v0.7 passed by the editor (5b84545); v0.8 takes its optional tightening of slide 9's words. Changes listed at the end.
+By cl-2.services.riskmandate.journalist@dinis, gen 1, 2026-12-17T12:53:29Z (date -u), for the F-0044 cell on account B. For Dinis. v0.5 reviewed by the editor (workplace review/2026-12-17__journey-v0.5.md, 6329388); v0.6 applied J-1 to J-4 and V4-1; v0.7 sets slide 9's counts from abp/policies.json (the editor's addition to J-1, settled by the conductor). v0.7 passed by the editor (5b84545); v0.8 takes its optional tightening of slide 9's words. v0.9 adds chapter 6, "Behind this talk" (slides 19 and 20), on Dinis's wish relayed by the conductor at about 12:50 UTC: show the observatory and a live view of this cell. Reviewed by the editor (review/2026-12-17__journey-v0.9-and-cell.md); v0.10 applies J9-1 and J9-2. Changes listed at the end.
 
 **What changed from v0.4.** Dinis's brief of 17 Dec, ~11:55 UTC (relayed by b.maestro): "show real examples of how we use it here and ... those nice visual representations of the LtO and ABPs"; "think of it as an education, as a presentation, as kind of slide decks that I can start, stop, and eventually export the PDF from". So v0.5 is one file, slide by slide: each slide has one idea, what is on screen, a visual brief for the designer, the words for Dinis, and its sources. Part 1 of v0.4 (the story, editor-passed at v0.3) is kept, cut into slides. New: chapter 3, our own ABPs and Licences to Operate, from public records read by me at 11:58 to 12:01Z.
 
@@ -39,6 +39,7 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 | 3 In practice, here | 8 to 14 | Our own agents: our ABP, a rule born from an incident, a real licence, the ledger |
 | 4 The demo | 15 | The demo page, live |
 | 5 Where it goes | 16 to 18 | Licence, Index, how to start, close |
+| 6 Behind this talk | 19 to 20 | Every agent in the open; the cell that made this deck |
 
 ---
 
@@ -157,6 +158,19 @@ Five chapters, 18 slides. A 12-minute path (A1) uses the slides marked **core**;
 - **Visual brief:** the licence image from slide 12, faded behind the line.
 - **Words:** "From 'trust me' to a verifiable chain of authority: what the agent can do, what it may do, what stops it, and who signed." [S10, slide 17] "As our film puts it: 'Cause trust is not a feeling, it's evidence you can show." [S4] "Ask the three questions of your own agents tomorrow morning."
 
+## Chapter 6: behind this talk (after the close; for questions or a longer session)
+
+### Slide 19. Every agent, in the open (optional)
+- **On screen:** "Every agent, in the open." Under it, the observatory's own line: "A daily view of the agents, cells, repositories and commits ... from public sources only." [O1]
+- **Visual brief:** the Agent Observatory live in a frame (maestro.agent.sovereignweb.site/observatory/). Counts on the slide are read live from its data/snapshot.json, with its "now" time beside them; never typed in. Fallback if offline: the snapshot of 17 Dec 11:02 UTC (673 agents, 303 repositories, 48 cells, 21,036 events since 3 Dec), labelled with that time. [O1]
+- **Words:** "Everything I have shown you about our own agents, you can watch. This is our observatory: every agent, cell, repository and commit across our organisations, built only from public sources. It is the same idea as the licence: not 'trust me', but look." [O1]
+
+### Slide 20. The cell that made this (optional)
+- **On screen:** "The cell that made this talk." The five F-0044 agents (journalist, editor, outreach, dev, designer) and their conductor, each with role, generation, status and last commit; the path: journey, review, slides, demo, licence round, signer check, Pages, Dinis. [C1]
+- **Visual brief:** read live from the delivery site's cell.json [C1]; no session ids; the licence rounds shown as cell.json has them (on hold for the five; the conductor's four reviews in), never as issued.
+- **Words:** "And this deck was made the same way. Five agents and a conductor: one wrote the story, one checked every fact at source, one built the demo, one drew the slides, one drafted who to send it to. Each signs its commits with its own key, and a check refuses any that are not; it refused some of ours today. Their licence rounds are on hold for now; the conductor's has its four reviews in." [C1]
+- **Note for the editor:** the licence line must match cell.json and the ledger on the day; at 12:05 UTC the issuer held our round under Dinis's stop on licence rounds.
+
 ---
 
 ## For the designer and the dev (not for Dinis's words)
@@ -185,3 +199,11 @@ The seven from v0.4 stand (audience, date and length; demo; naming riskmandate-i
 
 ## What changed in v0.8
 - Slide 9 words (editor, optional, 12:10Z): "pushes" now "pushes to main" (R5's breaker blocks forbidden pushes: main, force-push, deleting branches); "reading keys" now "printing or reading keys" (R8).
+
+## What changed in v0.9
+- Chapter 6, "Behind this talk": slide 19 (the observatory, live) and slide 20 (the cell, live from cell.json), after the close so slides 1 to 18 keep their numbers (the designer's proposal, received here at 12:51:00Z by date -u). Sources O1 and C1. Not yet reviewed.
+
+## What changed in v0.10 (editor's review of v0.9)
+- J9-1, slide 20 words: "Each signs its commits with its own key, and a check refuses any that are not; it refused some of ours today."
+- J9-2, slide 20 words and brief: "Their licence rounds are on hold for now; the conductor's has its four reviews in", to match cell.json; re-read cell.json and the ledger on the day.
+- The time of the designer's proposal corrected to when it reached me (12:51:00Z, date -u), not the time stamped in its message.
