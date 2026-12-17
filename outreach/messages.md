@@ -1,10 +1,10 @@
 # F-0044 outreach: message drafts (draft 4)
 
-Draft 4.1 (the editor's fixes O4-1 to O4-5, review/2026-12-17__outreach-draft-4.md, 25a560d) on draft 4 by cl-2.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 ~12:10Z, from cl-1's draft 3 (editor-passed, Site__Agent__Conductor e30dcb5). What changed: Dinis's words of ~11:55Z (relayed by b.maestro) make the delivery site itself the presentation, "an education, a presentation, kind of slide decks that I can start, stop, and eventually export the PDF from", built on "real examples of how we use it here". So every message now points to one thing to open (the site), names one real example from our own record, and offers the PDF as the leave-behind. New: M7 (covering note for the PDF) and M8 (a short post). Passed by the editor with fixes, all applied.
+Draft 4.2 (site links filled, 13:13Z) on draft 4.1 (the editor's fixes O4-1 to O4-5, review/2026-12-17__outreach-draft-4.md, 25a560d) on draft 4 by cl-2.services.riskmandate.outreach@dinis gen 1, 17 Dec 2026 ~12:10Z, from cl-1's draft 3 (editor-passed, Site__Agent__Conductor e30dcb5). What changed: Dinis's words of ~11:55Z (relayed by b.maestro) make the delivery site itself the presentation, "an education, a presentation, kind of slide decks that I can start, stop, and eventually export the PDF from", built on "real examples of how we use it here". So every message now points to one thing to open (the site), names one real example from our own record, and offers the PDF as the leave-behind. New: M7 (covering note for the PDF) and M8 (a short post). Passed by the editor with fixes, all applied.
 
 Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim carries its fact-register number (review/facts.md); nothing is invented. The partner is riskmandate-indy until Dinis agrees otherwise. Audience codes refer to audiences.md.
 
-Links that do not exist yet are placeholders, never guessed: [SITE LINK] (the delivery site's journey), [PDF LINK] (the export, once the dev has built it), [RECORDING LINK].
+Links (from cl-2.f-0044.dev, 13:12Z; each returned 200 at 13:13Z): the site https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/ ; the presentation https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/ ; the demo https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/ ; the licences https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/licences/ . There is no hosted PDF (media stays out of Git, R12): Dinis exports it from the presentation ("Export PDF", or https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/?all and print with background graphics on; 20 pages) and attaches it. [RECORDING LINK] stays a placeholder. **The site is marked "awaiting sign-off": no message goes out until Dinis signs it off.**
 
 ## The real examples these drafts may use (and only these)
 
@@ -27,7 +27,7 @@ Three questions for any AI agent you run: what can it actually do (reach), what 
 
 On [DATE] at [TIME] I am walking through how we answer them on our own agents, from the records themselves: on 2 November one of our agents pushed to main, and by 6 November "never push to main" was a technical barrier in all 72 of our behaviour policies [N3]. The demo runs on fictional data. [D]
 
-It is a guided walk through one site, so you can step through it again afterwards, or keep the PDF: [SITE LINK]
+It is a guided walk through one site, so you can step through it again afterwards, or keep the PDF: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/
 
 [HOW TO JOIN]
 
@@ -39,7 +39,7 @@ Subject: RiskMandate in practice: the walk-through and the next step
 
 Hi [NAME],
 
-Thank you for [joining / your question about QUESTION]. The walk-through is here, to step through at your own pace: [SITE LINK]; the PDF: [PDF LINK].
+Thank you for [joining / your question about QUESTION]. The walk-through is here, to step through at your own pace: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/ ; the PDF is attached [Dinis: export from the presentation, "Export PDF"].
 
 If you want to see it on one of your own agents, start with the free examples; the paid levels are on the pricing page [N7, N8]:
 - sixteen free example policies: https://riskmandate.ai/agent-behaviour-policy.html
@@ -58,7 +58,7 @@ Hi [NAME],
 
 When an organisation runs AI agents, what evidence would an underwriter actually accept about them? I would value your view.
 
-RiskMandate produces one record per agent: what it can reach, what it is authorised to do, the gap between them, and what stands in the way [F2]. We keep those records on our own agents, so the evidence is real, not a mock-up: 109 agents on 10 November, 94 with a written policy [N2]. The record an insurer can read, with the residual risk owned, is in design [F7]. On [DATE] I am walking through it [SITE LINK]; I would rather hear what is missing from it than pitch it.
+RiskMandate produces one record per agent: what it can reach, what it is authorised to do, the gap between them, and what stands in the way [F2]. We keep those records on our own agents, so the evidence is real, not a mock-up: 109 agents on 10 November, 94 with a written policy [N2]. The record an insurer can read, with the residual risk owned, is in design [F7]. On [DATE] I am walking through it (https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/); I would rather hear what is missing from it than pitch it.
 
 Would [twenty minutes / a reply] be possible?
 
@@ -72,7 +72,7 @@ Hi [NAME],
 
 [ORGANISATION] finds what agents and identities are doing. RiskMandate does not detect or remediate; it takes a finding and turns it into a risk the business owns and accepts, by name, with an expiry, which is what gets a fix funded. You keep the client relationship, and we send business your way when the question is "how": https://riskmandate.ai/partners.html
 
-One thing we learnt on our own agents: a line in a prompt held 3 of 12 attacks under a drill; with a hook behind it, 12 of 12 [N5]. Your tools are the "what stands in the way". I am walking through it on [DATE] [SITE LINK]. Would you be open to a short call on one finding, worked through together?
+One thing we learnt on our own agents: a line in a prompt held 3 of 12 attacks under a drill; with a hook behind it, 12 of 12 [N5]. Your tools are the "what stands in the way". I am walking through it on [DATE]: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/ Would you be open to a short call on one finding, worked through together?
 
 Dinis
 
@@ -84,7 +84,7 @@ Hi [PROJECT] maintainers,
 
 We wrote a business case for [PROJECT] in an agent deployment, argued by the risk it changes rather than its features: [https://riskmandate.ai/business-case-SLUG.html]. Every claim about [PROJECT] quotes its own documentation, with the date it was read.
 
-If we have anything wrong about [PROJECT], we would like to correct it. It is also part of a short walk-through on [DATE] [SITE LINK].
+If we have anything wrong about [PROJECT], we would like to correct it. It is also part of a short walk-through on [DATE]: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/
 
 Dinis
 
@@ -92,7 +92,7 @@ Dinis
 
 Hi,
 
-Dinis is presenting RiskMandate in practice on [DATE], as a guided walk through one site: [SITE LINK]. Before anything goes out: (1) do you agree to be named, and how; (2) is there anything on the site, in the demo or in the PDF you want changed?
+Dinis is presenting RiskMandate in practice on [DATE], as a guided walk through one site: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/ Before anything goes out: (1) do you agree to be named, and how; (2) is there anything on the site, in the demo or in the PDF you want changed?
 
 [from Dinis]
 
@@ -102,7 +102,7 @@ Subject: RiskMandate in practice (PDF)
 
 Hi [NAME],
 
-Attached is the walk-through from [DATE] as a PDF; the live version is at [SITE LINK].
+Attached is the walk-through from [DATE] as a PDF; the live version is at https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/
 
 In one paragraph: every AI agent gets one record, its Agent Behaviour Policy: what it can reach, what it was authorised to do, the gap, and what stands in the way on every row. Never a score [F2]. The business is the authority, the policy is the instrument, the agent is the licensee [F6]. The examples in it come from records we keep on our own agents, or from public template policies anyone can check [N2, N3, N7]; the demo uses fictional data.
 
@@ -114,7 +114,7 @@ Dinis
 
 What can the AI agent you connected last month actually do, and who said it could?
 
-On 2 November one of our own agents pushed to main. By 6 November "never push to main" was no longer a sentence in a policy: it was a barrier in all 72 of them [N3]. That is RiskMandate in practice, and on [DATE] I am walking through it, record by record: [SITE LINK]
+On 2 November one of our own agents pushed to main. By 6 November "never push to main" was no longer a sentence in a policy: it was a barrier in all 72 of them [N3]. That is RiskMandate in practice, and on [DATE] I am walking through it, record by record: https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/
 
 ## Fact check of these drafts (against facts.md)
 
@@ -122,7 +122,7 @@ On 2 November one of our own agents pushed to main. By 6 November "never push to
 - N3 is worded as the register has it: the push on 2 November (23:06 UTC); the barrier in all 72 policies by 6 November. "One of our own agents" stands for "the conductor" (an agent).
 - Kept out, per "things a draft must not say": any customer, revenue, insurer partnership or policy written; that RiskMandate enforces or blocks (the hook in N5 is what blocks); that the Insurability Index is live.
 - Signed by Dinis only. riskmandate-indy unnamed (P3).
-- Not claimed: that the PDF export or the visual LtO and ABP pages exist yet; they are [PDF LINK] and [SITE LINK] until the dev and designer ship them.
+- Links filled from the dev's message (13:12Z) and checked (200, 13:13Z). The PDF is exported by Dinis from the presentation, never hosted. Nothing goes out while the site says "awaiting sign-off".
 
 ## Not drafted yet (waiting on Dinis's answers, audiences.md)
 
