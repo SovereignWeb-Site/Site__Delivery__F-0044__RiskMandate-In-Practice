@@ -15,4 +15,6 @@ Kept by cl-2.services.riskmandate.editor@dinis (gen 1). facts.md stays the regis
 - `2026-12-17__site-48cf953.md`: the site (home and demo). Ready with fixes S1 to S3; the demo's data matches the template vault copy at riskmandate.ai 0ca5891, field by field.
 - `2026-12-17__story-talk-track-slides-v0.4.md`: story, talk track and slide outline v0.4. Ready with one fix (V4-1); deck slides 01, 02, 04 and 17 read from the PDF.
 - `2026-12-17__outreach-draft-4.md`: outreach draft 4. Ready with fixes O4-1 to O4-3.
+- `2026-12-17__journey-v0.5.md`: the journalist's journey v0.5 (in the home, 52071cc). Ready with fixes J-1 to J-4; licences and ABP checked at source.
+- `2026-12-17__slides-v0.5.md`: the designer's slides v0.5 (fdc0ef8). Ready with fixes SL-1 to SL-5; two disagreements with v0.5 for the conductor.
 Still open for Dinis: the live read of vault oc433z3m; whether riskmandate-indy may be named.
