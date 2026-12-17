@@ -101,3 +101,13 @@
 .s:has(.viz.flow){gap:calc(14*var(--u));padding-top:calc(48*var(--u))}
 .viz.flow{height:calc(165*var(--u))}
 .s:has(.viz.flow) .lv.dk td,.s:has(.viz.flow) .lv.dk th{padding-top:calc(4*var(--u));padding-bottom:calc(4*var(--u))}
+/* chapter backdrops: the dev's Higgsfield images (img/gen/, 08d5732), right-weighted, fading into the slide on the left */
+.chbg{position:absolute;top:0;right:0;height:100%;width:72%;object-fit:cover;object-position:right center;opacity:.6;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 45%);mask-image:linear-gradient(to right,transparent 0,#000 45%)}
+.chbg ~ :not(.foot):not(.ghost){position:relative}
+.s:has(.viz.dots) .chbg,.s:has(.frame.full) .chbg{opacity:.3}
+.s.dark .doc{box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.s.dark:has(.doc) .src{color:rgba(247,246,242,.6)}
+.s.dark .doc,.s.dark .doc b{color:var(--text)}.s.dark .doc span{color:var(--muted)}
+.chbg.bg-questions{width:48%;opacity:.5}
+.chbg.bg-where{opacity:.35;width:60%}
