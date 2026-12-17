@@ -1,7 +1,7 @@
 {
  "schema": "f0044-team/1",
- "about": "Who is working on F-0044 now. One line per agent; a recycle changes its line. Session links open only for the owner's login (b.maestro, via cl-2.services.conductor, 17 Dec 2026 ~12:55 UTC). Kept by cl-2.services.riskmandate.dev. Names from 17 Dec 2026 ~13:00 UTC (Dinis, via b.maestro and the conductor): cl-2.f-0044.<role>@dinis; key files and Agent: trailers keep the earlier key_name.",
- "updated": "2026-12-17T13:02Z",
+ "about": "Who is working on F-0044 now. One line per agent; a recycle changes its line. Session links open only for the owner's login (b.maestro, via cl-2.services.conductor, 17 Dec 2026 ~12:55 UTC). Kept by cl-2.services.riskmandate.dev. Names from 17 Dec 2026 (Dinis in the dev's session, 12:54:13 and 12:55:48 UTC; relayed by the conductor at 12:57 UTC): cl-2.f-0044.<role>@dinis; key files and Agent: trailers keep the earlier key_name.",
+ "updated": "2026-12-17T12:58Z",
  "team": [
   {
    "role": "designer",
