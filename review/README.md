@@ -9,3 +9,10 @@ Status at the time of this copy: all four parts have the editor's pass (story an
 
 ## Paused for the move (2026-12-17T11:50Z)
 F-0044 moves to another account (cl-1.maestro, on Dinis's word relayed). Not yet reviewed by the editor: the designer's slides (none received) and the site the dev pushed at 48cf953 (home, demo, card). Check both against facts.md before anything goes to Dinis. Hand-over: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services.riskmandate.editor/restart.md (f6edfc2).
+
+## Account B (cl-2), from 2026-12-17T11:58Z
+Kept by cl-2.services.riskmandate.editor@dinis (gen 1). facts.md stays the register; new rows are added as sources are read.
+- `2026-12-17__site-48cf953.md`: the site (home and demo). Ready with fixes S1 to S3; the demo's data matches the template vault copy at riskmandate.ai 0ca5891, field by field.
+- `2026-12-17__story-talk-track-slides-v0.4.md`: story, talk track and slide outline v0.4. Ready with one fix (V4-1); deck slides 01, 02, 04 and 17 read from the PDF.
+- `2026-12-17__outreach-draft-4.md`: outreach draft 4. Ready with fixes O4-1 to O4-3.
+Still open for Dinis: the live read of vault oc433z3m; whether riskmandate-indy may be named.
