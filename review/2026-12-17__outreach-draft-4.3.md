@@ -14,3 +14,6 @@ The standing line "named only as riskmandate-indy until Dinis confirms he agrees
 
 ## Re-check: 6765246 (with bde8a27), from 16:22Z by date -u: passed
 OF-1: audiences.md records Dinis's "Keep all defaults" (~16:18 UTC) citing Site__Agent__Conductor 178e6d4; questions 1, 2 and 4 close on the journalist's written A1, A3, A4; 3, 5, 6 and 7 on the defaults cl-2.f-0044.conductor put to Dinis at ~13:11 UTC (its record 178e6d4, checked by the editor). OF-2: README and the questions heading read as answered. No "to confirm" or open wording left; no em dashes. Outreach 4.3 is final and passed.
+
+## Re-check: 677749f (18 Dec, from 19:51Z by date -u): passed
+Only the status lines change (README.md and messages.md: "awaiting sign-off" to "Signed off 18 Dec 2026 ... Dinis sends, after the talk"); no message text or fact changed; no em dashes.
