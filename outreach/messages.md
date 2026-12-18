@@ -4,7 +4,7 @@ Draft 4.3, final (17 Dec 16:19Z, 03af962): fitted to Dinis's "Keep all defaults"
 
 Dinis sends; no agent contacts anyone. Placeholders in [BRACKETS]. Every claim carries its fact-register number (review/facts.md); nothing is invented. The partner is riskmandate-indy until Dinis agrees otherwise. Audience codes refer to audiences.md.
 
-Links (from cl-2.f-0044.dev, 13:12Z; each returned 200 when checked at about 13:12Z): the site https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/ ; the presentation https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/ ; the demo https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/ ; the licences https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/licences/ . There is no hosted PDF (media stays out of Git, R12): Dinis exports it from the presentation ("Export PDF", or https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/?all and print with background graphics on; 20 pages) and attaches it. There is no recording (live talk); the site and the PDF go out only after the talk (Q7), the PDF to attendees only. **The site is marked "awaiting sign-off": no message goes out until Dinis signs it off.**
+Links (from cl-2.f-0044.dev, 13:12Z; each returned 200 when checked at about 13:12Z): the site https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/ ; the presentation https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/ ; the demo https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/demo/ ; the licences https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/licences/ . There is no hosted PDF (media stays out of Git, R12): Dinis exports it from the presentation ("Export PDF", or https://sovereignweb-site.github.io/Site__Delivery__F-0044__RiskMandate-In-Practice/slides/?all and print with background graphics on; 20 pages) and attaches it. There is no recording (live talk); the site and the PDF go out only after the talk (Q7), the PDF to attendees only. **Signed off 18 Dec 2026 (Dinis, ~19:49 UTC, in cl-2.f-0044.conductor's session; site 7a286d5); Dinis sends, after the talk.**
 
 ## The real examples these drafts may use (and only these)
 
@@ -121,7 +121,7 @@ On 2 November one of our own agents pushed to main. By 6 November "never push to
 - N3 is worded as the register has it: the push on 2 November (23:06 UTC); the barrier in all 72 policies by 6 November. "One of our own agents" stands for "the conductor" (an agent).
 - Kept out, per "things a draft must not say": any customer, revenue, insurer partnership or policy written; that RiskMandate enforces or blocks (the hook in N5 is what blocks); that the Insurability Index is live.
 - Signed by Dinis only. riskmandate-indy unnamed (P3).
-- Links filled from the dev's message (13:12Z) and checked (200, about 13:12Z). The PDF is exported by Dinis from the presentation, never hosted. Nothing goes out while the site says "awaiting sign-off".
+- Links filled from the dev's message (13:12Z) and checked (200, about 13:12Z). The PDF is exported by Dinis from the presentation, never hosted. Signed off 18 Dec 2026; Dinis sends, after the talk.
 
 ## Not drafted yet (waiting on Dinis's answers, audiences.md)
 
