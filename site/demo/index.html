@@ -102,6 +102,7 @@ select{font:inherit;font-size:.9rem;padding:.15rem .3rem;background:var(--card);
   <nav class="steps" aria-label="Demo steps"><ol id="stepnav"></ol></nav>
  </div>
 </header>
+
 <main id="main">
 
 <section class="step" id="s0" data-label="Start">
@@ -313,6 +314,7 @@ function go(n){
  document.querySelectorAll("#stepnav button").forEach((b,i)=> i===S.step ? b.setAttribute("aria-current","step") : b.removeAttribute("aria-current"));
  $("prev").disabled = S.step===0; $("next").disabled = S.step===secs.length-1;
  try { history.replaceState(null, "", "#" + secs[S.step].id); } catch (e) {}
+ if (!document.body.classList.contains("all")) window.scrollTo(0, 0);
 }
 (function init(){
  const secs = [...document.querySelectorAll("section.step")];
@@ -324,6 +326,8 @@ function go(n){
  renderStatic(); applyScenario(OWN); render();
  const h = location.hash.slice(1); const i = secs.findIndex(s=>s.id===h); go(i<0?0:i);
 })();
+// The step id in the address makes the browser jump to that section after load, hiding its top under the sticky header: start each step at the top instead.
+addEventListener("load", () => { if (!document.body.classList.contains("all")) setTimeout(() => window.scrollTo(0, 0), 0); });
 </script>
 </body>
 </html>
