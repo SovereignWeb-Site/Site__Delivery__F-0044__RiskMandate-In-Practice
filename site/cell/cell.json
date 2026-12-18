@@ -1,6 +1,6 @@
 {
  "schema": "f0044-cell/1",
- "as_at": "2026-12-17T12:50Z",
+ "as_at": "2026-12-18T19:50Z",
  "about": "The F-0044 cell, RiskMandate in practice: the agents working on this site, their state, their behaviour policies and their licences. Read from the session records, the workplace's git log, SovereignWebsite/Site__Licences-To-Operate (mirror c4acf69) and SovereignWebsite/Site__Agent__ABP. Updated by cl-2.services.riskmandate.dev.",
  "owner": {
   "name": "Dinis Cruz",
@@ -15,7 +15,7 @@
    "icon": "🎼",
    "tier": 0,
    "state": "idle",
-   "doing": "infra signer overrides on dev; signature and Pages re-check running",
+   "doing": "handed F-0044 to this cell; F-0044 delivered: signed off by Dinis Cruz, 18 Dec 2026 (~19:49 UTC); idle",
    "abp": {
     "kind": "rules",
     "note": "nine denial areas, every one a rule: repositories (R14), outside sends (R7), sessions (R4), paid runs, git (R5, R9), secrets (R8), connectors (R3, R16), people data, memory"
@@ -41,8 +41,8 @@
    "role": "conducts the cell",
    "icon": "🧭",
    "tier": 1,
-   "state": "working",
-   "doing": "runs the services cell; F-0044 decisions",
+   "state": "idle",
+   "doing": "led F-0044 to sign-off (7a286d5); F-0044 delivered: signed off by Dinis Cruz, 18 Dec 2026 (~19:49 UTC); idle",
    "abp": {
     "kind": "rules",
     "note": "its start prompt and CLAUDE.md; its ABP review passed"
@@ -60,8 +60,8 @@
    "role": "the story and talk track (journey v0.8)",
    "icon": "📰",
    "tier": 2,
-   "state": "waiting on Dinis",
-   "doing": "v0.8 words are the slides' speaker notes; nine questions for Dinis",
+   "state": "idle",
+   "doing": "F-0044 delivered: signed off by Dinis Cruz, 18 Dec 2026 (~19:49 UTC); idle",
    "abp": {
     "kind": "rules",
     "note": "start prompt rules; no hook in its repositories"
@@ -78,8 +78,8 @@
    "role": "checks every claim and every word",
    "icon": "✏️",
    "tier": 2,
-   "state": "done for now",
-   "doing": "slides passed review at 3f8941b",
+   "state": "idle",
+   "doing": "F-0044 delivered: signed off by Dinis Cruz, 18 Dec 2026 (~19:49 UTC); idle",
    "commits": 20,
    "abp": {
     "kind": "rules",
@@ -97,8 +97,8 @@
    "role": "drafts only; Dinis sends",
    "icon": "📨",
    "tier": 2,
-   "state": "waiting on Dinis",
-   "doing": "outreach draft 4.1 passed the editor",
+   "state": "idle",
+   "doing": "F-0044 delivered: signed off by Dinis Cruz, 18 Dec 2026 (~19:49 UTC); idle",
    "commits": 3,
    "abp": {
     "kind": "rules",
@@ -116,8 +116,8 @@
    "role": "the slides' look and the ABP and LtO visuals",
    "icon": "🎨",
    "tier": 2,
-   "state": "done for now",
-   "doing": "slides look v0.8 (the newsroom pattern)",
+   "state": "idle",
+   "doing": "F-0044 delivered: signed off by Dinis Cruz, 18 Dec 2026 (~19:49 UTC); idle",
    "commits": 9,
    "abp": {
     "kind": "rules",
@@ -135,8 +135,8 @@
    "role": "the site, the build, the demo, the deploy",
    "icon": "🛠️",
    "tier": 2,
-   "state": "working",
-   "doing": "this page, the generated images, the deploy",
+   "state": "idle",
+   "doing": "F-0044 delivered: signed off by Dinis Cruz, 18 Dec 2026 (~19:49 UTC); idle",
    "commits": 5,
    "abp": {
     "kind": "rules",

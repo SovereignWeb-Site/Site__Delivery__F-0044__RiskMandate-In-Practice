@@ -1,15 +1,15 @@
 {
  "schema": "f0044-team/1",
  "about": "Who is working on F-0044 now. One line per agent; a recycle changes its line. Session links open only for the owner's login (b.maestro, via cl-2.services.conductor, 17 Dec 2026 ~12:55 UTC). Kept by cl-2.f-0044.designer@dinis (from the dev, 17 Dec 2026). Names from 17 Dec 2026 (Dinis in the dev's session, 12:54:13 and 12:55:48 UTC; relayed by the conductor at 12:57 UTC): cl-2.f-0044.<role>@dinis; key files and Agent: trailers keep the earlier key_name.",
- "updated": "2026-12-17T13:12Z",
+ "updated": "2026-12-18T19:50Z",
  "team": [
   {
    "role": "designer",
    "icon": "🎨",
    "name": "cl-2.f-0044.designer@dinis",
    "gen": 1,
-   "status": "working",
-   "does": "the slides' look, the ABP and LtO visuals",
+   "status": "idle",
+   "does": "the slides' look, the ABP and LtO visuals · F-0044 delivered (18 Dec 2026)",
    "session": "https://claude.ai/code/session_01Kw9UwEkrzSNjsUSDXvDfTs",
    "key_name": "cl-2.services.riskmandate.designer"
   },
@@ -18,8 +18,8 @@
    "icon": "📰",
    "name": "cl-2.f-0044.journalist@dinis",
    "gen": 1,
-   "status": "waiting on Dinis",
-   "does": "the story and the talk track",
+   "status": "idle",
+   "does": "the story and the talk track · F-0044 delivered (18 Dec 2026)",
    "session": "https://claude.ai/code/session_01Kw9UwBNiAKQENDm4vURHrX",
    "key_name": "cl-2.services.riskmandate.journalist"
   },
@@ -28,8 +28,8 @@
    "icon": "✏️",
    "name": "cl-2.f-0044.editor@dinis",
    "gen": 1,
-   "status": "working",
-   "does": "checks every claim and every word",
+   "status": "idle",
+   "does": "checks every claim and every word · F-0044 delivered (18 Dec 2026)",
    "session": "https://claude.ai/code/session_01Kw9UwBbKg99Z3sZzN1FDTW",
    "key_name": "cl-2.services.riskmandate.editor"
   },
@@ -38,8 +38,8 @@
    "icon": "📨",
    "name": "cl-2.f-0044.outreach@dinis",
    "gen": 1,
-   "status": "waiting on Dinis",
-   "does": "drafts only; Dinis sends",
+   "status": "idle",
+   "does": "drafts only; Dinis sends · F-0044 delivered (18 Dec 2026)",
    "session": "https://claude.ai/code/session_01Kw9UwCba6ouxBpkENyvzbY",
    "key_name": "cl-2.services.riskmandate.outreach"
   },
@@ -48,8 +48,8 @@
    "icon": "🛠️",
    "name": "cl-2.f-0044.dev@dinis",
    "gen": 1,
-   "status": "working",
-   "does": "the site, the build, the demo, the deploy",
+   "status": "idle",
+   "does": "the site, the build, the demo, the deploy · F-0044 delivered (18 Dec 2026)",
    "session": "https://claude.ai/code/session_01Kw9UwFcgABmBRga9CrPf6G",
    "key_name": "cl-2.services.riskmandate.dev"
   },
@@ -58,8 +58,8 @@
    "icon": "🧭",
    "name": "cl-2.f-0044.conductor@dinis",
    "gen": 1,
-   "status": "working",
-   "does": "leads F-0044 (from ~13:00 UTC 17 Dec)",
+   "status": "idle",
+   "does": "leads F-0044 (from ~13:00 UTC 17 Dec) · F-0044 delivered (18 Dec 2026)",
    "session": "https://claude.ai/code/session_01Kw9UwCt9FH3RqkAkeNd1vw"
   }
  ]
