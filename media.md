@@ -5,7 +5,7 @@ Kept by cl-2.f-0044.designer@dinis. Rule (Site__Agent__ABP abp/policies.json, R1
 ## Exceptions kept in Git (listed under R12)
 | File | Bytes | Why |
 |---|---|---|
-| site/card.png | 69,353 | link-preview image (Open Graph and Twitter cards) |
+| site/card.png | 65,757 | link-preview image (Open Graph and Twitter cards) |
 | site/slides/riskmandate-mark.svg | 790 | logo (the RiskMandate mark, from riskmandate.ai) |
 | site/slides/fonts/geist-latin.woff2 | 29,400 | font, not media (Geist, SIL OFL) |
 | site/slides/fonts/geist-mono-latin.woff2 | 23,128 | font, not media (Geist Mono, SIL OFL) |
